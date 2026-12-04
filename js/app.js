@@ -279,6 +279,8 @@
         tile('#/study', '📚', '学习模式', '按分类浏览、标记') +
         tile('#/quiz', '✅', '测验', '中译英 / 填空 / 选择') +
         tile('#/write', '✍️', '写作练习', 'Essay & SWT') +
+        tile('translate/index.html', '🎧', '听写练习', '中译英逐词听写') +
+        tile('#/mistakes', '📕', '错题本', '优先复习答错的') +
         tile('#/progress', '📈', '学习进度', '分类完成度') +
       '</div>';
     view.innerHTML = html;
@@ -917,6 +919,7 @@
   function renderMore() {
     var mc = mistakeIdsSorted().length;
     view.innerHTML = '<h1>更多</h1><div class="menu-list">' +
+      '<a class="menu-item" href="translate/index.html"><span class="ti" aria-hidden="true">🎧</span><span class="mi-body"><b>听写练习</b><span class="muted small">中文翻译成英文，逐词听写，约 300 句</span></span></a>' +
       '<a class="menu-item" href="#/mistakes"><span class="ti" aria-hidden="true">📕</span><span class="mi-body"><b>错题本</b><span class="muted small">自动收集的错题，优先复习</span></span><span class="count">' + mc + '</span></a>' +
       '<a class="menu-item" href="#/progress"><span class="ti" aria-hidden="true">📈</span><span class="mi-body"><b>学习进度</b><span class="muted small">掌握数、分类完成度、连续天数</span></span></a>' +
       '<a class="menu-item" href="#/settings"><span class="ti" aria-hidden="true">⚙️</span><span class="mi-body"><b>设置与数据</b><span class="muted small">每日数量、深色模式、导出/导入进度</span></span></a>' +

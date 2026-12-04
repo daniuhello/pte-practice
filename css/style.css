@@ -130,6 +130,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn-row > .btn { flex: 1 1 auto; }
 .chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: .82rem; white-space: nowrap; }
+.chip-link { text-decoration: none; min-height: 44px; padding: 0 14px; font-weight: 700; background: var(--primary-2); color: var(--primary); }
 .chip-streak { background: var(--hard-bg); color: var(--hard); font-weight: 700; }
 .badge { display: inline-block; padding: 1px 8px; border-radius: 8px; font-size: .78rem; font-weight: 700; white-space: nowrap; }
 .badge-star { background: var(--hard-bg); color: var(--star); }

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>听写练习 · 中译英 · PTE 万能表达</title>
+  <meta name="description" content="中文翻译成英文，逐词听写：一个词一个空格，提交后看音标、词性、句子成分和句子解析。">
+  <meta name="theme-color" content="#f6f7fb">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3E%E5%90%AC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/translate.css">
+  <script>
+    /* 尽早应用主题，避免深色模式下页面闪白 */
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('pte-translate-progress-v1') || 'null');
+        var t = s && s.settings && s.settings.theme;
+        if (!t) { var m = JSON.parse(localStorage.getItem('pte-wanneng-progress') || '{}'); t = m.settings && m.settings.theme; }
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* 忽略 */ }
+    })();
+  </script>
+</head>
+<body>
+  <header class="tbar">
+    <div class="tbar-top">
+      <a class="back" href="../index.html" aria-label="返回 PTE 万能表达首页">← 万能表达</a>
+      <h1 class="ttl">听写练习</h1>
+      <span class="spacer"></span>
+    </div>
+    <div class="tools" id="tools" role="toolbar" aria-label="设置工具栏">
+      <button type="button" class="tool" data-act="settings"><span aria-hidden="true">⚙️</span> 设置</button>
+      <button type="button" class="tool" data-act="theme" id="toolTheme"><span aria-hidden="true">🌙</span> <span class="tl">深色</span></button>
+      <button type="button" class="tool" data-act="fullscreen" id="toolFull"><span aria-hidden="true">⛶</span> 全屏</button>
+      <button type="button" class="tool" data-act="popup" id="toolPopup" aria-pressed="false"><span aria-hidden="true">🗨️</span> 答案弹窗</button>
+      <button type="button" class="tool" data-act="voice" id="toolVoice"><span aria-hidden="true">🔊</span> <span class="tl">美音</span></button>
+      <button type="button" class="tool" data-act="zh" id="toolZh" aria-pressed="true"><span aria-hidden="true">文</span> 中文</button>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <div class="loading" role="status">正在加载题库…</div>
+  </main>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">本网站需要启用 JavaScript。</p></noscript>
+
+  <!-- 普通脚本（非 ES module），保证双击 index.html（file://）也能运行 -->
+  <script src="js/tmatch.js"></script>
+  <script src="js/tstore.js"></script>
+  <script src="js/tapp.js"></script>
+</body>
+</html>
