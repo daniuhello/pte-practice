@@ -85,7 +85,7 @@
 
   function loadQuestion(id) {
     var queue = deckIds(st.deck);
-    cur = { id: id, phase: 'answer', res: null, qidx: Math.max(0, queue.indexOf(id)), vals: [] };
+    cur = { id: id, phase: 'answer', res: null, qidx: Math.max(0, queue.indexOf(id)), vals: [], hintOpen: false, left: {} };
     if (id) { st.pos[st.deck] = id; S.save(); }
     closeModal(true);
     render();
@@ -202,12 +202,14 @@
       '<span class="chip">' + esc(deckLabel(s)) + '</span>' +
       (s.bank_expr ? '<span class="chip" title="对应「万能表达」库里的表达">📚 ' + esc(s.bank_expr) + '</span>' : '') + '</div>' +
       '<div class="zh" lang="zh-CN">' + esc(s.zh) + '</div>' +
+      hintPanelHTML(s, !cur.hintOpen) +
       '<div class="blanks" id="blanks" role="group" aria-label="英文逐词作答">' + blanks + '</div>' +
       '<div class="stats" id="stats" aria-live="polite">' + statsHTML() + '</div>' +
       '<div class="actions">' +
       '<button class="btn" data-act="prev"' + (queue.length > 1 || hist.length ? '' : ' disabled') + '>上一题</button>' +
       '<button class="btn" data-act="skip"' + (reveal ? ' disabled' : '') + '>跳过<small>空格</small></button>' +
       '<button class="btn" data-act="speak">朗读</button>' +
+      '<button class="btn' + (cur.hintOpen ? ' on' : '') + '" data-act="hint" aria-pressed="' + !!cur.hintOpen + '"' + (reveal ? ' disabled' : '') + '>提示<small>H</small></button>' +
       '<button class="btn btn-primary" data-act="submit">' + (reveal ? '查看答案' : '提交') + '<small>Enter</small></button>' +
       '<button class="btn' + (fav ? ' on' : '') + '" data-act="fav" aria-pressed="' + fav + '">' + (fav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
       '<button class="btn" data-act="next">下一题</button>' +
@@ -217,8 +219,18 @@
     if (reveal && st.settings.popup) openReveal(s);
     else if (!reveal && !(coarse && !cur.touched && firstRender)) focusBlank(0);
     firstRender = false;
+    if (!reveal) paintAllLive();
   }
   var firstRender = true;
+
+  function hintPanelHTML(s, hidden) {
+    var words = (s.hint_words || []).map(function (w) {
+      return '<li><span class="hz" lang="zh-CN">' + esc(w.zh) + '</span><span class="arr" aria-hidden="true">→</span><span class="he">' + esc(w.en) + '</span></li>';
+    }).join('');
+    return '<div class="hint-panel" id="hintPanel"' + (hidden ? ' hidden' : '') + '>' +
+      '<h3>句子主干</h3><p class="hint-core" lang="zh-CN">' + esc(s.hint_core || '') + '</p>' +
+      '<h3>重要词汇</h3><ul class="hint-words">' + words + '</ul></div>';
+  }
 
   function deckLabel(s) { var d = DATA.decks.filter(function (x) { return x.id === s.deck; })[0]; return d ? d.name : ''; }
   function headHTML(deck, queue, progText, frac) {
@@ -260,6 +272,8 @@
     var seed = hash(s.id), n = 44;
     for (var k = 0; k < n; k++) { seed = Math.imul(seed ^ (seed >>> 15), 2246822507) >>> 0; var hgt = 22 + (seed % 78); bars += '<i style="height:' + hgt + '%"></i>'; }
     var fav = !!st.fav[s.id];
+    var usedHint = !!(st.hints && st.hints[s.id]);
+    if (usedHint) banner = banner.replace('</div>', '<span class="chip hint-used">已用提示</span></div>');
     return banner +
       '<div class="groups" id="groups">' + groups + '</div>' +
       (st.settings.showZh ? '<div class="trans" lang="zh-CN"><b>' + esc(s.zh) + '</b></div>' : '') +
@@ -286,6 +300,49 @@
     el.parentNode.style.setProperty('--n', Math.max(tok.w.length, el.value.length));
   }
 
+  function followingOf(i) {
+    var toks = BYID[cur.id].tokens;
+    return toks.slice(i + 1).map(function (t) { return t.w; });
+  }
+  function paintBlank(el, committed) {
+    var wrap = el.parentNode;
+    wrap.classList.remove('live-ok', 'live-bad');
+    wrap.removeAttribute('data-live');
+    if (cur.phase !== 'answer' || !st.settings.liveCheck) return;
+    var i = Number(el.dataset.i);
+    var stt = M.liveStatus(BYID[cur.id].tokens[i].w, el.value, followingOf(i), !!committed);
+    wrap.setAttribute('data-live', stt);
+    if (stt === 'ok') wrap.classList.add('live-ok');
+    else if (stt === 'bad') wrap.classList.add('live-bad');
+  }
+  function paintAllLive() {
+    if (cur.phase !== 'answer') return;
+    var active = document.activeElement;
+    inputs().forEach(function (el) {
+      var i = Number(el.dataset.i);
+      var committed = !!(cur.left && cur.left[i]) && el !== active;
+      paintBlank(el, committed);
+    });
+  }
+  function leaveBlank(i) {
+    if (!cur.left) cur.left = {};
+    cur.left[i] = 1;
+    var el = inputs()[i];
+    if (el) paintBlank(el, true);
+  }
+
+  function toggleHint() {
+    if (!cur.id || cur.phase !== 'answer') return;
+    cur.hintOpen = !cur.hintOpen;
+    if (cur.hintOpen) S.useHint(cur.id);
+    var panel = $('#hintPanel');
+    if (panel) panel.hidden = !cur.hintOpen;
+    $$('[data-act="hint"]').forEach(function (b) {
+      b.classList.toggle('on', cur.hintOpen);
+      b.setAttribute('aria-pressed', String(!!cur.hintOpen));
+    });
+  }
+
   app.addEventListener('input', function (e) {
     var el = e.target; if (!el.matches || !el.matches('#blanks input')) return;
     cur.touched = true;
@@ -295,13 +352,14 @@
       var ins = inputs();
       if (!parts.length) { el.value = ''; widen(el); focusBlank(i + 1); return; }
       var endsSpace = /\s$/.test(v);
-      parts.forEach(function (p, k) { if (ins[i + k]) { ins[i + k].value = p; widen(ins[i + k]); } });
+      parts.forEach(function (p, k) { if (ins[i + k]) { ins[i + k].value = p; widen(ins[i + k]); if (k < parts.length - 1 || endsSpace) leaveBlank(i + k); else paintBlank(ins[i + k], false); } });
       var last = Math.min(ins.length - 1, i + parts.length - 1);
       if (endsSpace || parts.length > 1) focusBlank(Math.min(ins.length - 1, last + (endsSpace ? 1 : 0)));
       else focusBlank(last);
       return;
     }
     widen(el);
+    paintBlank(el, false);
   });
 
   app.addEventListener('keydown', function (e) {
@@ -310,7 +368,7 @@
     if (e.isComposing) return;
     if (e.key === 'Enter') { e.preventDefault(); if (cur.phase === 'answer') submit(); else if (!st.settings.popup) finish(); return; }
     if (cur.phase !== 'answer') return;
-    if (e.key === ' ' || e.code === 'Space') { e.preventDefault(); focusBlank(i + 1); return; }
+    if (e.key === ' ' || e.code === 'Space') { e.preventDefault(); leaveBlank(i); focusBlank(i + 1); return; }
     if (e.key === 'Backspace' && el.value === '' ) { e.preventDefault(); focusBlank(i - 1); return; }
     if (e.key === 'ArrowLeft' && el.selectionStart === 0 && el.selectionEnd === 0 && i > 0) { e.preventDefault(); focusBlank(i - 1); return; }
     if (e.key === 'ArrowRight' && el.selectionStart === el.value.length && i < inputs().length - 1) { e.preventDefault(); focusBlank(i + 1, false); return; }
@@ -318,7 +376,19 @@
   // 部分安卓输入法的 Backspace 不触发 keydown，用 beforeinput 兜底
   app.addEventListener('beforeinput', function (e) {
     var el = e.target; if (!el.matches || !el.matches('#blanks input') || cur.phase !== 'answer') return;
-    if (e.inputType === 'deleteContentBackward' && el.value === '' && Number(el.dataset.i) > 0) { e.preventDefault(); focusBlank(Number(el.dataset.i) - 1); }
+    if (e.inputType === 'deleteContentBackward' && el.value === '' && Number(el.dataset.i) > 0) { e.preventDefault(); leaveBlank(Number(el.dataset.i)); focusBlank(Number(el.dataset.i) - 1); }
+  });
+  app.addEventListener('focusout', function (e) {
+    var el = e.target; if (!el.matches || !el.matches('#blanks input') || cur.phase !== 'answer') return;
+    leaveBlank(Number(el.dataset.i));
+  });
+  app.addEventListener('focusin', function (e) {
+    var el = e.target; if (!el.matches || !el.matches('#blanks input') || cur.phase !== 'answer') return;
+    paintBlank(el, false);
+  });
+  app.addEventListener('compositionend', function (e) {
+    var el = e.target; if (!el.matches || !el.matches('#blanks input') || cur.phase !== 'answer') return;
+    paintBlank(el, false);
   });
 
   /* ---------- 提交 / 完成 ---------- */
@@ -422,6 +492,7 @@
       '<div class="row"><label>难度筛选</label>' + seg('set-diff', [[0, '全部'], [1, '入门'], [2, '进阶'], [3, '挑战']], s.diff) + '</div>' +
       '<div class="row"><label>朗读语速</label>' + seg('set-rate', [[0.75, '0.75×'], [1, '1×'], [1.25, '1.25×']], Number(s.rate)) + '</div>' +
       sw('set-autospeak', !!s.autoSpeak, '提交后自动朗读') + sw('set-ipa', !!s.showIpa, '答案里显示音标', '音标来自 CMU 发音词典（美式）') +
+      sw('set-live', s.liveCheck !== false, '实时判对错', '输入时立刻用绿色/红色标出对错；未写完且仍可能对时先不标色。默认开启。对错统计仍只在提交后更新。') +
       sw('set-zh', !!s.showZh, '显示中文释义和译文', '与顶部“中文”开关相同') + sw('set-popup', !!s.popup, '答案弹窗', '与顶部“答案弹窗”开关相同') +
       '<h3 style="margin:18px 0 6px">学习数据</h3><p class="muted" style="margin:0 0 8px;font-size:.88rem">进度只保存在这台设备的这个浏览器里。换设备前请先导出，再到新设备上导入。</p>' +
       '<div class="btn-row"><button class="btn" data-act="export">导出进度</button><button class="btn" data-act="import">导入进度</button>' +
@@ -430,6 +501,7 @@
       '<h3 style="margin:18px 0 6px">快捷键</h3><table class="keys">' +
       '<tr><td><kbd>空格</kbd></td><td>在空格里：跳到下一个词；不在空格里：跳过本题</td></tr>' +
       '<tr><td><kbd>Backspace</kbd></td><td>空格为空时：回到上一个词</td></tr>' +
+      '<tr><td><kbd>H</kbd> / <kbd>Alt</kbd>+<kbd>H</kbd></td><td>打开或关闭提示（句子主干和重要词汇）。在空格里输入时请用 Alt+H</td></tr>' +
       '<tr><td><kbd>Enter</kbd></td><td>提交；答案出来后：完成该题并进入下一题</td></tr>' +
       '<tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>在空格里：光标到头后换格</td></tr>' +
       '<tr><td><kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>上一题 / 下一题</td></tr>' +
@@ -466,6 +538,7 @@
       case 'skip': if (cur.phase === 'answer') goNext(false); break;
       case 'random': stopSpeak(); goNext(true); break;
       case 'submit': submit(); break;
+      case 'hint': toggleHint(); break;
       case 'speak': speak(); if (cur.phase === 'answer') focusBlank(firstEmpty()); break;
       case 'fav':
         var on = S.toggleFav(cur.id); toast(on ? '已收藏' : '已取消收藏');
@@ -483,6 +556,11 @@
       case 'set-diff': st.settings.diff = Number(el.dataset.v); S.save(); startDeck(st.deck); openSettings(); break;
       case 'set-rate': st.settings.rate = Number(el.dataset.v); S.save(); openSettings(); break;
       case 'set-autospeak': st.settings.autoSpeak = !st.settings.autoSpeak; S.save(); openSettings(); break;
+      case 'set-live':
+        st.settings.liveCheck = st.settings.liveCheck === false;
+        S.save(); openSettings(); paintAllLive();
+        toast(st.settings.liveCheck !== false ? '已开启实时判对错' : '已关闭实时判对错');
+        break;
       case 'set-ipa': st.settings.showIpa = !st.settings.showIpa; S.save(); openSettings(); render(); break;
       case 'set-zh': toggleZh(); openSettings(); break;
       case 'set-popup': togglePopup(); openSettings(); break;
@@ -540,6 +618,7 @@
       if (e.key === 'ArrowLeft') { e.preventDefault(); goPrev(); return; }
       if (e.key === 'ArrowRight') { e.preventDefault(); goNext(false); return; }
       if (e.key.toLowerCase() === 'l') { e.preventDefault(); speak(); return; }
+      if (e.key.toLowerCase() === 'h') { e.preventDefault(); toggleHint(); return; }
     }
     if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || tag === 'BUTTON' || tag === 'SUMMARY') return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -548,6 +627,7 @@
     if (cur.phase === 'answer') {
       if (e.key === ' ' || e.code === 'Space') { e.preventDefault(); goNext(false); }
       else if (e.key === 'Enter') { e.preventDefault(); submit(); }
+      else if (e.key.toLowerCase() === 'h') { e.preventDefault(); toggleHint(); }
       else if (e.key.length === 1 && /[a-z']/i.test(e.key)) { focusBlank(firstEmpty()); }   // 直接打字：自动进入第一个空格
     } else {
       var k = e.key.toLowerCase();

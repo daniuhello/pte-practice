@@ -126,5 +126,98 @@
     return { tokens: res, correct: nOk === n && m >= 1 && dp[n][m] < 0.5, nOk: nOk };
   }
 
-  window.TMatch = { norm: norm, canon: canon, align: align };
+  // UK → US（用于前缀判断：colour / color 都算同一词的拼写）
+  var UK2US = {};
+  Object.keys(US2UK).forEach(function (us) { UK2US[US2UK[us]] = us; });
+  function usSpell(w) {
+    if (UK2US[w]) return UK2US[w];
+    if (w.length > 5) {
+      var m = w.match(/^(.*)(isation|isations|ise|ised|ises|ising)$/);
+      if (m) return m[1] + m[2].replace('is', 'iz');
+    }
+    return w;
+  }
+
+  /** 一个词（及它后面最多两个词，用于 don't ↔ do not）的全部完整拼写，用于前缀判断 */
+  function forms(target, following) {
+    following = following || [];
+    var set = {};
+    function add(x) {
+      var n = norm(x);
+      if (!n) return;
+      function put(z) {
+        if (!z) return;
+        set[z] = 1;
+        set[z.replace(/'/g, '')] = 1;
+        set[z.replace(/-/g, '')] = 1;
+        set[z.replace(/-/g, ' ')] = 1;
+      }
+      put(n);
+      put(uk(n));
+      put(usSpell(n));
+      put(uk(n.replace(/'/g, '')));
+      put(usSpell(n.replace(/'/g, '')));
+    }
+    function addCanon(words) {
+      var parts = [];
+      words.forEach(function (w) { parts = parts.concat(canon(w)); });
+      if (!parts.length) return;
+      add(parts.join(' '));
+      add(parts.join(''));
+      // 常见缩写：do not → don't / dont
+      if (parts.length === 2 && parts[1] === 'not') add(parts[0] + "n't");
+      if (parts.length === 2 && parts[1] === 'will') add(parts[0] + "'ll");
+      if (parts.length === 2 && parts[1] === 'have') add(parts[0] + "'ve");
+      if (parts.length === 2 && parts[1] === 'are') add(parts[0] + "'re");
+      if (parts.length === 2 && parts[1] === 'am') add(parts[0] + "'m");
+      if (parts.length === 2 && parts[1] === 'would') add(parts[0] + "'d");
+      if (parts.length === 2 && parts[1] === 'is') add(parts[0] + "'s");
+    }
+    add(target);
+    addCanon([target]);
+    for (var k = 1; k <= 2 && k <= following.length; k++) {
+      addCanon([target].concat(following.slice(0, k)));
+    }
+    return Object.keys(set);
+  }
+
+  function isPrefix(partial, complete) {
+    if (!partial) return true;
+    if (complete.indexOf(partial) === 0) return true;
+    var a = partial.replace(/['-]/g, ''), b = complete.replace(/['-]/g, '');
+    return !!a && b.indexOf(a) === 0;
+  }
+
+  /**
+   * 逐格实时判分。target 为本格答案，following 为后面的答案词（处理 don't ↔ do not）。
+   * 返回 'empty' | 'prefix'（仍可能对，尚未写完） | 'ok' | 'bad'
+   * committed 为 true 时（离开本格），未写完的前缀视为 bad。
+   */
+  function liveStatus(target, input, following, committed) {
+    var u = norm(input);
+    if (!u) return 'empty';
+    var fol = following || [];
+    var cU = canon(input).join(' ');
+    function seq(n) {
+      var p = canon(target);
+      for (var i = 0; i < n; i++) p = p.concat(canon(fol[i]));
+      return p.join(' ');
+    }
+    if (cU === seq(0)) return 'ok';
+    for (var k = 1; k <= 2 && k <= fol.length; k++) {
+      if (cU === seq(k)) return 'ok';
+    }
+    // 完整拼写（含英美、缩写）直接相等
+    var all = forms(target, fol);
+    var u2 = u.replace(/['-]/g, '');
+    for (var i = 0; i < all.length; i++) {
+      if (all[i] === u || all[i].replace(/['-]/g, '') === u2) return 'ok';
+    }
+    for (var j = 0; j < all.length; j++) {
+      if (isPrefix(u, all[j])) return committed ? 'bad' : 'prefix';
+    }
+    return 'bad';
+  }
+
+  window.TMatch = { norm: norm, canon: canon, align: align, liveStatus: liveStatus, forms: forms };
 })();

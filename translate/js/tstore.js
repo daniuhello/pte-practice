@@ -3,7 +3,8 @@
    结构：
    {
      v: 1,
-     settings: { theme, voice:'us'|'gb', showZh, popup, mode:'seq'|'rand', diff:0|1|2|3, autoSpeak, showIpa, rate },
+     settings: { theme, voice:'us'|'gb', showZh, popup, mode:'seq'|'rand', diff:0|1|2|3, autoSpeak, showIpa, rate, liveCheck },
+     hints:  { [sentenceId]: 1 },             // 用过提示的句子
      items: { [sentenceId]: { a: 提交次数, c: 答对次数, last: true|false, ts: 最近时间 } },
      fav:   { [sentenceId]: 1 },
      wrong: { [sentenceId]: 连续答对次数 }   // 答错进入；连续答对 2 次移出
@@ -23,8 +24,8 @@
   function defaults() {
     return {
       v: 1,
-      settings: { theme: null, voice: 'us', showZh: true, popup: false, mode: 'seq', diff: 0, autoSpeak: false, showIpa: true, rate: 1 },
-      items: {}, fav: {}, wrong: {}, pos: {}, deck: 'kou', last: null, seconds: 0
+      settings: { theme: null, voice: 'us', showZh: true, popup: false, mode: 'seq', diff: 0, autoSpeak: false, showIpa: true, rate: 1, liveCheck: true },
+      items: {}, fav: {}, wrong: {}, pos: {}, hints: {}, deck: 'kou', last: null, seconds: 0
     };
   }
 
@@ -34,7 +35,7 @@
   function merge(base, src) {
     if (!src || typeof src !== 'object') return base;
     base.settings = Object.assign(base.settings, src.settings || {});
-    ['items', 'fav', 'wrong', 'pos'].forEach(function (k) { if (src[k] && typeof src[k] === 'object') base[k] = src[k]; });
+    ['items', 'fav', 'wrong', 'pos', 'hints'].forEach(function (k) { if (src[k] && typeof src[k] === 'object') base[k] = src[k]; });
     if (typeof src.deck === 'string') base.deck = src.deck;
     if (src.last && typeof src.last === 'object') base.last = src.last;
     if (typeof src.seconds === 'number') base.seconds = src.seconds;
@@ -89,11 +90,18 @@
 
   function reset() { state = defaults(); save(); }
   /** 只清除某些句子的统计 */
-  function resetItems(ids) { ids.forEach(function (id) { delete state.items[id]; delete state.wrong[id]; }); save(); }
+  function resetItems(ids) { ids.forEach(function (id) { delete state.items[id]; delete state.wrong[id]; delete state.hints[id]; }); save(); }
+
+  /** 记录本题用过提示；不计入对错分 */
+  function useHint(id) {
+    if (!id) return;
+    state.hints[id] = 1;
+    save();
+  }
 
   window.TStore = {
     KEY: KEY, WRONG_CLEAR: WRONG_CLEAR,
-    load: load, save: save, get: function () { return state; }, record: record, toggleFav: toggleFav,
+    load: load, save: save, get: function () { return state; }, record: record, useHint: useHint, toggleFav: toggleFav,
     exportJSON: exportJSON, importJSON: importJSON, reset: reset, resetItems: resetItems,
     isMemoryOnly: function () { return memoryOnly; }
   };

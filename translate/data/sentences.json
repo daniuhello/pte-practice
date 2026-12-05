@@ -119,7 +119,22 @@
     }
    ],
    "note": "think 后面接 that 引导的宾语从句，that 可省略。than 引出比较对象，flexible 是比较级 more flexible。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "在线学习比课堂学习更灵活",
+   "hint_words": [
+    {
+     "zh": "在线学习",
+     "en": "online learning"
+    },
+    {
+     "zh": "更灵活",
+     "en": "more flexible"
+    },
+    {
+     "zh": "课堂学习",
+     "en": "classroom learning"
+    }
+   ]
   },
   {
    "id": "kou-002",
@@ -211,7 +226,22 @@
     }
    ],
    "note": "In my opinion 是表达观点的固定开头。should 后接动词原形；child 是单数，所以用 every child。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "每个孩子应学会一门乐器",
+   "hint_words": [
+    {
+     "zh": "在我看来",
+     "en": "In my opinion"
+    },
+    {
+     "zh": "学会",
+     "en": "learn"
+    },
+    {
+     "zh": "乐器",
+     "en": "musical instrument"
+    }
+   ]
   },
   {
    "id": "kou-003",
@@ -279,7 +309,22 @@
     }
    ],
    "note": "prefer doing 表示更喜欢做某事；Personally 放句首表示“就我个人而言”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我更喜欢在家工作",
+   "hint_words": [
+    {
+     "zh": "就我个人而言",
+     "en": "Personally"
+    },
+    {
+     "zh": "更喜欢",
+     "en": "prefer"
+    },
+    {
+     "zh": "在家工作",
+     "en": "working from home"
+    }
+   ]
   },
   {
    "id": "kou-004",
@@ -341,7 +386,18 @@
     }
    ],
    "note": "agree with sb. 表示同意某人。completely 修饰动词，放在 agree 前。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我同意你的看法",
+   "hint_words": [
+    {
+     "zh": "完全",
+     "en": "completely"
+    },
+    {
+     "zh": "同意",
+     "en": "agree with"
+    }
+   ]
   },
   {
    "id": "kou-005",
@@ -428,7 +484,18 @@
     }
    ],
    "note": "I am afraid 是委婉表达，后面的 that 常省略。do not quite agree 比 disagree 语气更缓和。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我不太同意这一点",
+   "hint_words": [
+    {
+     "zh": "恐怕",
+     "en": "I am afraid"
+    },
+    {
+     "zh": "不太同意",
+     "en": "do not quite agree"
+    }
+   ]
   },
   {
    "id": "kou-006",
@@ -515,7 +582,18 @@
     }
    ],
    "note": "make a good point 意为“说得有道理”。but 连接两个并列分句，see it differently 表示看法不同。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你说得有道理，但我看法不同",
+   "hint_words": [
+    {
+     "zh": "有道理",
+     "en": "make a good point"
+    },
+    {
+     "zh": "看法不同",
+     "en": "see it differently"
+    }
+   ]
   },
   {
    "id": "kou-007",
@@ -640,7 +718,18 @@
     }
    ],
    "note": "to some extent 表示“在一定程度上”。the whole story 是习语，指事情的全貌。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这在一定程度上是对的，但不是全部",
+   "hint_words": [
+    {
+     "zh": "在一定程度上",
+     "en": "to some extent"
+    },
+    {
+     "zh": "不是全部",
+     "en": "not the whole story"
+    }
+   ]
   },
   {
    "id": "kou-008",
@@ -733,7 +822,22 @@
     }
    ],
    "note": "be not sure whether... 引导宾语从句，what you mean 是 understand 的宾语从句。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我不确定是否完全理解你的意思",
+   "hint_words": [
+    {
+     "zh": "不确定",
+     "en": "am not sure"
+    },
+    {
+     "zh": "是否",
+     "en": "whether"
+    },
+    {
+     "zh": "完全理解",
+     "en": "fully understand"
+    }
+   ]
   },
   {
    "id": "kou-009",
@@ -790,7 +894,18 @@
     }
    ],
    "note": "Could you...? 是比 Can you...? 更礼貌的请求句式。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "请再解释一下",
+   "hint_words": [
+    {
+     "zh": "解释",
+     "en": "explain"
+    },
+    {
+     "zh": "再一次",
+     "en": "again"
+    }
+   ]
   },
   {
    "id": "kou-010",
@@ -897,7 +1012,22 @@
     }
    ],
    "note": "In other words 用来换种说法解释。less 和 more 分别是 little 和 much 的比较级。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们应少花钱、多存钱",
+   "hint_words": [
+    {
+     "zh": "换句话说",
+     "en": "In other words"
+    },
+    {
+     "zh": "少花钱",
+     "en": "spend less"
+    },
+    {
+     "zh": "多存钱",
+     "en": "save more"
+    }
+   ]
   },
   {
    "id": "kou-011",
@@ -983,7 +1113,22 @@
     }
    ],
    "note": "First of all 是列举的第一步。need to do 表示需要做某事。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们需要明确目标",
+   "hint_words": [
+    {
+     "zh": "首先",
+     "en": "First of all"
+    },
+    {
+     "zh": "明确",
+     "en": "define"
+    },
+    {
+     "zh": "目标",
+     "en": "goals"
+    }
+   ]
   },
   {
    "id": "kou-012",
@@ -1057,7 +1202,22 @@
     }
    ],
    "note": "Besides 放句首表示补充。also 通常放在 be 动词之后。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "价格也是重要因素",
+   "hint_words": [
+    {
+     "zh": "另外",
+     "en": "Besides"
+    },
+    {
+     "zh": "价格",
+     "en": "price"
+    },
+    {
+     "zh": "重要因素",
+     "en": "important factor"
+    }
+   ]
   },
   {
    "id": "kou-013",
@@ -1131,7 +1291,22 @@
     }
    ],
    "note": "Overall 是总结常用的副词。feasible 意为“可行的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这个计划是可行的",
+   "hint_words": [
+    {
+     "zh": "总的来说",
+     "en": "Overall"
+    },
+    {
+     "zh": "计划",
+     "en": "plan"
+    },
+    {
+     "zh": "可行的",
+     "en": "feasible"
+    }
+   ]
   },
   {
    "id": "kou-014",
@@ -1211,7 +1386,22 @@
     }
    ],
    "note": "For instance 与 For example 同义。like doing 表示喜欢做某事。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "很多年轻人喜欢网上购物",
+   "hint_words": [
+    {
+     "zh": "比如说",
+     "en": "For instance"
+    },
+    {
+     "zh": "年轻人",
+     "en": "young people"
+    },
+    {
+     "zh": "网上购物",
+     "en": "shopping online"
+    }
+   ]
   },
   {
    "id": "kou-015",
@@ -1309,7 +1499,22 @@
     }
    ],
    "note": "To be honest 是插入的开场语。do not know much about 表示对某事了解不多。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我对这个话题不太了解",
+   "hint_words": [
+    {
+     "zh": "说实话",
+     "en": "To be honest"
+    },
+    {
+     "zh": "不太了解",
+     "en": "do not know much"
+    },
+    {
+     "zh": "话题",
+     "en": "topic"
+    }
+   ]
   },
   {
    "id": "kou-016",
@@ -1384,7 +1589,22 @@
     }
    ],
    "note": "would like to 比 want to 更礼貌。add one more point 是补充观点的常用说法。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我想再补充一点",
+   "hint_words": [
+    {
+     "zh": "想要",
+     "en": "would like"
+    },
+    {
+     "zh": "补充",
+     "en": "add"
+    },
+    {
+     "zh": "再一点",
+     "en": "one more point"
+    }
+   ]
   },
   {
    "id": "kou-017",
@@ -1459,7 +1679,18 @@
     }
    ],
    "note": "depend on 后接宾语从句时，用 what 引导。achieve 意为“实现，达到”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这取决于你想达到的目的",
+   "hint_words": [
+    {
+     "zh": "取决于",
+     "en": "depends on"
+    },
+    {
+     "zh": "达到",
+     "en": "achieve"
+    }
+   ]
   },
   {
    "id": "kou-018",
@@ -1552,7 +1783,22 @@
     }
    ],
    "note": "I do not think so 是否定的常用回应。because 引导原因状语从句。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我不这么认为，因为成本太高",
+   "hint_words": [
+    {
+     "zh": "不这么认为",
+     "en": "do not think so"
+    },
+    {
+     "zh": "因为",
+     "en": "because"
+    },
+    {
+     "zh": "成本太高",
+     "en": "the cost is too high"
+    }
+   ]
   },
   {
    "id": "kou-019",
@@ -1620,7 +1866,18 @@
     }
    ],
    "note": "In a sense 表示“从某种意义上说”，用来缓和肯定的语气。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "从某种意义上说你是对的",
+   "hint_words": [
+    {
+     "zh": "从某种意义上说",
+     "en": "In a sense"
+    },
+    {
+     "zh": "你是对的",
+     "en": "you are right"
+    }
+   ]
   },
   {
    "id": "kou-020",
@@ -1713,7 +1970,22 @@
     }
    ],
    "note": "there is no ... 表示“没有……”。answer to 后面接问题。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这个问题没有简单的答案",
+   "hint_words": [
+    {
+     "zh": "没有",
+     "en": "there is no"
+    },
+    {
+     "zh": "简单的答案",
+     "en": "simple answer"
+    },
+    {
+     "zh": "问题",
+     "en": "question"
+    }
+   ]
   },
   {
    "id": "kou-021",
@@ -1770,7 +2042,18 @@
     }
    ],
    "note": "fully 加强语气，support 是及物动词，直接接宾语。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我支持这个想法",
+   "hint_words": [
+    {
+     "zh": "完全支持",
+     "en": "fully support"
+    },
+    {
+     "zh": "想法",
+     "en": "idea"
+    }
+   ]
   },
   {
    "id": "kou-022",
@@ -1878,7 +2161,18 @@
     }
    ],
    "note": "have some merit 意为“有一定价值”。limitation 是可数名词，常用复数。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "这个观点有道理，但也有局限",
+   "hint_words": [
+    {
+     "zh": "有道理",
+     "en": "has some merit"
+    },
+    {
+     "zh": "局限",
+     "en": "limitations"
+    }
+   ]
   },
   {
    "id": "kou-023",
@@ -1948,7 +2242,18 @@
     }
    ],
    "note": "Do you mind if I...? 用于礼貌地征求许可，if 引导条件式的从句，从句用一般现在时。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你介意我提问吗",
+   "hint_words": [
+    {
+     "zh": "介意",
+     "en": "mind"
+    },
+    {
+     "zh": "提个问题",
+     "en": "ask a question"
+    }
+   ]
   },
   {
    "id": "kou-024",
@@ -2006,7 +2311,18 @@
     }
    ],
    "note": "would be happy to do 是礼貌的答应方式，语气比 I will help 更温和。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我乐意帮忙",
+   "hint_words": [
+    {
+     "zh": "乐意",
+     "en": "would be happy"
+    },
+    {
+     "zh": "帮忙",
+     "en": "help"
+    }
+   ]
   },
   {
    "id": "kou-025",
@@ -2092,7 +2408,22 @@
     }
    ],
    "note": "In fact 引出事实或对比。have not noticed 是现在完成时，强调到现在为止的情况。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "大多数人没有注意到这个问题",
+   "hint_words": [
+    {
+     "zh": "事实上",
+     "en": "In fact"
+    },
+    {
+     "zh": "大多数人",
+     "en": "most people"
+    },
+    {
+     "zh": "没有注意到",
+     "en": "have not noticed"
+    }
+   ]
   },
   {
    "id": "kou-026",
@@ -2189,7 +2520,18 @@
     }
    ],
    "note": "look at ... from a different angle 表示“换个角度看”。Maybe 引出委婉建议。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们可以换个角度看这件事",
+   "hint_words": [
+    {
+     "zh": "看",
+     "en": "look at"
+    },
+    {
+     "zh": "换个角度",
+     "en": "from a different angle"
+    }
+   ]
   },
   {
    "id": "kou-027",
@@ -2252,7 +2594,18 @@
     }
    ],
    "note": "have reservations about 表示“对……持保留意见”，是礼貌的委婉不同意。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "我持保留态度",
+   "hint_words": [
+    {
+     "zh": "持保留态度",
+     "en": "have some reservations"
+    },
+    {
+     "zh": "对此",
+     "en": "about it"
+    }
+   ]
   },
   {
    "id": "kou-028",
@@ -2315,7 +2668,22 @@
     }
    ],
    "note": "How about doing...? 用来提出建议。go hiking 表示去徒步。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "周末去爬山怎么样",
+   "hint_words": [
+    {
+     "zh": "怎么样",
+     "en": "How about"
+    },
+    {
+     "zh": "去爬山",
+     "en": "going hiking"
+    },
+    {
+     "zh": "周末",
+     "en": "this weekend"
+    }
+   ]
   },
   {
    "id": "kou-029",
@@ -2384,7 +2752,22 @@
     }
    ],
    "note": "might as well do 表示“不妨做……”，语气随意，带有“反正也没有更好的办法”的意味。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "我们不妨先试试",
+   "hint_words": [
+    {
+     "zh": "不妨",
+     "en": "might as well"
+    },
+    {
+     "zh": "试试看",
+     "en": "try"
+    },
+    {
+     "zh": "先",
+     "en": "first"
+    }
+   ]
   },
   {
    "id": "kou-030",
@@ -2459,7 +2842,18 @@
     }
    ],
    "note": "exactly what... 是表语从句，what 在从句中作 say 的宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "那正是我想说的话",
+   "hint_words": [
+    {
+     "zh": "正是",
+     "en": "exactly"
+    },
+    {
+     "zh": "我想说的",
+     "en": "what I wanted to say"
+    }
+   ]
   },
   {
    "id": "kou-031",
@@ -2563,7 +2957,22 @@
     }
    ],
    "note": "As far as I know 表示信息来源有限。was founded 是被动语态，表示被创立。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这家公司成立于二十年前",
+   "hint_words": [
+    {
+     "zh": "据我所知",
+     "en": "As far as I know"
+    },
+    {
+     "zh": "成立",
+     "en": "was founded"
+    },
+    {
+     "zh": "二十年前",
+     "en": "twenty years ago"
+    }
+   ]
   },
   {
    "id": "kou-032",
@@ -2638,7 +3047,18 @@
     }
    ],
    "note": "never 加现在完成时表示“从来没有”。that way 作方式状语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我从未这样想过",
+   "hint_words": [
+    {
+     "zh": "从来没有",
+     "en": "have never"
+    },
+    {
+     "zh": "这样想",
+     "en": "thought about it that way"
+    }
+   ]
   },
   {
    "id": "kou-033",
@@ -2719,7 +3139,18 @@
     }
    ],
    "note": "all sides of the story 比喻“各方的说法”。listen to 是不及物动词短语，后接宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们应该听听各方意见",
+   "hint_words": [
+    {
+     "zh": "听听",
+     "en": "listen to"
+    },
+    {
+     "zh": "各方意见",
+     "en": "all sides of the story"
+    }
+   ]
   },
   {
    "id": "kou-034",
@@ -2782,7 +3213,18 @@
     }
    ],
    "note": "personal opinion 指个人观点，常用来缓和语气。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这只是个人看法",
+   "hint_words": [
+    {
+     "zh": "只是",
+     "en": "just"
+    },
+    {
+     "zh": "个人的看法",
+     "en": "personal opinion"
+    }
+   ]
   },
   {
    "id": "kou-035",
@@ -2858,7 +3300,18 @@
     }
    ],
    "note": "had not considered 是过去完成时，表示在说话之前的某个时间已经做过或没做过的动作。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "你说得对，我之前没考虑到这一点",
+   "hint_words": [
+    {
+     "zh": "你说得对",
+     "en": "You are right"
+    },
+    {
+     "zh": "没有考虑到",
+     "en": "had not considered"
+    }
+   ]
   },
   {
    "id": "kou-036",
@@ -2956,7 +3409,22 @@
     }
    ],
    "note": "at least 在这里限定范围，意为“至少”。the most reasonable 是最高级。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这是最合理的办法",
+   "hint_words": [
+    {
+     "zh": "至少在我看来",
+     "en": "At least in my view"
+    },
+    {
+     "zh": "最合理",
+     "en": "the most reasonable"
+    },
+    {
+     "zh": "办法",
+     "en": "approach"
+    }
+   ]
   },
   {
    "id": "kou-037",
@@ -3009,7 +3477,18 @@
     }
    ],
    "note": "jump to conclusions 意为“匆忙下结论”。Let us not do 是祈使句否定形式。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "我们别急着下结论",
+   "hint_words": [
+    {
+     "zh": "先别",
+     "en": "Let us not"
+    },
+    {
+     "zh": "下结论",
+     "en": "jump to conclusions"
+    }
+   ]
   },
   {
    "id": "kou-038",
@@ -3095,7 +3574,22 @@
     }
    ],
    "note": "Simply put 是插入语，意为“简单地说”。a matter of 表示“……的问题”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这是一个时间管理的问题",
+   "hint_words": [
+    {
+     "zh": "简单来说",
+     "en": "Simply put"
+    },
+    {
+     "zh": "是一个……的问题",
+     "en": "a matter of"
+    },
+    {
+     "zh": "时间管理",
+     "en": "time management"
+    }
+   ]
   },
   {
    "id": "kou-039",
@@ -3171,7 +3665,22 @@
     }
    ],
    "note": "Do you mean that...? 用来确认对方的意思。postpone 意为“推迟”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你是说我们应该推迟会议吗",
+   "hint_words": [
+    {
+     "zh": "你的意思是",
+     "en": "Do you mean"
+    },
+    {
+     "zh": "推迟",
+     "en": "postpone"
+    },
+    {
+     "zh": "会议",
+     "en": "meeting"
+    }
+   ]
   },
   {
    "id": "kou-040",
@@ -3257,7 +3766,22 @@
     }
    ],
    "note": "catch 在这里是“听清”。what you just said 是宾语从句。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我没有听清楚你刚才说的话",
+   "hint_words": [
+    {
+     "zh": "请原谅",
+     "en": "Sorry"
+    },
+    {
+     "zh": "没有听清楚",
+     "en": "did not catch"
+    },
+    {
+     "zh": "刚才说的",
+     "en": "what you just said"
+    }
+   ]
   },
   {
    "id": "kou-041",
@@ -3338,7 +3862,22 @@
     }
    ],
    "note": "be overwhelmed by 表示“被……压垮”，是被动语态。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "学生不应该被作业压垮",
+   "hint_words": [
+    {
+     "zh": "不应该",
+     "en": "should not"
+    },
+    {
+     "zh": "压垮",
+     "en": "overwhelmed"
+    },
+    {
+     "zh": "作业",
+     "en": "homework"
+    }
+   ]
   },
   {
    "id": "kou-042",
@@ -3424,7 +3963,22 @@
     }
    ],
    "note": "much 可以修饰比较级，加强程度。than 引出比较对象。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "健康比金钱重要得多",
+   "hint_words": [
+    {
+     "zh": "对我来说",
+     "en": "For me"
+    },
+    {
+     "zh": "健康",
+     "en": "health"
+    },
+    {
+     "zh": "比金钱更重要",
+     "en": "more important than money"
+    }
+   ]
   },
   {
    "id": "kou-043",
@@ -3533,7 +4087,22 @@
     }
    ],
    "note": "It is hard for sb. to do 是形式主语结构。reach an agreement 意为“达成一致”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们很难达成一致",
+   "hint_words": [
+    {
+     "zh": "很难",
+     "en": "It is hard"
+    },
+    {
+     "zh": "达成一致",
+     "en": "reach an agreement"
+    },
+    {
+     "zh": "这个问题",
+     "en": "this issue"
+    }
+   ]
   },
   {
    "id": "kou-044",
@@ -3596,7 +4165,22 @@
     }
    ],
    "note": "Well 是口语中的思考停顿词。let me do 表示“让我来做”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "让我想一想",
+   "hint_words": [
+    {
+     "zh": "嗯",
+     "en": "Well"
+    },
+    {
+     "zh": "让我",
+     "en": "let me"
+    },
+    {
+     "zh": "想一想",
+     "en": "think about it"
+    }
+   ]
   },
   {
    "id": "kou-045",
@@ -3677,7 +4261,18 @@
     }
    ],
    "note": "the point I wanted to make 中 I wanted to make 是定语从句，省略了关系代词 that。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "这是我想说的重点",
+   "hint_words": [
+    {
+     "zh": "重点",
+     "en": "the point"
+    },
+    {
+     "zh": "我想说的",
+     "en": "I wanted to make"
+    }
+   ]
   },
   {
    "id": "kou-046",
@@ -3769,7 +4364,22 @@
     }
    ],
    "note": "If I were you 是虚拟语气，表示与现实相反的假设，从句里用 were，主句用 would 加动词原形。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "如果是我，我会选第二个方案",
+   "hint_words": [
+    {
+     "zh": "如果是我的话",
+     "en": "If I were you"
+    },
+    {
+     "zh": "选择",
+     "en": "choose"
+    },
+    {
+     "zh": "第二个方案",
+     "en": "the second option"
+    }
+   ]
   },
   {
    "id": "kou-047",
@@ -3849,7 +4459,26 @@
     }
    ],
    "note": "consider 是及物动词，后面直接接宾语。carefully 修饰动词，放在句末。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们需要认真考虑所有可能性",
+   "hint_words": [
+    {
+     "zh": "需要",
+     "en": "need to"
+    },
+    {
+     "zh": "考虑",
+     "en": "consider"
+    },
+    {
+     "zh": "所有可能性",
+     "en": "all the possibilities"
+    },
+    {
+     "zh": "认真",
+     "en": "carefully"
+    }
+   ]
   },
   {
    "id": "kou-048",
@@ -3942,7 +4571,22 @@
     }
    ],
    "note": "be worried that... 表示担心。work 在此是“起作用，行得通”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我担心这个计划行不通",
+   "hint_words": [
+    {
+     "zh": "有点担心",
+     "en": "a little worried"
+    },
+    {
+     "zh": "计划",
+     "en": "plan"
+    },
+    {
+     "zh": "行不通",
+     "en": "will not work"
+    }
+   ]
   },
   {
    "id": "kou-049",
@@ -4061,7 +4705,22 @@
     }
    ],
    "note": "sound like + 名词 表示“听起来像”。will need 表示将来需要。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这听起来是个好主意，但需要更多时间",
+   "hint_words": [
+    {
+     "zh": "听起来像",
+     "en": "sounds like"
+    },
+    {
+     "zh": "好主意",
+     "en": "a good idea"
+    },
+    {
+     "zh": "需要更多时间",
+     "en": "need more time"
+    }
+   ]
   },
   {
    "id": "kou-050",
@@ -4130,7 +4789,22 @@
     }
    ],
    "note": "Everyone 作主语时谓语用单数，但 their 常用来指代，表示“他们自己的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "每个人都有自己的优缺点",
+   "hint_words": [
+    {
+     "zh": "每个人",
+     "en": "Everyone"
+    },
+    {
+     "zh": "优点",
+     "en": "strengths"
+    },
+    {
+     "zh": "缺点",
+     "en": "weaknesses"
+    }
+   ]
   },
   {
    "id": "kou-051",
@@ -4222,7 +4896,22 @@
     }
    ],
    "note": "from another perspective 表示“从另一个角度”。perspective 是名词，意为“视角”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我想从另一个角度回答这个问题",
+   "hint_words": [
+    {
+     "zh": "想要",
+     "en": "would like to"
+    },
+    {
+     "zh": "回答",
+     "en": "answer"
+    },
+    {
+     "zh": "另一个角度",
+     "en": "from another perspective"
+    }
+   ]
   },
   {
    "id": "kou-052",
@@ -4308,7 +4997,22 @@
     }
    ],
    "note": "To begin with 用于开头。agree with 后面接人或观点。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我同意你的第一个观点",
+   "hint_words": [
+    {
+     "zh": "首先",
+     "en": "To begin with"
+    },
+    {
+     "zh": "同意",
+     "en": "agree with"
+    },
+    {
+     "zh": "第一个观点",
+     "en": "your first point"
+    }
+   ]
   },
   {
    "id": "kou-053",
@@ -4400,7 +5104,22 @@
     }
    ],
    "note": "Even so 表示让步，“即使这样”。still 强调态度不变。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我还是觉得风险太大",
+   "hint_words": [
+    {
+     "zh": "尽管如此",
+     "en": "Even so"
+    },
+    {
+     "zh": "还是觉得",
+     "en": "still feel"
+    },
+    {
+     "zh": "风险太大",
+     "en": "the risk is too big"
+    }
+   ]
   },
   {
    "id": "kou-054",
@@ -4458,7 +5177,18 @@
     }
    ],
    "note": "Have you ever considered...? 用现在完成时询问经历。another 修饰单数名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你考虑过另一种可能吗",
+   "hint_words": [
+    {
+     "zh": "有没有考虑过",
+     "en": "Have you ever considered"
+    },
+    {
+     "zh": "另一种可能",
+     "en": "another possibility"
+    }
+   ]
   },
   {
    "id": "kou-055",
@@ -4533,7 +5263,22 @@
     }
    ],
    "note": "the key to 后面接名词，表示“……的关键”。注意介词是 to。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这正是问题的关键",
+   "hint_words": [
+    {
+     "zh": "正是",
+     "en": "exactly"
+    },
+    {
+     "zh": "关键",
+     "en": "the key to"
+    },
+    {
+     "zh": "问题",
+     "en": "the problem"
+    }
+   ]
   },
   {
    "id": "kou-056",
@@ -4608,7 +5353,18 @@
     }
    ],
    "note": "be glad to do 表示高兴做某事。hear sb. say 是感官动词加省略 to 的不定式。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我很高兴听到这话",
+   "hint_words": [
+    {
+     "zh": "高兴",
+     "en": "glad"
+    },
+    {
+     "zh": "听到",
+     "en": "hear"
+    }
+   ]
   },
   {
    "id": "kou-057",
@@ -4701,7 +5457,22 @@
     }
    ],
    "note": "what you mean 作 understand 的宾语。doubt 作“疑问”时常用复数。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我明白你的意思，但仍有疑问",
+   "hint_words": [
+    {
+     "zh": "明白",
+     "en": "understand"
+    },
+    {
+     "zh": "你的意思",
+     "en": "what you mean"
+    },
+    {
+     "zh": "有疑问",
+     "en": "have some doubts"
+    }
+   ]
   },
   {
    "id": "kou-058",
@@ -4770,7 +5541,22 @@
     }
    ],
    "note": "each other's 后面接名词。respect 是及物动词，直接带宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们应尊重彼此的意见",
+   "hint_words": [
+    {
+     "zh": "尊重",
+     "en": "respect"
+    },
+    {
+     "zh": "彼此的",
+     "en": "each other's"
+    },
+    {
+     "zh": "不同意见",
+     "en": "different opinions"
+    }
+   ]
   },
   {
    "id": "kou-059",
@@ -4863,7 +5649,22 @@
     }
    ],
    "note": "get late 表示“变晚”。wrap up 是短语动词，意为“结束，收尾”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "时间不早了，我们该结束讨论",
+   "hint_words": [
+    {
+     "zh": "时间不早了",
+     "en": "getting late"
+    },
+    {
+     "zh": "结束",
+     "en": "wrap up"
+    },
+    {
+     "zh": "讨论",
+     "en": "discussion"
+    }
+   ]
   },
   {
    "id": "kou-060",
@@ -4932,7 +5733,18 @@
     }
    ],
    "note": "be interested in 是固定搭配。very 修饰形容词 interested。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我对你的回答感兴趣",
+   "hint_words": [
+    {
+     "zh": "感兴趣",
+     "en": "interested in"
+    },
+    {
+     "zh": "回答",
+     "en": "answer"
+    }
+   ]
   },
   {
    "id": "kou-061",
@@ -5001,7 +5813,18 @@
     }
    ],
    "note": "overcomplicate 是“把……搞得过于复杂”，由 over- 加 complicate 构成。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "你把问题想得太复杂了",
+   "hint_words": [
+    {
+     "zh": "想得太复杂",
+     "en": "overcomplicating"
+    },
+    {
+     "zh": "问题",
+     "en": "the issue"
+    }
+   ]
   },
   {
    "id": "kou-062",
@@ -5087,7 +5910,22 @@
     }
    ],
    "note": "Frankly speaking 是分词短语作状语，表示“坦率地说”。really 和否定词连用可以缓和语气。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我不太喜欢这个主意",
+   "hint_words": [
+    {
+     "zh": "坦白地说",
+     "en": "Frankly speaking"
+    },
+    {
+     "zh": "不太喜欢",
+     "en": "do not really like"
+    },
+    {
+     "zh": "主意",
+     "en": "idea"
+    }
+   ]
   },
   {
    "id": "kou-063",
@@ -5156,7 +5994,22 @@
     }
    ],
    "note": "give it a try 表示“试一试”。Anyway 用于转折或收束话题。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们都应该试一试",
+   "hint_words": [
+    {
+     "zh": "无论如何",
+     "en": "Anyway"
+    },
+    {
+     "zh": "应该",
+     "en": "should"
+    },
+    {
+     "zh": "试一试",
+     "en": "give it a try"
+    }
+   ]
   },
   {
    "id": "kou-064",
@@ -5242,7 +6095,22 @@
     }
    ],
    "note": "mainly because 引导主要原因。practical 意为“实用的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我支持这个提议，因为它很实用",
+   "hint_words": [
+    {
+     "zh": "支持",
+     "en": "support"
+    },
+    {
+     "zh": "提议",
+     "en": "proposal"
+    },
+    {
+     "zh": "实用",
+     "en": "practical"
+    }
+   ]
   },
   {
    "id": "kou-065",
@@ -5362,7 +6230,22 @@
     }
    ],
    "note": "be in favour of 意为“支持，赞成”，是英式拼写。disagree with 后接观点。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "很多人不同意，但我支持",
+   "hint_words": [
+    {
+     "zh": "不同意",
+     "en": "disagree with"
+    },
+    {
+     "zh": "这种说法",
+     "en": "this statement"
+    },
+    {
+     "zh": "支持",
+     "en": "in favour of"
+    }
+   ]
   },
   {
    "id": "kou-066",
@@ -5425,7 +6308,22 @@
     }
    ],
    "note": "be worth doing 表示“值得做”，worth 后面用动名词，且不需要被动形式。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "这一点值得认真讨论",
+   "hint_words": [
+    {
+     "zh": "值得",
+     "en": "is worth"
+    },
+    {
+     "zh": "讨论",
+     "en": "discussing"
+    },
+    {
+     "zh": "认真",
+     "en": "seriously"
+    }
+   ]
   },
   {
    "id": "kou-067",
@@ -5500,7 +6398,18 @@
     }
    ],
    "note": "to illustrate 是不定式作目的状语。give sb. sth. 是双宾语结构。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "让我举个例子来说明",
+   "hint_words": [
+    {
+     "zh": "举个例子",
+     "en": "give you an example"
+    },
+    {
+     "zh": "说明",
+     "en": "illustrate"
+    }
+   ]
   },
   {
    "id": "kou-068",
@@ -5569,7 +6478,22 @@
     }
    ],
    "note": "That is why... 表示“这就是为什么……”，why 引导表语从句。chose 是 choose 的过去式。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这就是我选择这个专业的原因",
+   "hint_words": [
+    {
+     "zh": "这就是为什么",
+     "en": "That is why"
+    },
+    {
+     "zh": "选择",
+     "en": "chose"
+    },
+    {
+     "zh": "专业",
+     "en": "major"
+    }
+   ]
   },
   {
    "id": "kou-069",
@@ -5649,7 +6573,18 @@
     }
    ],
    "note": "do you think 插入特殊疑问句，疑问词 what 提前，其后用陈述语序。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "最大的挑战是什么",
+   "hint_words": [
+    {
+     "zh": "你觉得",
+     "en": "do you think"
+    },
+    {
+     "zh": "最大的挑战",
+     "en": "the biggest challenge"
+    }
+   ]
   },
   {
    "id": "kou-070",
@@ -5723,7 +6658,18 @@
     }
    ],
    "note": "On this issue 表示“就这个问题而言”。thought 在此是“想法”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "对于这个问题我有两点想法",
+   "hint_words": [
+    {
+     "zh": "对于这个问题",
+     "en": "On this issue"
+    },
+    {
+     "zh": "两点想法",
+     "en": "two thoughts"
+    }
+   ]
   },
   {
    "id": "kou-071",
@@ -5826,7 +6772,22 @@
     }
    ],
    "note": "It is necessary for sb. to do 是形式主语结构，what the experts say 是宾语从句。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "我们有必要听专家怎么说",
+   "hint_words": [
+    {
+     "zh": "有必要",
+     "en": "It is necessary"
+    },
+    {
+     "zh": "听听",
+     "en": "hear"
+    },
+    {
+     "zh": "专家",
+     "en": "the experts"
+    }
+   ]
   },
   {
    "id": "kou-072",
@@ -5912,7 +6873,22 @@
     }
    ],
    "note": "To sum up 用来总结。lean towards 表示“倾向于”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我更倾向于第一种做法",
+   "hint_words": [
+    {
+     "zh": "综上所述",
+     "en": "To sum up"
+    },
+    {
+     "zh": "倾向于",
+     "en": "lean towards"
+    },
+    {
+     "zh": "第一种做法",
+     "en": "the first approach"
+    }
+   ]
   },
   {
    "id": "xie-001",
@@ -6012,7 +6988,22 @@
    "note": "I firmly believe that... 用于亮明立场。invest in 表示投资于，more 作状语修饰 invest。",
    "difficulty": 2,
    "bank": "opinion-001",
-   "bank_expr": "I firmly believe that…"
+   "bank_expr": "I firmly believe that…",
+   "hint_core": "政府应加大对可再生能源的投入",
+   "hint_words": [
+    {
+     "zh": "我坚信",
+     "en": "I firmly believe"
+    },
+    {
+     "zh": "加大对……的投入",
+     "en": "invest more in"
+    },
+    {
+     "zh": "可再生能源",
+     "en": "renewable energy"
+    }
+   ]
   },
   {
    "id": "xie-002",
@@ -6123,7 +7114,26 @@
    "note": "rather than replace 插在逗号之间，作为对比的插入语。complement 意为“补充，与……相配”。",
    "difficulty": 3,
    "bank": "opinion-002",
-   "bank_expr": "From my perspective, …"
+   "bank_expr": "From my perspective, …",
+   "hint_core": "在线课程应补充而非替代面授教学",
+   "hint_words": [
+    {
+     "zh": "在我看来",
+     "en": "From my perspective"
+    },
+    {
+     "zh": "补充",
+     "en": "complement"
+    },
+    {
+     "zh": "而不是",
+     "en": "rather than"
+    },
+    {
+     "zh": "面授教学",
+     "en": "face-to-face teaching"
+    }
+   ]
   },
   {
    "id": "xie-003",
@@ -6224,7 +7234,22 @@
    "note": "It is widely believed that... 中 It 是形式主语，真正的主语是 that 从句。benefit 在此是及物动词。",
    "difficulty": 2,
    "bank": "opinion-003",
-   "bank_expr": "It is widely believed that…"
+   "bank_expr": "It is widely believed that…",
+   "hint_core": "早睡早起有益健康",
+   "hint_words": [
+    {
+     "zh": "人们普遍认为",
+     "en": "It is widely believed"
+    },
+    {
+     "zh": "早睡",
+     "en": "going to bed early"
+    },
+    {
+     "zh": "有益健康",
+     "en": "benefits our health"
+    }
+   ]
   },
   {
    "id": "xie-004",
@@ -6353,7 +7378,22 @@
    "note": "do more harm than good 是固定说法，意为“弊大于利”。As far as I am concerned 引出个人看法。",
    "difficulty": 3,
    "bank": "opinion-004",
-   "bank_expr": "As far as I am concerned, …"
+   "bank_expr": "As far as I am concerned, …",
+   "hint_core": "手机在课堂上弊大于利",
+   "hint_words": [
+    {
+     "zh": "就我而言",
+     "en": "As far as I am concerned"
+    },
+    {
+     "zh": "手机",
+     "en": "mobile phones"
+    },
+    {
+     "zh": "弊大于利",
+     "en": "do more harm than good"
+    }
+   ]
   },
   {
    "id": "xie-005",
@@ -6454,7 +7494,22 @@
    "note": "The author argues that... 常用于 SWT 概括。the way we communicate 中 we communicate 是定语从句，省略了 in which。",
    "difficulty": 3,
    "bank": "opinion-005",
-   "bank_expr": "The author argues that…"
+   "bank_expr": "The author argues that…",
+   "hint_core": "社交媒体正在改变我们的沟通方式",
+   "hint_words": [
+    {
+     "zh": "作者认为",
+     "en": "The author argues"
+    },
+    {
+     "zh": "社交媒体",
+     "en": "social media"
+    },
+    {
+     "zh": "沟通方式",
+     "en": "the way we communicate"
+    }
+   ]
   },
   {
    "id": "xie-006",
@@ -6567,7 +7622,22 @@
    "note": "This essay will argue that... 是 Essay 开头的常见句式。not just 用来表示“不只是”。",
    "difficulty": 3,
    "bank": "opinion-006",
-   "bank_expr": "This essay will argue that…"
+   "bank_expr": "This essay will argue that…",
+   "hint_core": "教育应培养批判性思维，而不只传授知识",
+   "hint_words": [
+    {
+     "zh": "本文将论证",
+     "en": "This essay will argue"
+    },
+    {
+     "zh": "批判性思维",
+     "en": "critical thinking"
+    },
+    {
+     "zh": "传授知识",
+     "en": "deliver knowledge"
+    }
+   ]
   },
   {
    "id": "xie-007",
@@ -6709,7 +7779,22 @@
    "note": "While 在这里表示对比，意为“虽然，而”。lonelier 是 lonely 的比较级，closer 是 close 的比较级。",
    "difficulty": 3,
    "bank": "opinion-008",
-   "bank_expr": "While some people argue that…, others believe that…"
+   "bank_expr": "While some people argue that…, others believe that…",
+   "hint_core": "有人认为互联网让人更孤独，也有人认为它让人更紧密",
+   "hint_words": [
+    {
+     "zh": "更孤独",
+     "en": "lonelier"
+    },
+    {
+     "zh": "联系更紧密",
+     "en": "closer together"
+    },
+    {
+     "zh": "互联网",
+     "en": "the internet"
+    }
+   ]
   },
   {
    "id": "xie-008",
@@ -6810,7 +7895,22 @@
    "note": "There is a strong case for... 表示“有充分理由支持……”，for 后接名词或动名词。",
    "difficulty": 3,
    "bank": "opinion-009",
-   "bank_expr": "There is a strong case for…"
+   "bank_expr": "There is a strong case for…",
+   "hint_core": "有充分理由支持小学开设编程课",
+   "hint_words": [
+    {
+     "zh": "有充分的理由",
+     "en": "a strong case for"
+    },
+    {
+     "zh": "开设",
+     "en": "introducing"
+    },
+    {
+     "zh": "编程课",
+     "en": "coding classes"
+    }
+   ]
   },
   {
    "id": "xie-009",
@@ -6922,7 +8022,22 @@
    "note": "from a(n)... point of view 表示“从……角度”。economic 以元音开头，所以用 an。",
    "difficulty": 2,
    "bank": "opinion-010",
-   "bank_expr": "From a(n) economic / social point of view, …"
+   "bank_expr": "From a(n) economic / social point of view, …",
+   "hint_core": "公共交通是更可持续的选择",
+   "hint_words": [
+    {
+     "zh": "从经济角度来看",
+     "en": "From an economic point of view"
+    },
+    {
+     "zh": "公共交通",
+     "en": "public transport"
+    },
+    {
+     "zh": "更可持续",
+     "en": "more sustainable"
+    }
+   ]
   },
   {
    "id": "xie-010",
@@ -7011,7 +8126,22 @@
    "note": "It is often claimed that... 表示“人们常说……”，是学术写作里常见的间接引述。",
    "difficulty": 2,
    "bank": "opinion-011",
-   "bank_expr": "It is often claimed that…"
+   "bank_expr": "It is often claimed that…",
+   "hint_core": "考试对学生并不公平",
+   "hint_words": [
+    {
+     "zh": "有人认为",
+     "en": "It is often claimed"
+    },
+    {
+     "zh": "考试",
+     "en": "exams"
+    },
+    {
+     "zh": "不公平",
+     "en": "unfair"
+    }
+   ]
   },
   {
    "id": "xie-011",
@@ -7112,7 +8242,22 @@
    "note": "would argue that 比 argue 更委婉。focus on 表示“专注于”。",
    "difficulty": 2,
    "bank": "opinion-012",
-   "bank_expr": "I would argue that…"
+   "bank_expr": "I would argue that…",
+   "hint_core": "大学教育应更关注实践技能",
+   "hint_words": [
+    {
+     "zh": "我认为",
+     "en": "I would argue"
+    },
+    {
+     "zh": "大学教育",
+     "en": "university education"
+    },
+    {
+     "zh": "实践技能",
+     "en": "practical skills"
+    }
+   ]
   },
   {
    "id": "xie-012",
@@ -7224,7 +8369,22 @@
    "note": "To some extent 表示部分同意。has made ... more convenient 是现在完成时，make 后接宾语和形容词补语。",
    "difficulty": 3,
    "bank": "agree-002",
-   "bank_expr": "To some extent, I agree that…"
+   "bank_expr": "To some extent, I agree that…",
+   "hint_core": "我在一定程度上同意科技让生活更便利",
+   "hint_words": [
+    {
+     "zh": "在一定程度上",
+     "en": "To some extent"
+    },
+    {
+     "zh": "同意",
+     "en": "agree"
+    },
+    {
+     "zh": "更便利",
+     "en": "more convenient"
+    }
+   ]
   },
   {
    "id": "xie-013",
@@ -7349,7 +8509,22 @@
    "note": "the idea that... 是同位语从句，that 引导，说明 idea 的内容。strongly 修饰动词 disagree。",
    "difficulty": 3,
    "bank": "agree-003",
-   "bank_expr": "I strongly disagree with the idea that…"
+   "bank_expr": "I strongly disagree with the idea that…",
+   "hint_core": "我强烈反对学生每天做三小时作业",
+   "hint_words": [
+    {
+     "zh": "强烈反对",
+     "en": "strongly disagree with"
+    },
+    {
+     "zh": "作业",
+     "en": "homework"
+    },
+    {
+     "zh": "每天",
+     "en": "every day"
+    }
+   ]
   },
   {
    "id": "xie-014",
@@ -7444,7 +8619,22 @@
    "note": "be in favour of 后面接名词或动名词。their children using... 是动名词的复合结构。",
    "difficulty": 3,
    "bank": "agree-004",
-   "bank_expr": "be in favour of…"
+   "bank_expr": "be in favour of…",
+   "hint_core": "家长赞成孩子少用屏幕",
+   "hint_words": [
+    {
+     "zh": "赞成",
+     "en": "are in favour of"
+    },
+    {
+     "zh": "少用",
+     "en": "using"
+    },
+    {
+     "zh": "屏幕",
+     "en": "screens"
+    }
+   ]
   },
   {
    "id": "xie-015",
@@ -7533,7 +8723,22 @@
    "note": "be opposed to 中的 to 是介词，后面用动名词 building。",
    "difficulty": 2,
    "bank": "agree-005",
-   "bank_expr": "be opposed to…"
+   "bank_expr": "be opposed to…",
+   "hint_core": "越来越多的市民反对修建新高速公路",
+   "hint_words": [
+    {
+     "zh": "越来越多",
+     "en": "More and more"
+    },
+    {
+     "zh": "反对",
+     "en": "are opposed to"
+    },
+    {
+     "zh": "高速公路",
+     "en": "motorways"
+    }
+   ]
   },
   {
    "id": "xie-016",
@@ -7635,7 +8840,22 @@
    "note": "There is some truth in... 表示部分认可。the argument that... 是同位语从句。",
    "difficulty": 3,
    "bank": "agree-006",
-   "bank_expr": "There is some truth in the argument that…"
+   "bank_expr": "There is some truth in the argument that…",
+   "hint_core": "经济增长必然带来幸福，这种说法有一定道理",
+   "hint_words": [
+    {
+     "zh": "有一定道理",
+     "en": "some truth"
+    },
+    {
+     "zh": "经济增长",
+     "en": "economic growth"
+    },
+    {
+     "zh": "必然",
+     "en": "inevitably"
+    }
+   ]
   },
   {
    "id": "xie-017",
@@ -7760,7 +8980,22 @@
    "note": "consensus 意为“共识”。that 引导同位语从句，说明 consensus 的内容。protecting the environment 是动名词短语作主语。",
    "difficulty": 3,
    "bank": "agree-007",
-   "bank_expr": "There is a broad consensus that…"
+   "bank_expr": "There is a broad consensus that…",
+   "hint_core": "保护环境是全人类的共同责任",
+   "hint_words": [
+    {
+     "zh": "普遍共识",
+     "en": "a broad consensus"
+    },
+    {
+     "zh": "保护环境",
+     "en": "protecting the environment"
+    },
+    {
+     "zh": "共同责任",
+     "en": "shared responsibility"
+    }
+   ]
   },
   {
    "id": "xie-018",
@@ -7873,7 +9108,22 @@
    "note": "lend support to 是 support 的正式说法。the view that... 是同位语从句。",
    "difficulty": 3,
    "bank": "agree-008",
-   "bank_expr": "lend support to…"
+   "bank_expr": "lend support to…",
+   "hint_core": "研究结果支持早期教育很重要",
+   "hint_words": [
+    {
+     "zh": "研究结果",
+     "en": "The findings"
+    },
+    {
+     "zh": "支持",
+     "en": "lend support to"
+    },
+    {
+     "zh": "早期教育",
+     "en": "early education"
+    }
+   ]
   },
   {
    "id": "xie-019",
@@ -7968,7 +9218,22 @@
    "note": "be sceptical about 是英式拼写，美式为 skeptical。long-term 是复合形容词，作定语。",
    "difficulty": 3,
    "bank": "agree-009",
-   "bank_expr": "be sceptical about…"
+   "bank_expr": "be sceptical about…",
+   "hint_core": "专家对人工智能的长期影响持怀疑态度",
+   "hint_words": [
+    {
+     "zh": "持怀疑态度",
+     "en": "are sceptical about"
+    },
+    {
+     "zh": "长期影响",
+     "en": "long-term impact"
+    },
+    {
+     "zh": "人工智能",
+     "en": "artificial intelligence"
+    }
+   ]
   },
   {
    "id": "xie-020",
@@ -8081,7 +9346,22 @@
    "note": "challenge the assumption that... 表示对某一假设提出质疑。tech-savvy 意为“精通技术的”。",
    "difficulty": 3,
    "bank": "agree-010",
-   "bank_expr": "challenge the assumption that…"
+   "bank_expr": "challenge the assumption that…",
+   "hint_core": "这项研究挑战了年轻人更懂技术的假设",
+   "hint_words": [
+    {
+     "zh": "挑战",
+     "en": "challenges"
+    },
+    {
+     "zh": "假设",
+     "en": "assumption"
+    },
+    {
+     "zh": "更懂技术",
+     "en": "tech-savvy"
+    }
+   ]
   },
   {
    "id": "xie-021",
@@ -8194,7 +9474,22 @@
    "note": "little 表示否定意义的“几乎没有”。to support... 是不定式作定语修饰 evidence。",
    "difficulty": 3,
    "bank": "agree-011",
-   "bank_expr": "There is little evidence to support…"
+   "bank_expr": "There is little evidence to support…",
+   "hint_core": "几乎没有证据表明在家学习会降低成绩",
+   "hint_words": [
+    {
+     "zh": "几乎没有证据",
+     "en": "little evidence"
+    },
+    {
+     "zh": "在家学习",
+     "en": "studying at home"
+    },
+    {
+     "zh": "降低成绩",
+     "en": "lowers grades"
+    }
+   ]
   },
   {
    "id": "xie-022",
@@ -8283,7 +9578,22 @@
    "note": "It is worth noting that... 引出重要信息。worth 后面接动名词 noting。",
    "difficulty": 2,
    "bank": "emphasis-001",
-   "bank_expr": "It is worth noting that…"
+   "bank_expr": "It is worth noting that…",
+   "hint_core": "大多数学生更喜欢互动式课堂",
+   "hint_words": [
+    {
+     "zh": "值得注意的是",
+     "en": "It is worth noting"
+    },
+    {
+     "zh": "更喜欢",
+     "en": "prefer"
+    },
+    {
+     "zh": "互动式课堂",
+     "en": "interactive classes"
+    }
+   ]
   },
   {
    "id": "xie-023",
@@ -8391,7 +9701,22 @@
    "note": "There is no doubt that... 表示“毫无疑问”。have an effect on 表示对……有影响。",
    "difficulty": 2,
    "bank": "emphasis-002",
-   "bank_expr": "There is no doubt that…"
+   "bank_expr": "There is no doubt that…",
+   "hint_core": "体育锻炼对心理健康有积极影响",
+   "hint_words": [
+    {
+     "zh": "毫无疑问",
+     "en": "There is no doubt"
+    },
+    {
+     "zh": "体育锻炼",
+     "en": "physical exercise"
+    },
+    {
+     "zh": "积极影响",
+     "en": "a positive effect"
+    }
+   ]
   },
   {
    "id": "xie-024",
@@ -8475,7 +9800,22 @@
    "note": "It is crucial that... 后面的从句常用虚拟语气，动词用原形，这里 we act 是虚拟形式。",
    "difficulty": 3,
    "bank": "emphasis-003",
-   "bank_expr": "It is crucial that… / It is crucial to…"
+   "bank_expr": "It is crucial that… / It is crucial to…",
+   "hint_core": "我们必须尽早采取行动",
+   "hint_words": [
+    {
+     "zh": "至关重要",
+     "en": "It is crucial"
+    },
+    {
+     "zh": "采取行动",
+     "en": "act"
+    },
+    {
+     "zh": "尽早",
+     "en": "as early as possible"
+    }
+   ]
   },
   {
    "id": "xie-025",
@@ -8570,7 +9910,22 @@
    "note": "pay attention to 中的 to 是介词，后接名词。particular 修饰 attention。",
    "difficulty": 2,
    "bank": "emphasis-018",
-   "bank_expr": "pay particular attention to…"
+   "bank_expr": "pay particular attention to…",
+   "hint_core": "我们应特别关注青少年的心理健康",
+   "hint_words": [
+    {
+     "zh": "特别关注",
+     "en": "pay particular attention to"
+    },
+    {
+     "zh": "心理健康",
+     "en": "mental health"
+    },
+    {
+     "zh": "青少年",
+     "en": "teenagers"
+    }
+   ]
   },
   {
    "id": "xie-026",
@@ -8652,7 +10007,22 @@
    "note": "First and foremost 强调最重要的一点。training 在这里是不可数名词，不加 s。",
    "difficulty": 2,
    "bank": "emphasis-017",
-   "bank_expr": "First and foremost, …"
+   "bank_expr": "First and foremost, …",
+   "hint_core": "教师必须得到更好的培训",
+   "hint_words": [
+    {
+     "zh": "首先也最重要",
+     "en": "First and foremost"
+    },
+    {
+     "zh": "教师",
+     "en": "teachers"
+    },
+    {
+     "zh": "更好的培训",
+     "en": "better training"
+    }
+   ]
   },
   {
    "id": "xie-027",
@@ -8724,7 +10094,22 @@
    "note": "cannot be overstated 是被动语态，意为“怎么强调都不过分”。",
    "difficulty": 3,
    "bank": "emphasis-009",
-   "bank_expr": "… cannot be overstated"
+   "bank_expr": "… cannot be overstated",
+   "hint_core": "这个措施的作用怎么强调都不为过",
+   "hint_words": [
+    {
+     "zh": "重要性",
+     "en": "importance"
+    },
+    {
+     "zh": "措施",
+     "en": "measure"
+    },
+    {
+     "zh": "怎么强调都不为过",
+     "en": "cannot be overstated"
+    }
+   ]
   },
   {
    "id": "xie-028",
@@ -8843,7 +10228,22 @@
    "note": "by no means 是否定副词短语，表示“绝不”，位于 be 动词后。independent of 表示“不依赖于”。",
    "difficulty": 3,
    "bank": "emphasis-013",
-   "bank_expr": "by no means"
+   "bank_expr": "by no means",
+   "hint_core": "在线教育离不开稳定的网络",
+   "hint_words": [
+    {
+     "zh": "在线教育",
+     "en": "online education"
+    },
+    {
+     "zh": "绝不",
+     "en": "by no means"
+    },
+    {
+     "zh": "稳定的网络",
+     "en": "a stable internet connection"
+    }
+   ]
   },
   {
    "id": "xie-029",
@@ -8932,7 +10332,22 @@
    "note": "a pressing issue 表示“紧迫的问题”。congestion 是不可数名词，意为“拥堵”。",
    "difficulty": 2,
    "bank": "emphasis-014",
-   "bank_expr": "a pressing issue / concern"
+   "bank_expr": "a pressing issue / concern",
+   "hint_core": "交通拥堵是大城市的紧迫问题",
+   "hint_words": [
+    {
+     "zh": "交通拥堵",
+     "en": "Traffic congestion"
+    },
+    {
+     "zh": "紧迫问题",
+     "en": "a pressing issue"
+    },
+    {
+     "zh": "大城市",
+     "en": "big cities"
+    }
+   ]
   },
   {
    "id": "xie-030",
@@ -9033,7 +10448,22 @@
    "note": "lead to 中的 to 是介词。a lack of 后面接不可数名词或复数。",
    "difficulty": 2,
    "bank": "cause-002",
-   "bank_expr": "lead to…"
+   "bank_expr": "lead to…",
+   "hint_core": "过度用机导致睡眠不足",
+   "hint_words": [
+    {
+     "zh": "过度使用",
+     "en": "Excessive use"
+    },
+    {
+     "zh": "导致",
+     "en": "lead to"
+    },
+    {
+     "zh": "睡眠不足",
+     "en": "a lack of sleep"
+    }
+   ]
   },
   {
    "id": "xie-031",
@@ -9110,7 +10540,22 @@
    "note": "result in 表示“导致”，result from 表示“由……引起”，两者因果方向相反。",
    "difficulty": 2,
    "bank": "cause-003",
-   "bank_expr": "result in… / result from…"
+   "bank_expr": "result in… / result from…",
+   "hint_core": "长期压力可能引发严重健康问题",
+   "hint_words": [
+    {
+     "zh": "长期压力",
+     "en": "Long-term stress"
+    },
+    {
+     "zh": "引发",
+     "en": "result in"
+    },
+    {
+     "zh": "健康问题",
+     "en": "health problems"
+    }
+   ]
   },
   {
    "id": "xie-032",
@@ -9210,7 +10655,26 @@
    "note": "due to 后面接名词。are becoming 是现在进行时，表示逐渐变化。",
    "difficulty": 2,
    "bank": "cause-004",
-   "bank_expr": "due to…"
+   "bank_expr": "due to…",
+   "hint_core": "气候变化使极端天气越来越频繁",
+   "hint_words": [
+    {
+     "zh": "由于",
+     "en": "Due to"
+    },
+    {
+     "zh": "气候变化",
+     "en": "climate change"
+    },
+    {
+     "zh": "极端天气",
+     "en": "extreme weather events"
+    },
+    {
+     "zh": "越来越频繁",
+     "en": "more frequent"
+    }
+   ]
   },
   {
    "id": "xie-033",
@@ -9286,7 +10750,22 @@
    "note": "therefore 是副词，表示结果，句中用逗号隔开。stricter 是 strict 的比较级。",
    "difficulty": 1,
    "bank": "cause-006",
-   "bank_expr": "therefore"
+   "bank_expr": "therefore",
+   "hint_core": "政府需要出台更严格的规定",
+   "hint_words": [
+    {
+     "zh": "因此",
+     "en": "Therefore"
+    },
+    {
+     "zh": "出台",
+     "en": "introduce"
+    },
+    {
+     "zh": "更严格的规定",
+     "en": "stricter regulations"
+    }
+   ]
   },
   {
    "id": "xie-034",
@@ -9416,7 +10895,22 @@
    "note": "which 引导非限制性定语从句，指代前面的整个情况。in turn 表示依次、反过来。",
    "difficulty": 3,
    "bank": "cause-007",
-   "bank_expr": ", which in turn leads to…"
+   "bank_expr": ", which in turn leads to…",
+   "hint_core": "缺乏运动导致肥胖率上升",
+   "hint_words": [
+    {
+     "zh": "缺乏运动",
+     "en": "A lack of exercise"
+    },
+    {
+     "zh": "导致",
+     "en": "leads to"
+    },
+    {
+     "zh": "肥胖率",
+     "en": "obesity rates"
+    }
+   ]
   },
   {
    "id": "xie-035",
@@ -9517,7 +11011,22 @@
    "note": "be attributed to 中 to 是介词。uneven 意为“不均匀的”。",
    "difficulty": 3,
    "bank": "cause-008",
-   "bank_expr": "be attributed to…"
+   "bank_expr": "be attributed to…",
+   "hint_core": "这个问题可归因于教育资源分配不均",
+   "hint_words": [
+    {
+     "zh": "归因于",
+     "en": "be attributed to"
+    },
+    {
+     "zh": "分配不均",
+     "en": "uneven distribution"
+    },
+    {
+     "zh": "教育资源",
+     "en": "educational resources"
+    }
+   ]
   },
   {
    "id": "xie-036",
@@ -9624,7 +11133,18 @@
    "note": "stem from 是不及物动词短语，意为“起源于”。the rich 表示富人这一类人。",
    "difficulty": 3,
    "bank": "cause-010",
-   "bank_expr": "stem from…"
+   "bank_expr": "stem from…",
+   "hint_core": "社会矛盾源于贫富差距",
+   "hint_words": [
+    {
+     "zh": "源于",
+     "en": "stem from"
+    },
+    {
+     "zh": "贫富差距",
+     "en": "the gap between the rich and the poor"
+    }
+   ]
   },
   {
    "id": "xie-037",
@@ -9749,7 +11269,22 @@
    "note": "The main reason for... is that... 用 that 引导表语从句，不要用 because。",
    "difficulty": 3,
    "bank": "cause-012",
-   "bank_expr": "The main reason for … is that…"
+   "bank_expr": "The main reason for … is that…",
+   "hint_core": "这一现象的主因是越来越多的人搬到城市",
+   "hint_words": [
+    {
+     "zh": "主要原因",
+     "en": "The main reason"
+    },
+    {
+     "zh": "这一现象",
+     "en": "this phenomenon"
+    },
+    {
+     "zh": "搬到城市",
+     "en": "moved to cities"
+    }
+   ]
   },
   {
    "id": "xie-038",
@@ -9856,7 +11391,22 @@
    "note": "Since 引导原因状语从句，意为“既然，由于”。demand for 后接名词，表示对……的需求。",
    "difficulty": 3,
    "bank": "cause-013",
-   "bank_expr": "Since / As …, …"
+   "bank_expr": "Since / As …, …",
+   "hint_core": "很多人在家办公，办公楼需求下降",
+   "hint_words": [
+    {
+     "zh": "由于",
+     "en": "Since"
+    },
+    {
+     "zh": "在家办公",
+     "en": "work from home"
+    },
+    {
+     "zh": "需求下降",
+     "en": "the demand for office space has fallen"
+    }
+   ]
   },
   {
    "id": "xie-039",
@@ -9939,7 +11489,22 @@
    "note": "be linked to 表示“与……有联系”。closely 修饰过去分词 linked。",
    "difficulty": 2,
    "bank": "cause-015",
-   "bank_expr": "be closely linked to…"
+   "bank_expr": "be closely linked to…",
+   "hint_core": "社交媒体与青少年焦虑密切相关",
+   "hint_words": [
+    {
+     "zh": "密切相关",
+     "en": "closely linked to"
+    },
+    {
+     "zh": "焦虑",
+     "en": "anxiety"
+    },
+    {
+     "zh": "青少年",
+     "en": "teenagers"
+    }
+   ]
   },
   {
    "id": "xie-040",
@@ -10022,7 +11587,22 @@
    "note": "fuel 在这里是动词，“推动，助长”。have fuelled 是现在完成时，fuelled 是英式拼写。",
    "difficulty": 3,
    "bank": "cause-017",
-   "bank_expr": "fuel…"
+   "bank_expr": "fuel…",
+   "hint_core": "廉价航班促进了国际旅游业增长",
+   "hint_words": [
+    {
+     "zh": "廉价航班",
+     "en": "Cheap flights"
+    },
+    {
+     "zh": "促进",
+     "en": "have fuelled"
+    },
+    {
+     "zh": "国际旅游业",
+     "en": "international tourism"
+    }
+   ]
   },
   {
    "id": "xie-041",
@@ -10122,7 +11702,22 @@
    "note": "For example 放句首引出例子。begin to do 表示开始做某事。",
    "difficulty": 1,
    "bank": "example-001",
-   "bank_expr": "For example, …"
+   "bank_expr": "For example, …",
+   "hint_core": "许多公司已开始提供灵活工时",
+   "hint_words": [
+    {
+     "zh": "例如",
+     "en": "For example"
+    },
+    {
+     "zh": "开始提供",
+     "en": "have begun to offer"
+    },
+    {
+     "zh": "灵活的工作时间",
+     "en": "flexible working hours"
+    }
+   ]
   },
   {
    "id": "xie-042",
@@ -10240,7 +11835,26 @@
    "note": "such as 用来举例，前面是逗号。invest heavily in 表示大量投资于。",
    "difficulty": 2,
    "bank": "example-002",
-   "bank_expr": "such as…"
+   "bank_expr": "such as…",
+   "hint_core": "许多发展中国家在大力发展可再生能源",
+   "hint_words": [
+    {
+     "zh": "发展中国家",
+     "en": "developing countries"
+    },
+    {
+     "zh": "比如",
+     "en": "such as"
+    },
+    {
+     "zh": "大力发展",
+     "en": "investing heavily in"
+    },
+    {
+     "zh": "可再生能源",
+     "en": "renewable energy"
+    }
+   ]
   },
   {
    "id": "xie-043",
@@ -10364,7 +11978,22 @@
    "note": "a case in point 意为“恰当的例子”。冒号后接具体说明。",
    "difficulty": 3,
    "bank": "example-003",
-   "bank_expr": "A case in point is…"
+   "bank_expr": "A case in point is…",
+   "hint_core": "冰岛几乎所有电力都来自可再生能源",
+   "hint_words": [
+    {
+     "zh": "典型的例子",
+     "en": "a case in point"
+    },
+    {
+     "zh": "电力",
+     "en": "electricity"
+    },
+    {
+     "zh": "可再生能源",
+     "en": "renewable sources"
+    }
+   ]
   },
   {
    "id": "xie-044",
@@ -10441,7 +12070,22 @@
    "note": "research 是不可数名词，用单数谓语 shows。reading regularly 是动名词短语作从句主语。",
    "difficulty": 2,
    "bank": "example-006",
-   "bank_expr": "Research shows that…"
+   "bank_expr": "Research shows that…",
+   "hint_core": "定期阅读可以提高专注力",
+   "hint_words": [
+    {
+     "zh": "研究表明",
+     "en": "Research shows"
+    },
+    {
+     "zh": "定期阅读",
+     "en": "reading regularly"
+    },
+    {
+     "zh": "提高专注力",
+     "en": "improve concentration"
+    }
+   ]
   },
   {
    "id": "xie-045",
@@ -10535,7 +12179,22 @@
    "note": "namely 用来具体指出，前面有逗号。official 意为“官方的”。",
    "difficulty": 2,
    "bank": "example-007",
-   "bank_expr": "namely"
+   "bank_expr": "namely",
+   "hint_core": "这个国家有两种官方语言",
+   "hint_words": [
+    {
+     "zh": "官方语言",
+     "en": "official languages"
+    },
+    {
+     "zh": "即",
+     "en": "namely"
+    },
+    {
+     "zh": "英语和法语",
+     "en": "English and French"
+    }
+   ]
   },
   {
    "id": "xie-046",
@@ -10648,7 +12307,22 @@
    "note": "a prime example of 表示“最佳范例”。systems 是复数，所以谓语用 are。",
    "difficulty": 3,
    "bank": "example-008",
-   "bank_expr": "… is a prime example of…"
+   "bank_expr": "… is a prime example of…",
+   "hint_core": "北欧教育体系是公平教育的典范",
+   "hint_words": [
+    {
+     "zh": "教育体系",
+     "en": "education systems"
+    },
+    {
+     "zh": "典范",
+     "en": "a prime example"
+    },
+    {
+     "zh": "公平教育",
+     "en": "fair education"
+    }
+   ]
   },
   {
    "id": "xie-047",
@@ -10772,7 +12446,22 @@
    "note": "According to 后面接信息来源。millions of 表示“数百万”，不加具体数字。",
    "difficulty": 3,
    "bank": "example-013",
-   "bank_expr": "according to…"
+   "bank_expr": "according to…",
+   "hint_core": "空气污染每年导致数百万人过早死亡",
+   "hint_words": [
+    {
+     "zh": "根据",
+     "en": "According to"
+    },
+    {
+     "zh": "空气污染",
+     "en": "air pollution"
+    },
+    {
+     "zh": "过早死亡",
+     "en": "premature deaths"
+    }
+   ]
   },
   {
    "id": "xie-048",
@@ -10849,7 +12538,22 @@
    "note": "particularly 加强程度，等同于 especially。among 后面接一个群体。",
    "difficulty": 2,
    "bank": "example-011",
-   "bank_expr": "This is particularly true of…"
+   "bank_expr": "This is particularly true of…",
+   "hint_core": "这一趋势在年轻人中特别明显",
+   "hint_words": [
+    {
+     "zh": "趋势",
+     "en": "trend"
+    },
+    {
+     "zh": "尤其明显",
+     "en": "particularly clear"
+    },
+    {
+     "zh": "年轻人",
+     "en": "young people"
+    }
+   ]
   },
   {
    "id": "xie-049",
@@ -10937,7 +12641,26 @@
    "note": "Although 引导让步状语从句，主句不能再加 but。remain 作连系动词，后接形容词。",
    "difficulty": 2,
    "bank": "contrast-003",
-   "bank_expr": "Although…, …"
+   "bank_expr": "Although…, …",
+   "hint_core": "线上购物很方便，但实体店仍不可或缺",
+   "hint_words": [
+    {
+     "zh": "尽管",
+     "en": "Although"
+    },
+    {
+     "zh": "线上购物",
+     "en": "online shopping"
+    },
+    {
+     "zh": "实体店",
+     "en": "physical stores"
+    },
+    {
+     "zh": "不可或缺",
+     "en": "remain essential"
+    }
+   ]
   },
   {
    "id": "xie-050",
@@ -11059,7 +12782,26 @@
    "note": "Admittedly 表示承认对方有道理，常与 but 呼应。make sb. feel isolated 中 feel 前省略 to。",
    "difficulty": 3,
    "bank": "contrast-004",
-   "bank_expr": "Admittedly, …"
+   "bank_expr": "Admittedly, …",
+   "hint_core": "远程办公提高了灵活性，但也可能让人孤立",
+   "hint_words": [
+    {
+     "zh": "诚然",
+     "en": "Admittedly"
+    },
+    {
+     "zh": "远程办公",
+     "en": "remote working"
+    },
+    {
+     "zh": "灵活性",
+     "en": "flexibility"
+    },
+    {
+     "zh": "感到孤立",
+     "en": "feel isolated"
+    }
+   ]
   },
   {
    "id": "xie-051",
@@ -11147,7 +12889,22 @@
    "note": "Compared with 后接比较对象，是过去分词短语作状语。limited 在这里是形容词，意为“有限的”。",
    "difficulty": 2,
    "bank": "contrast-005",
-   "bank_expr": "compared with…"
+   "bank_expr": "compared with…",
+   "hint_core": "农村地区的医疗资源较为有限",
+   "hint_words": [
+    {
+     "zh": "与……相比",
+     "en": "Compared with"
+    },
+    {
+     "zh": "农村地区",
+     "en": "rural areas"
+    },
+    {
+     "zh": "医疗资源",
+     "en": "medical resources"
+    }
+   ]
   },
   {
    "id": "xie-052",
@@ -11297,7 +13054,26 @@
    "note": "On the one hand... on the other hand... 用于对比两个方面。lack 是及物动词，不需要加介词。",
    "difficulty": 3,
    "bank": "contrast-006",
-   "bank_expr": "On the one hand, …; on the other hand, …"
+   "bank_expr": "On the one hand, …; on the other hand, …",
+   "hint_core": "网络课程便宜，但缺少面对面互动",
+   "hint_words": [
+    {
+     "zh": "一方面",
+     "en": "On the one hand"
+    },
+    {
+     "zh": "价格便宜",
+     "en": "affordable"
+    },
+    {
+     "zh": "另一方面",
+     "en": "on the other hand"
+    },
+    {
+     "zh": "面对面互动",
+     "en": "face-to-face interaction"
+    }
+   ]
   },
   {
    "id": "xie-053",
@@ -11380,7 +13156,22 @@
    "note": "Despite 是介词，后面接名词，不接从句。continue to do 表示继续做某事。",
    "difficulty": 2,
    "bank": "contrast-007",
-   "bank_expr": "Despite / In spite of + noun / doing"
+   "bank_expr": "Despite / In spite of + noun / doing",
+   "hint_core": "尽管面临挑战，公司收入仍持续增长",
+   "hint_words": [
+    {
+     "zh": "尽管",
+     "en": "Despite"
+    },
+    {
+     "zh": "收入",
+     "en": "revenue"
+    },
+    {
+     "zh": "持续增长",
+     "en": "continues to grow"
+    }
+   ]
   },
   {
    "id": "xie-054",
@@ -11480,7 +13271,22 @@
    "note": "outweigh 是及物动词，意为“超过”，后面不加 than。the benefits 与 the drawbacks 构成对比。",
    "difficulty": 3,
    "bank": "contrast-008",
-   "bank_expr": "outweigh…"
+   "bank_expr": "outweigh…",
+   "hint_core": "远程办公的好处超过了坏处",
+   "hint_words": [
+    {
+     "zh": "在许多情况下",
+     "en": "In many cases"
+    },
+    {
+     "zh": "好处超过坏处",
+     "en": "outweigh the drawbacks"
+    },
+    {
+     "zh": "远程办公",
+     "en": "remote working"
+    }
+   ]
   },
   {
    "id": "xie-055",
@@ -11586,7 +13392,26 @@
    "note": "Unlike 是介词，后面接名词。easy to do 表示“容易做的”，动词用主动形式。",
    "difficulty": 2,
    "bank": "contrast-009",
-   "bank_expr": "Unlike…, …"
+   "bank_expr": "Unlike…, …",
+   "hint_core": "电子书比纸质书更便于携带和搜索",
+   "hint_words": [
+    {
+     "zh": "与……不同",
+     "en": "Unlike"
+    },
+    {
+     "zh": "电子书",
+     "en": "e-books"
+    },
+    {
+     "zh": "便于携带",
+     "en": "easy to carry"
+    },
+    {
+     "zh": "便于搜索",
+     "en": "easy to search"
+    }
+   ]
   },
   {
    "id": "xie-056",
@@ -11645,7 +13470,18 @@
    "note": "a double-edged sword 是习语，意为事物有利有弊。",
    "difficulty": 1,
    "bank": "contrast-018",
-   "bank_expr": "a double-edged sword"
+   "bank_expr": "a double-edged sword",
+   "hint_core": "科技是双刃剑",
+   "hint_words": [
+    {
+     "zh": "科技",
+     "en": "Technology"
+    },
+    {
+     "zh": "双刃剑",
+     "en": "a double-edged sword"
+    }
+   ]
   },
   {
    "id": "xie-057",
@@ -11769,7 +13605,22 @@
    "note": "not only... but also... 连接两个并列的谓语。help sb. do 中 do 前的 to 可省略。",
    "difficulty": 3,
    "bank": "addition-001",
-   "bank_expr": "not only … but also …"
+   "bank_expr": "not only … but also …",
+   "hint_core": "社交媒体既让人保持联系，也帮助小企业拓展市场",
+   "hint_words": [
+    {
+     "zh": "不仅……而且",
+     "en": "not only"
+    },
+    {
+     "zh": "保持联系",
+     "en": "keeps people connected"
+    },
+    {
+     "zh": "拓展市场",
+     "en": "reach new customers"
+    }
+   ]
   },
   {
    "id": "xie-058",
@@ -11851,7 +13702,22 @@
    "note": "Moreover 是正式的递进连接词，放句首后加逗号。volunteering 是动名词作主语。",
    "difficulty": 2,
    "bank": "addition-002",
-   "bank_expr": "Moreover, …"
+   "bank_expr": "Moreover, …",
+   "hint_core": "志愿活动可以帮助学生培养团队合作能力",
+   "hint_words": [
+    {
+     "zh": "此外",
+     "en": "Moreover"
+    },
+    {
+     "zh": "志愿活动",
+     "en": "volunteering"
+    },
+    {
+     "zh": "团队合作",
+     "en": "teamwork skills"
+    }
+   ]
   },
   {
    "id": "xie-059",
@@ -11945,7 +13811,22 @@
    "note": "In addition to 的 to 是介词。consideration 在这里意为“考虑因素”。",
    "difficulty": 2,
    "bank": "addition-003",
-   "bank_expr": "In addition, … / In addition to…"
+   "bank_expr": "In addition, … / In addition to…",
+   "hint_core": "除了成本，时间也是重要考虑因素",
+   "hint_words": [
+    {
+     "zh": "除了",
+     "en": "In addition to"
+    },
+    {
+     "zh": "成本",
+     "en": "cost"
+    },
+    {
+     "zh": "考虑因素",
+     "en": "consideration"
+    }
+   ]
   },
   {
    "id": "xie-060",
@@ -12039,7 +13920,22 @@
    "note": "What is more 是递进的插入语，语气比 Moreover 更口语。significantly 修饰动词 reduce。",
    "difficulty": 3,
    "bank": "addition-006",
-   "bank_expr": "What is more, …"
+   "bank_expr": "What is more, …",
+   "hint_core": "这项技术可以大大减少碳排放",
+   "hint_words": [
+    {
+     "zh": "更重要的是",
+     "en": "What is more"
+    },
+    {
+     "zh": "大大减少",
+     "en": "significantly reduce"
+    },
+    {
+     "zh": "碳排放",
+     "en": "carbon emissions"
+    }
+   ]
   },
   {
    "id": "xie-061",
@@ -12134,7 +14030,22 @@
    "note": "both A and B 作主语时谓语用复数。essential for 后接动名词。",
    "difficulty": 2,
    "bank": "addition-008",
-   "bank_expr": "both … and …"
+   "bank_expr": "both … and …",
+   "hint_core": "运动和健康饮食对保持健康同样重要",
+   "hint_words": [
+    {
+     "zh": "运动",
+     "en": "exercise"
+    },
+    {
+     "zh": "健康的饮食",
+     "en": "a healthy diet"
+    },
+    {
+     "zh": "保持健康",
+     "en": "staying healthy"
+    }
+   ]
   },
   {
    "id": "xie-062",
@@ -12234,7 +14145,22 @@
    "note": "Equally important 作插入语，省略了 is it。need to learn to do 表示需要学会做。",
    "difficulty": 3,
    "bank": "addition-009",
-   "bank_expr": "Equally important, …"
+   "bank_expr": "Equally important, …",
+   "hint_core": "学生需要学会管理自己的时间",
+   "hint_words": [
+    {
+     "zh": "同样重要的是",
+     "en": "Equally important"
+    },
+    {
+     "zh": "学会",
+     "en": "learn"
+    },
+    {
+     "zh": "管理时间",
+     "en": "manage their own time"
+    }
+   ]
   },
   {
    "id": "xie-063",
@@ -12347,7 +14273,22 @@
    "note": "Coupled with 是过去分词短语，意为“再加上”。lead sb. to do 表示导致某人做某事。",
    "difficulty": 3,
    "bank": "addition-011",
-   "bank_expr": "Coupled with…, …"
+   "bank_expr": "Coupled with…, …",
+   "hint_core": "交通拥堵加上空气污染使许多市民搬走",
+   "hint_words": [
+    {
+     "zh": "再加上",
+     "en": "Coupled with"
+    },
+    {
+     "zh": "交通拥堵",
+     "en": "traffic congestion"
+    },
+    {
+     "zh": "搬走",
+     "en": "move away"
+    }
+   ]
   },
   {
    "id": "xie-064",
@@ -12423,7 +14364,22 @@
    "note": "not everyone 表示部分否定。afford 通常和 can 连用，后面接名词。",
    "difficulty": 2,
    "bank": "however-001",
-   "bank_expr": "However, …"
+   "bank_expr": "However, …",
+   "hint_core": "并不是每个人都负担得起私立教育",
+   "hint_words": [
+    {
+     "zh": "然而",
+     "en": "However"
+    },
+    {
+     "zh": "负担得起",
+     "en": "can afford"
+    },
+    {
+     "zh": "私立教育",
+     "en": "private education"
+    }
+   ]
   },
   {
    "id": "xie-065",
@@ -12499,7 +14455,22 @@
    "note": "Nevertheless 表示转折，与 However 类似，但更正式。still 放在助动词后、实义动词前。",
    "difficulty": 2,
    "bank": "however-002",
-   "bank_expr": "Nevertheless, …"
+   "bank_expr": "Nevertheless, …",
+   "hint_core": "传统报纸依然有它的读者",
+   "hint_words": [
+    {
+     "zh": "尽管如此",
+     "en": "Nevertheless"
+    },
+    {
+     "zh": "传统报纸",
+     "en": "traditional newspapers"
+    },
+    {
+     "zh": "读者",
+     "en": "readers"
+    }
+   ]
   },
   {
    "id": "xie-066",
@@ -12598,7 +14569,22 @@
    "note": "On the contrary 用于否定前面的说法。find + 宾语 + 形容词，表示“发现……怎么样”。",
    "difficulty": 3,
    "bank": "however-003",
-   "bank_expr": "On the contrary, …"
+   "bank_expr": "On the contrary, …",
+   "hint_core": "许多学生认为在线课程更累",
+   "hint_words": [
+    {
+     "zh": "恰恰相反",
+     "en": "On the contrary"
+    },
+    {
+     "zh": "认为",
+     "en": "find"
+    },
+    {
+     "zh": "更累",
+     "en": "more tiring"
+    }
+   ]
   },
   {
    "id": "xie-067",
@@ -12692,7 +14678,22 @@
    "note": "rather than 连接两个并列成分。greener 是 green 的比较级。one 代替前面的名词 option。",
    "difficulty": 3,
    "bank": "however-005",
-   "bank_expr": "rather than…"
+   "bank_expr": "rather than…",
+   "hint_core": "他们选择了更环保而不是更便宜的方案",
+   "hint_words": [
+    {
+     "zh": "更环保的方案",
+     "en": "a greener option"
+    },
+    {
+     "zh": "而不是",
+     "en": "rather than"
+    },
+    {
+     "zh": "更便宜的",
+     "en": "a cheaper one"
+    }
+   ]
   },
   {
    "id": "xie-068",
@@ -12774,7 +14775,22 @@
    "note": "Instead 作副词放句首，单独使用。rather than 后面可以接动词原形。",
    "difficulty": 3,
    "bank": "however-006",
-   "bank_expr": "Instead, …"
+   "bank_expr": "Instead, …",
+   "hint_core": "我们应采取行动，而不是抱怨",
+   "hint_words": [
+    {
+     "zh": "与其……不如",
+     "en": "Instead"
+    },
+    {
+     "zh": "采取行动",
+     "en": "take action"
+    },
+    {
+     "zh": "而不是抱怨",
+     "en": "rather than complain"
+    }
+   ]
   },
   {
    "id": "xie-069",
@@ -12874,7 +14890,22 @@
    "note": "That said 用于在承认前一点后作转折，意为“话虽如此”。",
    "difficulty": 3,
    "bank": "however-007",
-   "bank_expr": "That said, …"
+   "bank_expr": "That said, …",
+   "hint_core": "我们不应忽视传统教学的价值",
+   "hint_words": [
+    {
+     "zh": "话虽如此",
+     "en": "That said"
+    },
+    {
+     "zh": "不应该忽视",
+     "en": "should not ignore"
+    },
+    {
+     "zh": "传统教学",
+     "en": "traditional teaching"
+    }
+   ]
   },
   {
    "id": "xie-070",
@@ -12957,7 +14988,22 @@
    "note": "This is not to say that... 用来避免对方误解。useless 是 use 加后缀 -less。",
    "difficulty": 3,
    "bank": "however-009",
-   "bank_expr": "This is not to say that…"
+   "bank_expr": "This is not to say that…",
+   "hint_core": "这不是说技术毫无用处",
+   "hint_words": [
+    {
+     "zh": "这并不是说",
+     "en": "This is not to say"
+    },
+    {
+     "zh": "技术",
+     "en": "technology"
+    },
+    {
+     "zh": "毫无用处",
+     "en": "useless"
+    }
+   ]
   },
   {
    "id": "xie-071",
@@ -13069,7 +15115,22 @@
    "note": "Contrary to 后面接名词。be good at 中 at 是介词，后接动名词。",
    "difficulty": 3,
    "bank": "however-010",
-   "bank_expr": "Contrary to popular belief, …"
+   "bank_expr": "Contrary to popular belief, …",
+   "hint_core": "很多老年人其实擅长使用智能手机",
+   "hint_words": [
+    {
+     "zh": "与普遍看法相反",
+     "en": "Contrary to popular belief"
+    },
+    {
+     "zh": "擅长",
+     "en": "good at"
+    },
+    {
+     "zh": "智能手机",
+     "en": "smartphones"
+    }
+   ]
   },
   {
    "id": "xie-072",
@@ -13170,7 +15231,26 @@
    "note": "if 条件句中从句用一般现在时，主句用将来时。deteriorate 意为“恶化”。",
    "difficulty": 2,
    "bank": "condition-001",
-   "bank_expr": "If …, … will / would…"
+   "bank_expr": "If …, … will / would…",
+   "hint_core": "政府不行动，空气质量将恶化",
+   "hint_words": [
+    {
+     "zh": "如果不",
+     "en": "If"
+    },
+    {
+     "zh": "采取行动",
+     "en": "take action"
+    },
+    {
+     "zh": "空气质量",
+     "en": "air quality"
+    },
+    {
+     "zh": "恶化",
+     "en": "deteriorate"
+    }
+   ]
   },
   {
    "id": "xie-073",
@@ -13270,7 +15350,22 @@
    "note": "Unless 相当于 if not。从句里已经包含否定，不要再用 not。",
    "difficulty": 3,
    "bank": "condition-002",
-   "bank_expr": "Unless…, …"
+   "bank_expr": "Unless…, …",
+   "hint_core": "除非减少用水，否则许多地区将缺水",
+   "hint_words": [
+    {
+     "zh": "除非",
+     "en": "Unless"
+    },
+    {
+     "zh": "用水量",
+     "en": "water consumption"
+    },
+    {
+     "zh": "缺水",
+     "en": "water shortages"
+    }
+   ]
   },
   {
    "id": "xie-074",
@@ -13365,7 +15460,22 @@
    "note": "provided that 表示“只要”，引导条件状语从句。make progress 中 progress 不可数。",
    "difficulty": 3,
    "bank": "condition-003",
-   "bank_expr": "provided that…"
+   "bank_expr": "provided that…",
+   "hint_core": "只要有足够支持，每个学生都能进步",
+   "hint_words": [
+    {
+     "zh": "只要",
+     "en": "Provided that"
+    },
+    {
+     "zh": "足够的支持",
+     "en": "enough support"
+    },
+    {
+     "zh": "取得进步",
+     "en": "make progress"
+    }
+   ]
   },
   {
    "id": "xie-075",
@@ -13436,7 +15546,22 @@
    "note": "Without 是介词，后接名词，表示假设条件。funding 是不可数名词。",
    "difficulty": 2,
    "bank": "condition-004",
-   "bank_expr": "Without…, …"
+   "bank_expr": "Without…, …",
+   "hint_core": "没有充足资金，项目就无法继续",
+   "hint_words": [
+    {
+     "zh": "没有",
+     "en": "Without"
+    },
+    {
+     "zh": "充足的资金",
+     "en": "sufficient funding"
+    },
+    {
+     "zh": "无法继续",
+     "en": "cannot continue"
+    }
+   ]
   },
   {
    "id": "xie-076",
@@ -13529,7 +15654,22 @@
    "note": "otherwise 是副词，表示“否则”，前面常用分号隔开。get worse 是“变得更糟”。",
    "difficulty": 3,
    "bank": "condition-005",
-   "bank_expr": "Otherwise, …"
+   "bank_expr": "Otherwise, …",
+   "hint_core": "我们必须现在行动，否则情况会更糟",
+   "hint_words": [
+    {
+     "zh": "现在就行动",
+     "en": "act now"
+    },
+    {
+     "zh": "否则",
+     "en": "otherwise"
+    },
+    {
+     "zh": "变得更糟",
+     "en": "get worse"
+    }
+   ]
   },
   {
    "id": "xie-077",
@@ -13635,7 +15775,22 @@
    "note": "Even if 引导假设性的让步状语从句。fell 是过去式，主句用 would，表示与现实相反的可能性。",
    "difficulty": 3,
    "bank": "condition-006",
-   "bank_expr": "Even if…, …"
+   "bank_expr": "Even if…, …",
+   "hint_core": "即使价格下降，很多人也不会买",
+   "hint_words": [
+    {
+     "zh": "即使",
+     "en": "Even if"
+    },
+    {
+     "zh": "价格下降",
+     "en": "prices fell"
+    },
+    {
+     "zh": "不会购买",
+     "en": "would still not buy"
+    }
+   ]
   },
   {
    "id": "xie-078",
@@ -13741,7 +15896,26 @@
    "note": "will be flooded 是被动语态的将来时。by 加时间表示“到……时为止”。",
    "difficulty": 3,
    "bank": "condition-007",
-   "bank_expr": "If this trend continues, …"
+   "bank_expr": "If this trend continues, …",
+   "hint_core": "若这一趋势继续，许多海岸城市将被淹没",
+   "hint_words": [
+    {
+     "zh": "如果",
+     "en": "If"
+    },
+    {
+     "zh": "这一趋势",
+     "en": "this trend"
+    },
+    {
+     "zh": "海岸城市",
+     "en": "coastal cities"
+    },
+    {
+     "zh": "被淹没",
+     "en": "will be flooded"
+    }
+   ]
   },
   {
    "id": "xie-079",
@@ -13859,7 +16033,22 @@
    "note": "In conclusion 用于总结段。play one's part 意为“尽自己的一份力”。",
    "difficulty": 2,
    "bank": "summary-001",
-   "bank_expr": "In conclusion, …"
+   "bank_expr": "In conclusion, …",
+   "hint_core": "政府和个人都应为保护环境出力",
+   "hint_words": [
+    {
+     "zh": "总之",
+     "en": "In conclusion"
+    },
+    {
+     "zh": "尽自己的一份力",
+     "en": "play their part"
+    },
+    {
+     "zh": "保护环境",
+     "en": "protecting the environment"
+    }
+   ]
   },
   {
    "id": "xie-080",
@@ -13947,7 +16136,22 @@
    "note": "Overall 单独作副词，放句首。outweigh 是及物动词，不加介词。",
    "difficulty": 2,
    "bank": "summary-003",
-   "bank_expr": "Overall, …"
+   "bank_expr": "Overall, …",
+   "hint_core": "远程教育的优势大于劣势",
+   "hint_words": [
+    {
+     "zh": "总的来说",
+     "en": "Overall"
+    },
+    {
+     "zh": "优势大于劣势",
+     "en": "outweigh its disadvantages"
+    },
+    {
+     "zh": "远程教育",
+     "en": "distance education"
+    }
+   ]
   },
   {
    "id": "xie-081",
@@ -14047,7 +16251,22 @@
    "note": "On balance 表示“权衡之后”。the better option 在两者之间比较，用 better 而不是 best。",
    "difficulty": 3,
    "bank": "summary-004",
-   "bank_expr": "On balance, …"
+   "bank_expr": "On balance, …",
+   "hint_core": "居家办公是更好的选择",
+   "hint_words": [
+    {
+     "zh": "权衡之后",
+     "en": "On balance"
+    },
+    {
+     "zh": "居家办公",
+     "en": "working from home"
+    },
+    {
+     "zh": "更好的选择",
+     "en": "the better option"
+    }
+   ]
   },
   {
    "id": "xie-082",
@@ -14129,7 +16348,22 @@
    "note": "All things considered 是独立主格结构，意为“综合考虑”。prioritise 是英式拼写，美式为 prioritize。",
    "difficulty": 3,
    "bank": "summary-005",
-   "bank_expr": "All things considered, …"
+   "bank_expr": "All things considered, …",
+   "hint_core": "我们应优先发展公共交通",
+   "hint_words": [
+    {
+     "zh": "综合考虑",
+     "en": "All things considered"
+    },
+    {
+     "zh": "优先发展",
+     "en": "should prioritise"
+    },
+    {
+     "zh": "公共交通",
+     "en": "public transport"
+    }
+   ]
   },
   {
    "id": "xie-083",
@@ -14266,7 +16500,22 @@
    "note": "It can be concluded that... 是正式的结论句。one of the most effective means 中 means 单复数同形，这里指“手段”。",
    "difficulty": 3,
    "bank": "summary-007",
-   "bank_expr": "It can be concluded that…"
+   "bank_expr": "It can be concluded that…",
+   "hint_core": "教育投入是国家发展最有效的手段之一",
+   "hint_words": [
+    {
+     "zh": "可以得出结论",
+     "en": "It can be concluded"
+    },
+    {
+     "zh": "教育投入",
+     "en": "investment in education"
+    },
+    {
+     "zh": "最有效的手段",
+     "en": "the most effective means"
+    }
+   ]
   },
   {
    "id": "xie-084",
@@ -14396,7 +16645,26 @@
    "note": "an increasing number of 后接可数名词复数，谓语用复数。In recent years 常与现在完成时连用。",
    "difficulty": 2,
    "bank": "intro-001",
-   "bank_expr": "In recent years, …"
+   "bank_expr": "In recent years, …",
+   "hint_core": "越来越多的人开始关注心理健康",
+   "hint_words": [
+    {
+     "zh": "近年来",
+     "en": "In recent years"
+    },
+    {
+     "zh": "越来越多",
+     "en": "an increasing number"
+    },
+    {
+     "zh": "关注",
+     "en": "pay attention to"
+    },
+    {
+     "zh": "心理健康",
+     "en": "mental health"
+    }
+   ]
   },
   {
    "id": "xie-085",
@@ -14490,7 +16758,22 @@
    "note": "When it comes to 的 to 是介词，后接名词。everyone 谓语用单数。",
    "difficulty": 2,
    "bank": "intro-002",
-   "bank_expr": "When it comes to…, …"
+   "bank_expr": "When it comes to…, …",
+   "hint_core": "环境保护人人有责",
+   "hint_words": [
+    {
+     "zh": "说到",
+     "en": "When it comes to"
+    },
+    {
+     "zh": "环境保护",
+     "en": "environmental protection"
+    },
+    {
+     "zh": "有责任",
+     "en": "has a responsibility"
+    }
+   ]
   },
   {
    "id": "xie-086",
@@ -14585,7 +16868,22 @@
    "note": "With 加名词短语表示“随着”。have changed 是现在完成时，dramatically 修饰动词。",
    "difficulty": 2,
    "bank": "intro-006",
-   "bank_expr": "With the rapid development of…, …"
+   "bank_expr": "With the rapid development of…, …",
+   "hint_core": "科技的飞速发展改变了人们的生活方式",
+   "hint_words": [
+    {
+     "zh": "随着……的飞速发展",
+     "en": "With the rapid development of"
+    },
+    {
+     "zh": "生活方式",
+     "en": "lifestyles"
+    },
+    {
+     "zh": "巨大变化",
+     "en": "changed dramatically"
+    }
+   ]
   },
   {
    "id": "xie-087",
@@ -14698,7 +16996,22 @@
    "note": "Whether 引导主语从句。has long been 中 long 是副词，放在助动词和 been 之间。",
    "difficulty": 3,
    "bank": "intro-004",
-   "bank_expr": "… has long been a subject of debate"
+   "bank_expr": "… has long been a subject of debate",
+   "hint_core": "远程办公应否成为常态，一直是争论的话题",
+   "hint_words": [
+    {
+     "zh": "是否",
+     "en": "Whether"
+    },
+    {
+     "zh": "常态",
+     "en": "the norm"
+    },
+    {
+     "zh": "争论的话题",
+     "en": "a subject of debate"
+    }
+   ]
   },
   {
    "id": "xie-088",
@@ -14799,7 +17112,22 @@
    "note": "growing concern 是不可数用法，不加冠词。influence on 表示对……的影响。",
    "difficulty": 2,
    "bank": "intro-005",
-   "bank_expr": "There is growing concern about…"
+   "bank_expr": "There is growing concern about…",
+   "hint_core": "人们担心社交媒体对儿童的影响",
+   "hint_words": [
+    {
+     "zh": "越来越担心",
+     "en": "growing concern"
+    },
+    {
+     "zh": "影响",
+     "en": "influence"
+    },
+    {
+     "zh": "儿童",
+     "en": "children"
+    }
+   ]
   },
   {
    "id": "xie-089",
@@ -14894,7 +17222,22 @@
    "note": "Over the past few decades 与现在完成时搭配。population 作主语时通常用单数。",
    "difficulty": 2,
    "bank": "intro-009",
-   "bank_expr": "Over the past few decades, …"
+   "bank_expr": "Over the past few decades, …",
+   "hint_core": "过去几十年里全球人口增长迅速",
+   "hint_words": [
+    {
+     "zh": "在过去的几十年里",
+     "en": "Over the past few decades"
+    },
+    {
+     "zh": "全球人口",
+     "en": "global population"
+    },
+    {
+     "zh": "增长迅速",
+     "en": "has grown rapidly"
+    }
+   ]
   },
   {
    "id": "xie-090",
@@ -14995,7 +17338,26 @@
    "note": "have an impact on 表示对……有影响。prolonged 意为“长时间的”。",
    "difficulty": 2,
    "bank": "trend-001",
-   "bank_expr": "have a(n) (significant) impact on…"
+   "bank_expr": "have a(n) (significant) impact on…",
+   "hint_core": "长时间使用电子设备会严重影响视力",
+   "hint_words": [
+    {
+     "zh": "长时间使用",
+     "en": "Prolonged use"
+    },
+    {
+     "zh": "电子设备",
+     "en": "electronic devices"
+    },
+    {
+     "zh": "严重影响",
+     "en": "a serious impact"
+    },
+    {
+     "zh": "视力",
+     "en": "eyesight"
+    }
+   ]
   },
   {
    "id": "xie-091",
@@ -15083,7 +17445,22 @@
    "note": "play a role in 后面的 in 是介词，接动名词。crucial 意为“至关重要的”。",
    "difficulty": 2,
    "bank": "trend-002",
-   "bank_expr": "play a(n) (crucial) role in…"
+   "bank_expr": "play a(n) (crucial) role in…",
+   "hint_core": "教师在塑造学生品格方面起着关键作用",
+   "hint_words": [
+    {
+     "zh": "起着至关重要的作用",
+     "en": "play a crucial role"
+    },
+    {
+     "zh": "塑造",
+     "en": "shaping"
+    },
+    {
+     "zh": "品格",
+     "en": "character"
+    }
+   ]
   },
   {
    "id": "xie-092",
@@ -15207,7 +17584,22 @@
    "note": "There has been a sharp rise in... 是描述趋势的句式，rise in 后接变化的对象。",
    "difficulty": 3,
    "bank": "trend-004",
-   "bank_expr": "There has been a (sharp) rise / increase in…"
+   "bank_expr": "There has been a (sharp) rise / increase in…",
+   "hint_core": "电动汽车的销量大幅上升",
+   "hint_words": [
+    {
+     "zh": "大幅上升",
+     "en": "a sharp rise"
+    },
+    {
+     "zh": "销量",
+     "en": "sales"
+    },
+    {
+     "zh": "电动汽车",
+     "en": "electric vehicles"
+    }
+   ]
   },
   {
    "id": "xie-093",
@@ -15324,7 +17716,22 @@
    "note": "be on the rise 表示“在上升”。be likely to do 表示“很可能做某事”。",
    "difficulty": 2,
    "bank": "trend-005",
-   "bank_expr": "be on the rise"
+   "bank_expr": "be on the rise",
+   "hint_core": "远程办公越来越流行，这一趋势还会继续",
+   "hint_words": [
+    {
+     "zh": "在上升",
+     "en": "is on the rise"
+    },
+    {
+     "zh": "趋势",
+     "en": "this trend"
+    },
+    {
+     "zh": "很可能继续",
+     "en": "is likely to continue"
+    }
+   ]
   },
   {
    "id": "xie-094",
@@ -15407,7 +17814,22 @@
    "note": "pose a threat to 是搭配，意为“对……构成威胁”。",
    "difficulty": 2,
    "bank": "trend-008",
-   "bank_expr": "pose a threat to…"
+   "bank_expr": "pose a threat to…",
+   "hint_core": "空气污染对公共健康构成严重威胁",
+   "hint_words": [
+    {
+     "zh": "空气污染",
+     "en": "Air pollution"
+    },
+    {
+     "zh": "构成威胁",
+     "en": "poses a serious threat"
+    },
+    {
+     "zh": "公共健康",
+     "en": "public health"
+    }
+   ]
   },
   {
    "id": "xie-095",
@@ -15513,7 +17935,22 @@
    "note": "In the long run 表示“从长远看”。investing in education 是动名词短语作主语。",
    "difficulty": 2,
    "bank": "trend-010",
-   "bank_expr": "in the long run"
+   "bank_expr": "in the long run",
+   "hint_core": "投资教育会带来更大的经济回报",
+   "hint_words": [
+    {
+     "zh": "从长远来看",
+     "en": "In the long run"
+    },
+    {
+     "zh": "投资教育",
+     "en": "investing in education"
+    },
+    {
+     "zh": "经济回报",
+     "en": "economic returns"
+    }
+   ]
   },
   {
    "id": "xie-096",
@@ -15584,7 +18021,22 @@
    "note": "far-reaching 是复合形容词，意为“影响深远的”。consequences for 表示对……的后果。",
    "difficulty": 3,
    "bank": "trend-011",
-   "bank_expr": "have far-reaching consequences for…"
+   "bank_expr": "have far-reaching consequences for…",
+   "hint_core": "过度砍伐森林会对生态系统造成深远后果",
+   "hint_words": [
+    {
+     "zh": "过度砍伐森林",
+     "en": "Excessive deforestation"
+    },
+    {
+     "zh": "深远后果",
+     "en": "far-reaching consequences"
+    },
+    {
+     "zh": "生态系统",
+     "en": "ecosystems"
+    }
+   ]
   },
   {
    "id": "xie-097",
@@ -15679,7 +18131,22 @@
    "note": "be expected to do 是被动结构。the way many industries operate 中 way 后面省略了 in which。",
    "difficulty": 3,
    "bank": "trend-015",
-   "bank_expr": "be expected to…"
+   "bank_expr": "be expected to…",
+   "hint_core": "人工智能将改变许多行业的工作方式",
+   "hint_words": [
+    {
+     "zh": "人工智能",
+     "en": "Artificial intelligence"
+    },
+    {
+     "zh": "预计将",
+     "en": "is expected to"
+    },
+    {
+     "zh": "改变",
+     "en": "transform"
+    }
+   ]
   },
   {
    "id": "xie-098",
@@ -15762,7 +18229,22 @@
    "note": "take measures to do 是常用搭配。to reduce 是不定式作目的状语。",
    "difficulty": 2,
    "bank": "suggestion-003",
-   "bank_expr": "take (effective) measures to…"
+   "bank_expr": "take (effective) measures to…",
+   "hint_core": "政府应采取有效措施减少塑料垃圾",
+   "hint_words": [
+    {
+     "zh": "采取有效措施",
+     "en": "take effective measures"
+    },
+    {
+     "zh": "减少",
+     "en": "reduce"
+    },
+    {
+     "zh": "塑料垃圾",
+     "en": "plastic waste"
+    }
+   ]
   },
   {
    "id": "xie-099",
@@ -15857,7 +18339,22 @@
    "note": "One possible solution is to do 用 to do 作表语。provide sb. with sth. 表示为某人提供某物。",
    "difficulty": 3,
    "bank": "suggestion-004",
-   "bank_expr": "One possible solution is to…"
+   "bank_expr": "One possible solution is to…",
+   "hint_core": "一个可行办法是提供更便宜的公共交通",
+   "hint_words": [
+    {
+     "zh": "可行的办法",
+     "en": "One possible solution"
+    },
+    {
+     "zh": "提供",
+     "en": "provide"
+    },
+    {
+     "zh": "更便宜的公共交通",
+     "en": "cheaper public transport"
+    }
+   ]
   },
   {
    "id": "xie-100",
@@ -15945,7 +18442,22 @@
    "note": "raise awareness of 表示“提高对……的认识”。help sb. do 中 do 前 to 省略。",
    "difficulty": 3,
    "bank": "suggestion-006",
-   "bank_expr": "raise awareness of…"
+   "bank_expr": "raise awareness of…",
+   "hint_core": "学校应帮助学生提高网络安全意识",
+   "hint_words": [
+    {
+     "zh": "帮助学生",
+     "en": "help students"
+    },
+    {
+     "zh": "提高认识",
+     "en": "raise awareness of"
+    },
+    {
+     "zh": "网络安全",
+     "en": "online safety"
+    }
+   ]
   },
   {
    "id": "xie-101",
@@ -16046,7 +18558,22 @@
    "note": "strike a balance between A and B 表示在 A 和 B 之间取得平衡。",
    "difficulty": 3,
    "bank": "suggestion-008",
-   "bank_expr": "strike a balance between … and …"
+   "bank_expr": "strike a balance between … and …",
+   "hint_core": "经济发展与环境保护需取得平衡",
+   "hint_words": [
+    {
+     "zh": "取得平衡",
+     "en": "strike a balance"
+    },
+    {
+     "zh": "经济发展",
+     "en": "economic growth"
+    },
+    {
+     "zh": "环境保护",
+     "en": "environmental protection"
+    }
+   ]
   },
   {
    "id": "xie-102",
@@ -16136,7 +18663,18 @@
    "note": "It is high time that 后面的从句用过去式表示虚拟，意思是该做而尚未做。",
    "difficulty": 3,
    "bank": "suggestion-010",
-   "bank_expr": "It is high time (that)…"
+   "bank_expr": "It is high time (that)…",
+   "hint_core": "政府该认真对待气候变化了",
+   "hint_words": [
+    {
+     "zh": "现在是……的时候了",
+     "en": "It is high time"
+    },
+    {
+     "zh": "认真对待",
+     "en": "took climate change seriously"
+    }
+   ]
   },
   {
    "id": "xie-103",
@@ -16225,7 +18763,18 @@
    "note": "Priority should be given to... 是被动语态，to 是介词。those who 引导定语从句。",
    "difficulty": 3,
    "bank": "suggestion-012",
-   "bank_expr": "Priority should be given to…"
+   "bank_expr": "Priority should be given to…",
+   "hint_core": "应优先考虑最需要帮助的人",
+   "hint_words": [
+    {
+     "zh": "应当优先考虑",
+     "en": "Priority should be given to"
+    },
+    {
+     "zh": "最需要帮助的人",
+     "en": "those who need help most"
+    }
+   ]
   },
   {
    "id": "xie-104",
@@ -16313,7 +18862,22 @@
    "note": "In most cases 表示“多数情况下”，是缓和语气的限定。better 是 well 的比较级，修饰 learn。",
    "difficulty": 2,
    "bank": "hedge-005",
-   "bank_expr": "In most cases, …"
+   "bank_expr": "In most cases, …",
+   "hint_core": "学生在小班里学习效果更好",
+   "hint_words": [
+    {
+     "zh": "大多数情况下",
+     "en": "In most cases"
+    },
+    {
+     "zh": "学习效果更好",
+     "en": "learn better"
+    },
+    {
+     "zh": "小班",
+     "en": "smaller classes"
+    }
+   ]
   },
   {
    "id": "xie-105",
@@ -16390,7 +18954,22 @@
    "note": "tend to do 表示倾向。more stressed 是 stressed 的比较级。",
    "difficulty": 2,
    "bank": "hedge-002",
-   "bank_expr": "tend to…"
+   "bank_expr": "tend to…",
+   "hint_core": "成年人比孩子更容易感到压力",
+   "hint_words": [
+    {
+     "zh": "往往",
+     "en": "tend to"
+    },
+    {
+     "zh": "更容易感到压力",
+     "en": "more stressed"
+    },
+    {
+     "zh": "成年人",
+     "en": "Adults"
+    }
+   ]
   },
   {
    "id": "xie-106",
@@ -16467,7 +19046,22 @@
    "note": "appear to do 表示“似乎……”。work for 表示“对……有效”。",
    "difficulty": 2,
    "bank": "hedge-004",
-   "bank_expr": "appear to / seem to…"
+   "bank_expr": "appear to / seem to…",
+   "hint_core": "这种方法似乎对大多数学生有效",
+   "hint_words": [
+    {
+     "zh": "似乎",
+     "en": "appears to"
+    },
+    {
+     "zh": "有效",
+     "en": "work"
+    },
+    {
+     "zh": "大多数学生",
+     "en": "most students"
+    }
+   ]
   },
   {
    "id": "xie-107",
@@ -16561,7 +19155,22 @@
    "note": "Generally speaking 是分词短语作状语。be open to 表示“乐于接受”，to 是介词。",
    "difficulty": 2,
    "bank": "hedge-012",
-   "bank_expr": "Generally speaking, …"
+   "bank_expr": "Generally speaking, …",
+   "hint_core": "年轻人更容易接受新技术",
+   "hint_words": [
+    {
+     "zh": "总体来说",
+     "en": "Generally speaking"
+    },
+    {
+     "zh": "更容易接受",
+     "en": "more open to"
+    },
+    {
+     "zh": "新技术",
+     "en": "new technology"
+    }
+   ]
   },
   {
    "id": "xie-108",
@@ -16656,7 +19265,22 @@
    "note": "not necessarily 是部分否定，意为“不一定”。",
    "difficulty": 2,
    "bank": "hedge-008",
-   "bank_expr": "not necessarily"
+   "bank_expr": "not necessarily",
+   "hint_core": "这不一定意味着学生不努力",
+   "hint_words": [
+    {
+     "zh": "并不一定",
+     "en": "does not necessarily"
+    },
+    {
+     "zh": "意味着",
+     "en": "mean"
+    },
+    {
+     "zh": "不努力",
+     "en": "not working hard"
+    }
+   ]
   },
   {
    "id": "xie-109",
@@ -16756,7 +19380,18 @@
    "note": "with the exception of 表示“除……之外”。passed 在此是及物动词。",
    "difficulty": 2,
    "bank": "hedge-017",
-   "bank_expr": "with the exception of…"
+   "bank_expr": "with the exception of…",
+   "hint_core": "除少数例外，学生都通过了考试",
+   "hint_words": [
+    {
+     "zh": "除了……以外",
+     "en": "With the exception of"
+    },
+    {
+     "zh": "通过了考试",
+     "en": "passed the exam"
+    }
+   ]
   },
   {
    "id": "xue-001",
@@ -16867,7 +19502,22 @@
     }
    ],
    "note": "one of the most + 最高级 + 复数名词 是常用结构。ways of doing 表示“……的方式”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "教育是改善个人和社会命运的有效途径",
+   "hint_words": [
+    {
+     "zh": "教育",
+     "en": "Education"
+    },
+    {
+     "zh": "最有效的途径",
+     "en": "the most effective ways"
+    },
+    {
+     "zh": "改善",
+     "en": "improving"
+    }
+   ]
   },
   {
    "id": "xue-002",
@@ -16983,7 +19633,22 @@
     }
    ],
    "note": "curricula 是 curriculum 的复数。to meet 是不定式，表示目的。labour 是英式拼写。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "许多大学正在调整课程以适应劳动力市场需求",
+   "hint_words": [
+    {
+     "zh": "调整课程",
+     "en": "adjusting their curricula"
+    },
+    {
+     "zh": "适应",
+     "en": "to meet"
+    },
+    {
+     "zh": "劳动力市场需求",
+     "en": "the needs of the labour market"
+    }
+   ]
   },
   {
    "id": "xue-003",
@@ -17057,7 +19722,22 @@
     }
    ],
    "note": "more 在这里是代词，作 learn 的宾语。often 放在动词前。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "学生在小组讨论中往往学到更多",
+   "hint_words": [
+    {
+     "zh": "往往",
+     "en": "often"
+    },
+    {
+     "zh": "学到更多",
+     "en": "learn more"
+    },
+    {
+     "zh": "小组讨论",
+     "en": "group discussions"
+    }
+   ]
   },
   {
    "id": "xue-004",
@@ -17155,7 +19835,22 @@
     }
    ],
    "note": "allow sb. to do 表示允许某人做某事。at one's own pace 表示“按自己的节奏”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "个性化学习让学生按自己的节奏进步",
+   "hint_words": [
+    {
+     "zh": "个性化学习",
+     "en": "Personalised learning"
+    },
+    {
+     "zh": "让……能够",
+     "en": "allows"
+    },
+    {
+     "zh": "按自己的节奏",
+     "en": "at their own pace"
+    }
+   ]
   },
   {
    "id": "xue-005",
@@ -17259,7 +19954,22 @@
     }
    ],
    "note": "not only... but also 连接两个并列的动词短语。inspire sth. in sb. 表示激发某人的某种品质。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "教师既要传授知识，也要激发好奇心",
+   "hint_words": [
+    {
+     "zh": "不仅……而且",
+     "en": "not only"
+    },
+    {
+     "zh": "传授知识",
+     "en": "deliver knowledge"
+    },
+    {
+     "zh": "激发好奇心",
+     "en": "inspire curiosity"
+    }
+   ]
   },
   {
    "id": "xue-006",
@@ -17363,7 +20073,22 @@
     }
    ],
    "note": "enable sb. to do 表示使某人能够做某事。low-income 是复合形容词，连字符连接。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "免费高等教育能让更多低收入家庭的学生上大学",
+   "hint_words": [
+    {
+     "zh": "免费的高等教育",
+     "en": "Free higher education"
+    },
+    {
+     "zh": "使能够",
+     "en": "enables"
+    },
+    {
+     "zh": "低收入家庭",
+     "en": "low-income families"
+    }
+   ]
   },
   {
    "id": "xue-007",
@@ -17443,7 +20168,22 @@
     }
    ],
    "note": "consistent 意为“持续的”。cramming 指临时突击学习。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "语言学习需要持续练习，而不是临时抱佛脚",
+   "hint_words": [
+    {
+     "zh": "语言学习",
+     "en": "Language learning"
+    },
+    {
+     "zh": "持续的练习",
+     "en": "consistent practice"
+    },
+    {
+     "zh": "临时抱佛脚",
+     "en": "last-minute cramming"
+    }
+   ]
   },
   {
    "id": "xue-008",
@@ -17518,7 +20258,22 @@
     }
    ],
    "note": "fully 修饰 reflect，放在 cannot 之后。a student's ability 用所有格表示所属。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "考试成绩并不能完全反映学生的能力",
+   "hint_words": [
+    {
+     "zh": "考试成绩",
+     "en": "Exam results"
+    },
+    {
+     "zh": "完全反映",
+     "en": "fully reflect"
+    },
+    {
+     "zh": "能力",
+     "en": "ability"
+    }
+   ]
   },
   {
    "id": "xue-009",
@@ -17604,7 +20359,22 @@
     }
    ],
    "note": "extracurricular 意为“课外的”。help sb. do 中 do 前可省 to。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "适度的课外活动有助于培养团队精神",
+   "hint_words": [
+    {
+     "zh": "适度的",
+     "en": "Moderate"
+    },
+    {
+     "zh": "课外活动",
+     "en": "extracurricular activities"
+    },
+    {
+     "zh": "团队精神",
+     "en": "a team spirit"
+    }
+   ]
   },
   {
    "id": "xue-010",
@@ -17691,7 +20461,22 @@
     }
    ],
    "note": "worry that... 表示担心某事。workload 是不可数名词，意为“工作量”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "很多家长担心孩子课业负担太重",
+   "hint_words": [
+    {
+     "zh": "担心",
+     "en": "worry"
+    },
+    {
+     "zh": "课业负担",
+     "en": "workload"
+    },
+    {
+     "zh": "太重",
+     "en": "too heavy"
+    }
+   ]
   },
   {
    "id": "xue-011",
@@ -17772,7 +20557,22 @@
     }
    ],
    "note": "vital for 表示“对……至关重要”。development 是不可数名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "早期阅读习惯对语言发展很重要",
+   "hint_words": [
+    {
+     "zh": "早期阅读习惯",
+     "en": "Early reading habits"
+    },
+    {
+     "zh": "至关重要",
+     "en": "vital for"
+    },
+    {
+     "zh": "语言发展",
+     "en": "language development"
+    }
+   ]
   },
   {
    "id": "xue-012",
@@ -17835,7 +20635,18 @@
     }
    ],
    "note": "counselling 是英式拼写，美式是 counseling。provide 直接接宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "学校应提供更多心理咨询服务",
+   "hint_words": [
+    {
+     "zh": "提供",
+     "en": "provide"
+    },
+    {
+     "zh": "心理咨询",
+     "en": "counselling services"
+    }
+   ]
   },
   {
    "id": "xue-013",
@@ -17934,7 +20745,22 @@
     }
    ],
    "note": "Choosing 开头的动名词短语作主语。than 前后结构要平行，都用动名词。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "选对专业比选名校更重要",
+   "hint_words": [
+    {
+     "zh": "选择合适的专业",
+     "en": "Choosing the right major"
+    },
+    {
+     "zh": "更重要",
+     "en": "more important than"
+    },
+    {
+     "zh": "名校",
+     "en": "a famous university"
+    }
+   ]
   },
   {
    "id": "xue-014",
@@ -18015,7 +20841,22 @@
     }
    ],
    "note": "the way doctors diagnose diseases 中 doctors diagnose diseases 是定语从句，省略了 in which。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "人工智能正在改变疾病诊断方式",
+   "hint_words": [
+    {
+     "zh": "人工智能",
+     "en": "Artificial intelligence"
+    },
+    {
+     "zh": "正在改变",
+     "en": "is changing"
+    },
+    {
+     "zh": "诊断疾病",
+     "en": "diagnose diseases"
+    }
+   ]
   },
   {
    "id": "xue-015",
@@ -18096,7 +20937,22 @@
     }
    ],
    "note": "have become 是现在完成时。indispensable 意为“不可缺少的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "智能手机已成为现代生活不可或缺的一部分",
+   "hint_words": [
+    {
+     "zh": "智能手机",
+     "en": "Smartphones"
+    },
+    {
+     "zh": "不可或缺的一部分",
+     "en": "an indispensable part"
+    },
+    {
+     "zh": "现代生活",
+     "en": "modern life"
+    }
+   ]
   },
   {
    "id": "xue-016",
@@ -18200,7 +21056,22 @@
     }
    ],
    "note": "the number of 后接复数名词，谓语用单数。significantly 修饰 reduce。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "自动驾驶汽车有望大幅减少交通事故",
+   "hint_words": [
+    {
+     "zh": "自动驾驶汽车",
+     "en": "Self-driving cars"
+    },
+    {
+     "zh": "有望",
+     "en": "are expected to"
+    },
+    {
+     "zh": "交通事故",
+     "en": "traffic accidents"
+    }
+   ]
   },
   {
    "id": "xue-017",
@@ -18298,7 +21169,22 @@
     }
    ],
    "note": "make + 宾语 + 形容词，表示使怎么样。than ever before 表示“比以往任何时候都”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "网络让获取信息变得前所未有地容易",
+   "hint_words": [
+    {
+     "zh": "互联网",
+     "en": "The internet"
+    },
+    {
+     "zh": "更容易获取",
+     "en": "easier to access"
+    },
+    {
+     "zh": "前所未有",
+     "en": "than ever before"
+    }
+   ]
   },
   {
    "id": "xue-018",
@@ -18396,7 +21282,22 @@
     }
    ],
    "note": "which 指代前面整个事实，引导非限制性定语从句。dependent on 表示“依赖”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "人们越来越依赖技术，这也带来隐私问题",
+   "hint_words": [
+    {
+     "zh": "越来越依赖",
+     "en": "increasingly dependent on"
+    },
+    {
+     "zh": "技术",
+     "en": "technology"
+    },
+    {
+     "zh": "隐私问题",
+     "en": "privacy concerns"
+    }
+   ]
   },
   {
    "id": "xue-019",
@@ -18499,7 +21400,22 @@
     }
    ],
    "note": "make + 宾语 + 形容词比较级。risks 常用复数。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "在线支付让购物更方便，也带来安全隐患",
+   "hint_words": [
+    {
+     "zh": "在线支付",
+     "en": "Online payment"
+    },
+    {
+     "zh": "更方便",
+     "en": "more convenient"
+    },
+    {
+     "zh": "安全隐患",
+     "en": "security risks"
+    }
+   ]
   },
   {
    "id": "xue-020",
@@ -18580,7 +21496,22 @@
     }
    ],
    "note": "may be replaced 是情态动词的被动语态。more and more 表示越来越多。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "越来越多的工作可能被机器取代",
+   "hint_words": [
+    {
+     "zh": "越来越多",
+     "en": "More and more"
+    },
+    {
+     "zh": "被取代",
+     "en": "be replaced"
+    },
+    {
+     "zh": "机器",
+     "en": "machines"
+    }
+   ]
   },
   {
    "id": "xue-021",
@@ -18685,7 +21616,22 @@
     }
    ],
    "note": "are becoming 是现在进行时，表示正在变成。requirement 在这里意为“基本要求”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "编程能力正成为未来职场的基本技能",
+   "hint_words": [
+    {
+     "zh": "编程能力",
+     "en": "Coding skills"
+    },
+    {
+     "zh": "基本技能",
+     "en": "a basic requirement"
+    },
+    {
+     "zh": "未来职场",
+     "en": "the workplace of the future"
+    }
+   ]
   },
   {
    "id": "xue-022",
@@ -18777,7 +21723,26 @@
     }
    ],
    "note": "information 是不可数名词，谓语用单数。alarming 修饰 speed，表示“令人担忧的”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "虚假信息在社交平台上传播很快",
+   "hint_words": [
+    {
+     "zh": "虚假信息",
+     "en": "False information"
+    },
+    {
+     "zh": "传播",
+     "en": "spreads"
+    },
+    {
+     "zh": "惊人的速度",
+     "en": "an alarming speed"
+    },
+    {
+     "zh": "社交平台",
+     "en": "social platforms"
+    }
+   ]
   },
   {
    "id": "xue-023",
@@ -18863,7 +21828,22 @@
     }
    ],
    "note": "software 不可数。make + 宾语 + 形容词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "远程会议软件使跨国合作更高效",
+   "hint_words": [
+    {
+     "zh": "远程会议软件",
+     "en": "Video conferencing software"
+    },
+    {
+     "zh": "跨国合作",
+     "en": "international cooperation"
+    },
+    {
+     "zh": "更高效",
+     "en": "more efficient"
+    }
+   ]
   },
   {
    "id": "xue-024",
@@ -18962,7 +21942,22 @@
     }
    ],
    "note": "be held accountable for 表示“对……负责”，被动语态。users' 是复数所有格。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "科技公司应对用户数据安全负责",
+   "hint_words": [
+    {
+     "zh": "科技公司",
+     "en": "Technology companies"
+    },
+    {
+     "zh": "应当负责",
+     "en": "should be held accountable for"
+    },
+    {
+     "zh": "数据安全",
+     "en": "the security of users' data"
+    }
+   ]
   },
   {
    "id": "xue-025",
@@ -19042,7 +22037,22 @@
     }
    ],
    "note": "wearable 意为“可穿戴的”。monitor 在此是动词，“监测”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "可穿戴设备可以帮助人们监测健康",
+   "hint_words": [
+    {
+     "zh": "可穿戴设备",
+     "en": "Wearable devices"
+    },
+    {
+     "zh": "帮助",
+     "en": "can help"
+    },
+    {
+     "zh": "监测健康",
+     "en": "monitor their health"
+    }
+   ]
   },
   {
    "id": "xue-026",
@@ -19151,7 +22161,22 @@
     }
    ],
    "note": "find it difficult to do 中 it 是形式宾语，真正的宾语是后面的不定式。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "很多老年人觉得学习新技术很困难",
+   "hint_words": [
+    {
+     "zh": "老年人",
+     "en": "elderly people"
+    },
+    {
+     "zh": "觉得很难",
+     "en": "find it difficult"
+    },
+    {
+     "zh": "学习使用",
+     "en": "learn to use"
+    }
+   ]
   },
   {
    "id": "xue-027",
@@ -19238,7 +22263,22 @@
     }
    ],
    "note": "facing humanity 是现在分词短语作定语，修饰 challenges。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "气候变化是人类面临的最严峻挑战之一",
+   "hint_words": [
+    {
+     "zh": "气候变化",
+     "en": "Climate change"
+    },
+    {
+     "zh": "最严峻的挑战",
+     "en": "the greatest challenges"
+    },
+    {
+     "zh": "人类",
+     "en": "humanity"
+    }
+   ]
   },
   {
    "id": "xue-028",
@@ -19325,7 +22365,22 @@
     }
    ],
    "note": "single-use 意为“一次性的”。helps protect 中 help 后 to 可省。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "减少一次性塑料有助于保护海洋生态",
+   "hint_words": [
+    {
+     "zh": "减少使用",
+     "en": "Reducing the use"
+    },
+    {
+     "zh": "一次性塑料",
+     "en": "single-use plastics"
+    },
+    {
+     "zh": "保护海洋生态",
+     "en": "protect marine ecosystems"
+    }
+   ]
   },
   {
    "id": "xue-029",
@@ -19445,7 +22500,22 @@
     }
    ],
    "note": "两个动词 improve 和 ease 共用主语。air quality 是不可数名词。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "城市绿化可以改善空气质量、缓解热岛效应",
+   "hint_words": [
+    {
+     "zh": "城市绿化",
+     "en": "Urban greening"
+    },
+    {
+     "zh": "改善空气质量",
+     "en": "improve air quality"
+    },
+    {
+     "zh": "热岛效应",
+     "en": "urban heat island effect"
+    }
+   ]
   },
   {
    "id": "xue-030",
@@ -19544,7 +22614,22 @@
     }
    ],
    "note": "has fallen 是 fall 的现在完成时。over the past decade 与现在完成时搭配。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "可再生能源的成本在过去十年大幅下降",
+   "hint_words": [
+    {
+     "zh": "可再生能源",
+     "en": "renewable energy"
+    },
+    {
+     "zh": "大幅下降",
+     "en": "has fallen sharply"
+    },
+    {
+     "zh": "过去十年",
+     "en": "over the past decade"
+    }
+   ]
   },
   {
    "id": "xue-031",
@@ -19619,7 +22704,22 @@
     }
    ],
    "note": "species 单复数同形。because of 后接名词短语。endangered 意为“濒危的”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "许多物种因栖息地破坏而濒临灭绝",
+   "hint_words": [
+    {
+     "zh": "物种",
+     "en": "species"
+    },
+    {
+     "zh": "濒临灭绝",
+     "en": "endangered"
+    },
+    {
+     "zh": "栖息地破坏",
+     "en": "habitat destruction"
+    }
+   ]
   },
   {
    "id": "xue-032",
@@ -19705,7 +22805,22 @@
     }
    ],
    "note": "by doing 表示方式。less 是 little 的比较级，作副词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "个人可通过少开车来减少碳排放",
+   "hint_words": [
+    {
+     "zh": "个人",
+     "en": "Individuals"
+    },
+    {
+     "zh": "减少碳排放",
+     "en": "reduce carbon emissions"
+    },
+    {
+     "zh": "少开车",
+     "en": "driving less"
+    }
+   ]
   },
   {
    "id": "xue-033",
@@ -19797,7 +22912,22 @@
     }
    ],
    "note": "billions of 表示“数十亿”。around the world 作地点状语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "水资源短缺已影响全球数十亿人",
+   "hint_words": [
+    {
+     "zh": "水资源短缺",
+     "en": "Water shortages"
+    },
+    {
+     "zh": "影响",
+     "en": "affect"
+    },
+    {
+     "zh": "数十亿人",
+     "en": "billions of people"
+    }
+   ]
   },
   {
    "id": "xue-034",
@@ -19907,7 +23037,26 @@
     }
    ],
    "note": "have a responsibility to do 表示有责任做。cope with 意为“应对”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "发达国家有责任帮助发展中国家应对气候",
+   "hint_words": [
+    {
+     "zh": "发达国家",
+     "en": "Developed countries"
+    },
+    {
+     "zh": "有责任",
+     "en": "have a responsibility"
+    },
+    {
+     "zh": "应对",
+     "en": "cope with"
+    },
+    {
+     "zh": "气候变化",
+     "en": "climate change"
+    }
+   ]
   },
   {
    "id": "xue-035",
@@ -19999,7 +23148,22 @@
     }
    ],
    "note": "not only 和 but also 连接两个动词短语，主语 recycling 为动名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "回收利用既能节约资源，又能减少垃圾填埋",
+   "hint_words": [
+    {
+     "zh": "回收利用",
+     "en": "Recycling"
+    },
+    {
+     "zh": "节约资源",
+     "en": "saves resources"
+    },
+    {
+     "zh": "减少垃圾填埋",
+     "en": "reduces landfill waste"
+    }
+   ]
   },
   {
    "id": "xue-036",
@@ -20068,7 +23232,22 @@
     }
    ],
    "note": "increasingly 修饰形容词 common，表示“越来越”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "极端天气正变得越来越频繁",
+   "hint_words": [
+    {
+     "zh": "极端天气事件",
+     "en": "Extreme weather events"
+    },
+    {
+     "zh": "变得",
+     "en": "are becoming"
+    },
+    {
+     "zh": "越来越频繁",
+     "en": "increasingly common"
+    }
+   ]
   },
   {
    "id": "xue-037",
@@ -20155,7 +23334,22 @@
     }
    ],
    "note": "noticeably 修饰 relieve。Using... 作主语时视为单数。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "使用公共交通可以明显减轻城市交通压力",
+   "hint_words": [
+    {
+     "zh": "使用公共交通",
+     "en": "Using public transport"
+    },
+    {
+     "zh": "明显减轻",
+     "en": "noticeably relieve"
+    },
+    {
+     "zh": "交通压力",
+     "en": "traffic pressure"
+    }
+   ]
   },
   {
    "id": "xue-038",
@@ -20212,7 +23406,22 @@
     }
    ],
    "note": "deforestation 意为“森林砍伐”。worsen 是及物动词，“使恶化”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "森林砍伐加剧全球变暖",
+   "hint_words": [
+    {
+     "zh": "森林砍伐",
+     "en": "Deforestation"
+    },
+    {
+     "zh": "加剧",
+     "en": "has worsened"
+    },
+    {
+     "zh": "全球变暖",
+     "en": "global warming"
+    }
+   ]
   },
   {
    "id": "xue-039",
@@ -20310,7 +23519,22 @@
     }
    ],
    "note": "lead sb. to do 表示使某人去做。rising 是现在分词作定语。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "环保意识提高使更多消费者选择可持续产品",
+   "hint_words": [
+    {
+     "zh": "环保意识",
+     "en": "environmental awareness"
+    },
+    {
+     "zh": "导致",
+     "en": "has led"
+    },
+    {
+     "zh": "可持续产品",
+     "en": "sustainable products"
+    }
+   ]
   },
   {
    "id": "xue-040",
@@ -20391,7 +23615,22 @@
     }
    ],
    "note": "the risk of 后接疾病名称。heart disease 是不可数名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "规律运动有助于降低心脏病风险",
+   "hint_words": [
+    {
+     "zh": "规律的运动",
+     "en": "Regular exercise"
+    },
+    {
+     "zh": "有助于降低",
+     "en": "helps lower"
+    },
+    {
+     "zh": "心脏病风险",
+     "en": "the risk of heart disease"
+    }
+   ]
   },
   {
    "id": "xue-041",
@@ -20472,7 +23711,22 @@
     }
    ],
    "note": "affect 是及物动词，不加介词。both A and B 连接两个名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "睡眠不足影响注意力和记忆力",
+   "hint_words": [
+    {
+     "zh": "睡眠不足",
+     "en": "A lack of sleep"
+    },
+    {
+     "zh": "影响",
+     "en": "affects"
+    },
+    {
+     "zh": "注意力和记忆力",
+     "en": "concentration and memory"
+    }
+   ]
   },
   {
    "id": "xue-042",
@@ -20553,7 +23807,22 @@
     }
    ],
    "note": "essential for 后接名词或动名词。balanced 是过去分词作形容词，意为“均衡的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "均衡饮食对保持健康至关重要",
+   "hint_words": [
+    {
+     "zh": "均衡的饮食",
+     "en": "A balanced diet"
+    },
+    {
+     "zh": "至关重要",
+     "en": "essential for"
+    },
+    {
+     "zh": "保持健康",
+     "en": "maintaining good health"
+    }
+   ]
   },
   {
    "id": "xue-043",
@@ -20634,7 +23903,22 @@
     }
    ],
    "note": "as ... as 表示同等程度。just 加强语气。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "心理与身体健康同样重要",
+   "hint_words": [
+    {
+     "zh": "心理健康",
+     "en": "Mental health"
+    },
+    {
+     "zh": "同样重要",
+     "en": "just as important as"
+    },
+    {
+     "zh": "身体健康",
+     "en": "physical health"
+    }
+   ]
   },
   {
    "id": "xue-044",
@@ -20721,7 +24005,22 @@
     }
    ],
    "note": "the likelihood of 表示“……的可能性”，后接名词。chronic 意为“慢性的”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "长期久坐会增加患慢性病的可能",
+   "hint_words": [
+    {
+     "zh": "长期久坐",
+     "en": "Sitting for long periods"
+    },
+    {
+     "zh": "增加可能性",
+     "en": "increases the likelihood"
+    },
+    {
+     "zh": "慢性病",
+     "en": "chronic diseases"
+    }
+   ]
   },
   {
    "id": "xue-045",
@@ -20820,7 +24119,18 @@
     }
    ],
    "note": "give up doing 表示放弃做某事。be under pressure 表示处于压力之下。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "很多人在工作压力大时会放弃锻炼",
+   "hint_words": [
+    {
+     "zh": "放弃锻炼",
+     "en": "give up exercising"
+    },
+    {
+     "zh": "工作压力大",
+     "en": "under heavy work pressure"
+    }
+   ]
   },
   {
    "id": "xue-046",
@@ -20919,7 +24229,22 @@
     }
    ],
    "note": "ways to do 表示“做……的方法”。infectious 意为“传染性的”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "疫苗接种是预防传染病的有效手段",
+   "hint_words": [
+    {
+     "zh": "疫苗接种",
+     "en": "Vaccination"
+    },
+    {
+     "zh": "最有效的手段",
+     "en": "the most effective ways"
+    },
+    {
+     "zh": "预防传染病",
+     "en": "prevent infectious diseases"
+    }
+   ]
   },
   {
    "id": "xue-047",
@@ -20988,7 +24313,18 @@
     }
    ],
    "note": "invest in 后接投入的领域。more 作状语。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "政府应加大对公共卫生的投入",
+   "hint_words": [
+    {
+     "zh": "加大对……的投入",
+     "en": "invest more in"
+    },
+    {
+     "zh": "公共卫生",
+     "en": "public health"
+    }
+   ]
   },
   {
    "id": "xue-048",
@@ -21075,7 +24411,22 @@
     }
    ],
    "note": "one of the leading causes of 是固定表达。lung cancer 不可数。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "吸烟是肺癌的主要原因之一",
+   "hint_words": [
+    {
+     "zh": "吸烟",
+     "en": "Smoking"
+    },
+    {
+     "zh": "主要原因",
+     "en": "the leading causes"
+    },
+    {
+     "zh": "肺癌",
+     "en": "lung cancer"
+    }
+   ]
   },
   {
    "id": "xue-049",
@@ -21174,7 +24525,22 @@
     }
    ],
    "note": "pay attention to 的 to 是介词。are paying 是现在进行时，表示一段时间内的趋势。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "越来越多的年轻人开始关注饮食习惯",
+   "hint_words": [
+    {
+     "zh": "越来越多",
+     "en": "More and more"
+    },
+    {
+     "zh": "关注",
+     "en": "paying attention to"
+    },
+    {
+     "zh": "饮食习惯",
+     "en": "eating habits"
+    }
+   ]
   },
   {
    "id": "xue-050",
@@ -21255,7 +24621,22 @@
     }
    ],
    "note": "Drinking enough water 作主语，谓语用单数 has。benefit for 表示对……有益。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "适量饮水对身体有好处",
+   "hint_words": [
+    {
+     "zh": "适量饮水",
+     "en": "Drinking enough water"
+    },
+    {
+     "zh": "有诸多好处",
+     "en": "has many benefits"
+    },
+    {
+     "zh": "对身体",
+     "en": "for the body"
+    }
+   ]
   },
   {
    "id": "xue-051",
@@ -21342,7 +24723,22 @@
     }
    ],
    "note": "stare at 表示“盯着”。eye strain 是不可数名词，意为“眼疲劳”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "长时间盯屏幕会导致眼疲劳",
+   "hint_words": [
+    {
+     "zh": "盯着屏幕",
+     "en": "Staring at screens"
+    },
+    {
+     "zh": "长时间",
+     "en": "for long hours"
+    },
+    {
+     "zh": "眼睛疲劳",
+     "en": "eye strain"
+    }
+   ]
   },
   {
    "id": "xue-052",
@@ -21428,7 +24824,22 @@
     }
    ],
    "note": "maintain 意为“保持”。recover faster 中 faster 是副词比较级。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "保持积极心态有助于更快康复",
+   "hint_words": [
+    {
+     "zh": "保持积极的心态",
+     "en": "Maintaining a positive attitude"
+    },
+    {
+     "zh": "有助于",
+     "en": "can help"
+    },
+    {
+     "zh": "更快康复",
+     "en": "recover faster"
+    }
+   ]
   },
   {
    "id": "xue-053",
@@ -21509,7 +24920,22 @@
     }
    ],
    "note": "put pressure on 表示给……带来压力。urbanisation 是英式拼写。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "城市化进程加快给住房和交通带来压力",
+   "hint_words": [
+    {
+     "zh": "快速城市化",
+     "en": "Rapid urbanisation"
+    },
+    {
+     "zh": "带来压力",
+     "en": "has put pressure on"
+    },
+    {
+     "zh": "住房和交通",
+     "en": "housing and transport"
+    }
+   ]
   },
   {
    "id": "xue-054",
@@ -21601,7 +25027,18 @@
     }
    ],
    "note": "give sb. sth. 是双宾语结构。a sense of 表示“……的意识”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "志愿服务增强社会责任感",
+   "hint_words": [
+    {
+     "zh": "志愿服务",
+     "en": "Volunteering"
+    },
+    {
+     "zh": "社会责任感",
+     "en": "a stronger sense of social responsibility"
+    }
+   ]
   },
   {
    "id": "xue-055",
@@ -21706,7 +25143,18 @@
     }
    ],
    "note": "the gap between A and B 表示 A 与 B 之间的差距。widen 是不及物动词，表示变宽。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "贫富差距在许多国家不断扩大",
+   "hint_words": [
+    {
+     "zh": "贫富差距",
+     "en": "The gap between the rich and the poor"
+    },
+    {
+     "zh": "不断扩大",
+     "en": "is widening"
+    }
+   ]
   },
   {
    "id": "xue-056",
@@ -21793,7 +25241,22 @@
     }
    ],
    "note": "ageing 是英式拼写，美式为 aging。enormous 意为“巨大的”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "人口老龄化给医疗系统带来巨大压力",
+   "hint_words": [
+    {
+     "zh": "人口老龄化",
+     "en": "An ageing population"
+    },
+    {
+     "zh": "巨大压力",
+     "en": "enormous pressure"
+    },
+    {
+     "zh": "医疗系统",
+     "en": "the healthcare system"
+    }
+   ]
   },
   {
    "id": "xue-057",
@@ -21868,7 +25331,22 @@
     }
    ],
    "note": "bond 在这里是“联系，纽带”，常用复数。neighbours 是英式拼写。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "社区活动增强邻里联系",
+   "hint_words": [
+    {
+     "zh": "社区活动",
+     "en": "Community activities"
+    },
+    {
+     "zh": "增强",
+     "en": "strengthen"
+    },
+    {
+     "zh": "邻里联系",
+     "en": "the bonds between neighbours"
+    }
+   ]
   },
   {
    "id": "xue-058",
@@ -21948,7 +25426,22 @@
     }
    ],
    "note": "offer sth. to sb. 表示向某人提供某物。equal 意为“平等的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "公共图书馆提供平等的学习机会",
+   "hint_words": [
+    {
+     "zh": "公共图书馆",
+     "en": "Public libraries"
+    },
+    {
+     "zh": "提供",
+     "en": "offer"
+    },
+    {
+     "zh": "平等的学习机会",
+     "en": "equal learning opportunities"
+    }
+   ]
   },
   {
    "id": "xue-059",
@@ -22059,7 +25552,22 @@
     }
    ],
    "note": "is reflected in 是被动语态。how it treats... 是介词 in 的宾语从句。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "国家的发展水平体现在如何对待弱势群体",
+   "hint_words": [
+    {
+     "zh": "发展水平",
+     "en": "level of development"
+    },
+    {
+     "zh": "体现在",
+     "en": "is often reflected in"
+    },
+    {
+     "zh": "弱势群体",
+     "en": "vulnerable groups"
+    }
+   ]
   },
   {
    "id": "xue-060",
@@ -22167,7 +25675,22 @@
     }
    ],
    "note": "make it easier for sb. to do 中 it 是形式宾语。views 在此是“观点”。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "社交媒体让人们更容易表达观点",
+   "hint_words": [
+    {
+     "zh": "社交媒体",
+     "en": "Social media"
+    },
+    {
+     "zh": "更容易",
+     "en": "makes it easier"
+    },
+    {
+     "zh": "表达观点",
+     "en": "express their views"
+    }
+   ]
   },
   {
    "id": "xue-061",
@@ -22254,7 +25777,22 @@
     }
    ],
    "note": "be concerned that... 表示担心。tourism 是不可数名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "一些人担心旅游业会破坏当地传统",
+   "hint_words": [
+    {
+     "zh": "担心",
+     "en": "are concerned"
+    },
+    {
+     "zh": "旅游业",
+     "en": "tourism"
+    },
+    {
+     "zh": "破坏当地传统",
+     "en": "damage local traditions"
+    }
+   ]
   },
   {
    "id": "xue-062",
@@ -22341,7 +25879,22 @@
     }
    ],
    "note": "lead to 的 to 是介词。more frequent 修饰 exchange。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "全球化使文化交流更加频繁",
+   "hint_words": [
+    {
+     "zh": "全球化",
+     "en": "Globalisation"
+    },
+    {
+     "zh": "导致",
+     "en": "has led to"
+    },
+    {
+     "zh": "文化交流",
+     "en": "exchange between different cultures"
+    }
+   ]
   },
   {
    "id": "xue-063",
@@ -22440,7 +25993,22 @@
     }
    ],
    "note": "the fall in 表示……的下降。be related to 表示“与……有关”，partly 修饰 related。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "犯罪率下降与经济好转有一定关系",
+   "hint_words": [
+    {
+     "zh": "犯罪率下降",
+     "en": "The fall in the crime rate"
+    },
+    {
+     "zh": "部分相关",
+     "en": "partly related to"
+    },
+    {
+     "zh": "经济复苏",
+     "en": "economic recovery"
+    }
+   ]
   },
   {
    "id": "xue-064",
@@ -22533,7 +26101,26 @@
     }
    ],
    "note": "have the right to 后接名词。a good education 中 education 指受教育的经历，可加 a。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "每个公民都有权接受良好的教育和医疗",
+   "hint_words": [
+    {
+     "zh": "每个公民",
+     "en": "Every citizen"
+    },
+    {
+     "zh": "有权",
+     "en": "has the right to"
+    },
+    {
+     "zh": "良好的教育",
+     "en": "a good education"
+    },
+    {
+     "zh": "医疗服务",
+     "en": "healthcare"
+    }
+   ]
   },
   {
    "id": "xue-065",
@@ -22626,7 +26213,22 @@
     }
    ],
    "note": "work-life balance 是复合名词。concern for 表示“对……的关注”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "工作与生活的平衡已成为上班族关注的话题",
+   "hint_words": [
+    {
+     "zh": "工作与生活的平衡",
+     "en": "Work-life balance"
+    },
+    {
+     "zh": "关注的话题",
+     "en": "a major concern"
+    },
+    {
+     "zh": "上班族",
+     "en": "office workers"
+    }
+   ]
   },
   {
    "id": "ri-001",
@@ -22706,7 +26308,22 @@
     }
    ],
    "note": "get up 是短语动词，意为起床。at 加具体时间，every morning 作时间状语。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我每天七点起床",
+   "hint_words": [
+    {
+     "zh": "起床",
+     "en": "get up"
+    },
+    {
+     "zh": "七点",
+     "en": "seven o'clock"
+    },
+    {
+     "zh": "每天早上",
+     "en": "every morning"
+    }
+   ]
   },
   {
    "id": "ri-002",
@@ -22811,7 +26428,22 @@
     }
    ],
    "note": "how to get to 是“疑问词加不定式”结构，作 tell 的宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "去火车站怎么走",
+   "hint_words": [
+    {
+     "zh": "请问",
+     "en": "Excuse me"
+    },
+    {
+     "zh": "告诉我",
+     "en": "tell me"
+    },
+    {
+     "zh": "去火车站",
+     "en": "get to the train station"
+    }
+   ]
   },
   {
    "id": "ri-003",
@@ -22909,7 +26541,26 @@
     }
    ],
    "note": "would like to 比 want to 更礼貌。book a flight 表示订机票。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我想订明天去悉尼的机票",
+   "hint_words": [
+    {
+     "zh": "想要",
+     "en": "would like to"
+    },
+    {
+     "zh": "订机票",
+     "en": "book a flight"
+    },
+    {
+     "zh": "去悉尼",
+     "en": "to Sydney"
+    },
+    {
+     "zh": "明天",
+     "en": "tomorrow"
+    }
+   ]
   },
   {
    "id": "ri-004",
@@ -22990,7 +26641,22 @@
     }
    ],
    "note": "in a smaller size 表示“小一号的”。in 在这里表示规格、颜色等。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这件外套有小一号吗",
+   "hint_words": [
+    {
+     "zh": "外套",
+     "en": "coat"
+    },
+    {
+     "zh": "有没有",
+     "en": "Do you have"
+    },
+    {
+     "zh": "小一点的尺码",
+     "en": "a smaller size"
+    }
+   ]
   },
   {
    "id": "ri-005",
@@ -23059,7 +26725,22 @@
     }
    ],
    "note": "service 是不可数名词，作主语时谓语用单数。excellent 比 very good 更地道。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这家餐厅服务很好",
+   "hint_words": [
+    {
+     "zh": "服务",
+     "en": "service"
+    },
+    {
+     "zh": "这家餐厅",
+     "en": "this restaurant"
+    },
+    {
+     "zh": "非常好",
+     "en": "excellent"
+    }
+   ]
   },
   {
    "id": "ri-006",
@@ -23134,7 +26815,22 @@
     }
    ],
    "note": "move the meeting to 表示把会议改到某个时间。next Tuesday 前不加介词。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "能不能把会议改到下周二",
+   "hint_words": [
+    {
+     "zh": "改到",
+     "en": "move"
+    },
+    {
+     "zh": "会议",
+     "en": "the meeting"
+    },
+    {
+     "zh": "下周二",
+     "en": "next Tuesday"
+    }
+   ]
   },
   {
    "id": "ri-007",
@@ -23240,7 +26936,22 @@
     }
    ],
    "note": "so 表示结果。a bit tired 中 a bit 修饰形容词，意为“有点”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我昨晚没睡好，所以今天有点累",
+   "hint_words": [
+    {
+     "zh": "没睡好",
+     "en": "did not sleep well"
+    },
+    {
+     "zh": "昨晚",
+     "en": "last night"
+    },
+    {
+     "zh": "有点累",
+     "en": "a bit tired"
+    }
+   ]
   },
   {
    "id": "ri-008",
@@ -23315,7 +27026,22 @@
     }
    ],
    "note": "am learning 是现在进行时，表示当前阶段在做的事。how to cook 是疑问词加不定式。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我在学做中国菜",
+   "hint_words": [
+    {
+     "zh": "正在学",
+     "en": "am learning"
+    },
+    {
+     "zh": "怎么做",
+     "en": "how to cook"
+    },
+    {
+     "zh": "中国菜",
+     "en": "Chinese food"
+    }
+   ]
   },
   {
    "id": "ri-009",
@@ -23373,7 +27099,22 @@
     }
    ],
    "note": "Would you mind doing...? 是礼貌的请求，mind 后面接动名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你介意关上窗户吗",
+   "hint_words": [
+    {
+     "zh": "你介意",
+     "en": "Would you mind"
+    },
+    {
+     "zh": "关上",
+     "en": "closing"
+    },
+    {
+     "zh": "窗户",
+     "en": "the window"
+    }
+   ]
   },
   {
    "id": "ri-010",
@@ -23485,7 +27226,22 @@
     }
    ],
    "note": "have a picnic 表示野餐。Let us 引出建议。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "周末天气好，我们去公园野餐吧",
+   "hint_words": [
+    {
+     "zh": "天气不错",
+     "en": "weather is lovely"
+    },
+    {
+     "zh": "野餐",
+     "en": "have a picnic"
+    },
+    {
+     "zh": "公园",
+     "en": "the park"
+    }
+   ]
   },
   {
    "id": "ri-011",
@@ -23554,7 +27310,22 @@
     }
    ],
    "note": "run out of 表示用完，主语是人或物。is running 用进行时表示快要用完。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "手机快没电了",
+   "hint_words": [
+    {
+     "zh": "手机",
+     "en": "phone"
+    },
+    {
+     "zh": "快没电了",
+     "en": "is running out of"
+    },
+    {
+     "zh": "电量",
+     "en": "battery"
+    }
+   ]
   },
   {
    "id": "ri-012",
@@ -23629,7 +27400,22 @@
     }
    ],
    "note": "turn down 表示调小，turn up 表示调大。a little 修饰动作。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "请把音量调小一点",
+   "hint_words": [
+    {
+     "zh": "调小",
+     "en": "turn down"
+    },
+    {
+     "zh": "音量",
+     "en": "the volume"
+    },
+    {
+     "zh": "一点",
+     "en": "a little"
+    }
+   ]
   },
   {
    "id": "ri-013",
@@ -23686,7 +27472,18 @@
     }
    ],
    "note": "be allergic to 表示“对……过敏”，to 是介词。seafood 不可数。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我海鲜过敏",
+   "hint_words": [
+    {
+     "zh": "对……过敏",
+     "en": "am allergic to"
+    },
+    {
+     "zh": "海鲜",
+     "en": "seafood"
+    }
+   ]
   },
   {
    "id": "ri-014",
@@ -23771,7 +27568,22 @@
     }
    ],
    "note": "usually 是频率副词，放在动词前。go to the gym 里 the gym 是特指常去的健身房。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "下班后我通常去健身房",
+   "hint_words": [
+    {
+     "zh": "下班后",
+     "en": "After work"
+    },
+    {
+     "zh": "通常",
+     "en": "usually"
+    },
+    {
+     "zh": "去健身房",
+     "en": "go to the gym"
+    }
+   ]
   },
   {
    "id": "ri-015",
@@ -23857,7 +27669,22 @@
     }
    ],
    "note": "have already sent 是现在完成时，强调结果。send sth. to sb. 表示发给某人。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我已把文件发到你的邮箱",
+   "hint_words": [
+    {
+     "zh": "已经发送",
+     "en": "have already sent"
+    },
+    {
+     "zh": "文件",
+     "en": "the file"
+    },
+    {
+     "zh": "邮箱",
+     "en": "your email"
+    }
+   ]
   },
   {
    "id": "ri-016",
@@ -23920,7 +27747,22 @@
     }
    ],
    "note": "Is there... 询问是否存在。pharmacy 是英式说法，美式常用 drugstore。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这附近有药店吗",
+   "hint_words": [
+    {
+     "zh": "有没有",
+     "en": "Is there"
+    },
+    {
+     "zh": "药店",
+     "en": "a pharmacy"
+    },
+    {
+     "zh": "这附近",
+     "en": "near here"
+    }
+   ]
   },
   {
    "id": "ri-017",
@@ -24011,7 +27853,22 @@
     }
    ],
    "note": "by credit card 表示用信用卡，in cash 表示用现金，介词不同。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你可以用信用卡或现金付款",
+   "hint_words": [
+    {
+     "zh": "付款",
+     "en": "can pay"
+    },
+    {
+     "zh": "用信用卡",
+     "en": "by credit card"
+    },
+    {
+     "zh": "用现金",
+     "en": "in cash"
+    }
+   ]
   },
   {
    "id": "ri-018",
@@ -24097,7 +27954,22 @@
     }
    ],
    "note": "in advance 表示提前。a week in advance 说明提前多久。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们需提前一周预订座位",
+   "hint_words": [
+    {
+     "zh": "预订",
+     "en": "book"
+    },
+    {
+     "zh": "座位",
+     "en": "seats"
+    },
+    {
+     "zh": "提前一个星期",
+     "en": "a week in advance"
+    }
+   ]
   },
   {
    "id": "ri-019",
@@ -24178,7 +28050,18 @@
     }
    ],
    "note": "since 引导的从句用一般过去式，主句用现在完成时。like doing 表示喜欢做某事。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我从小喜欢画画",
+   "hint_words": [
+    {
+     "zh": "喜欢画画",
+     "en": "have liked drawing"
+    },
+    {
+     "zh": "从小",
+     "en": "since I was a child"
+    }
+   ]
   },
   {
    "id": "ri-020",
@@ -24241,7 +28124,22 @@
     }
    ],
    "note": "recommend 是及物动词，直接接宾语。nearby 作副词，放在句末。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "你能推荐附近的咖啡馆吗",
+   "hint_words": [
+    {
+     "zh": "推荐",
+     "en": "recommend"
+    },
+    {
+     "zh": "咖啡馆",
+     "en": "a café"
+    },
+    {
+     "zh": "附近",
+     "en": "nearby"
+    }
+   ]
   },
   {
    "id": "ri-021",
@@ -24315,7 +28213,22 @@
     }
    ],
    "note": "have a meeting 表示“有个会”。this afternoon 作时间状语，前面不加介词。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我今天下午有个重要的会",
+   "hint_words": [
+    {
+     "zh": "有",
+     "en": "have"
+    },
+    {
+     "zh": "重要的会议",
+     "en": "an important meeting"
+    },
+    {
+     "zh": "今天下午",
+     "en": "this afternoon"
+    }
+   ]
   },
   {
    "id": "ri-022",
@@ -24384,7 +28297,22 @@
     }
    ],
    "note": "was delayed 是被动语态。by two hours 表示延误的时长。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "航班延误了两个小时",
+   "hint_words": [
+    {
+     "zh": "航班",
+     "en": "flight"
+    },
+    {
+     "zh": "延误",
+     "en": "was delayed"
+    },
+    {
+     "zh": "两个小时",
+     "en": "two hours"
+    }
+   ]
   },
   {
    "id": "ri-023",
@@ -24453,7 +28381,22 @@
     }
    ],
    "note": "hand in 表示上交。by 加时间点，表示“不迟于”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "请在周五之前交这份报告",
+   "hint_words": [
+    {
+     "zh": "上交",
+     "en": "hand in"
+    },
+    {
+     "zh": "这份报告",
+     "en": "this report"
+    },
+    {
+     "zh": "周五之前",
+     "en": "by Friday"
+    }
+   ]
   },
   {
    "id": "ri-024",
@@ -24522,7 +28465,22 @@
     }
    ],
    "note": "be busy doing 表示忙于做某事。prepare for 表示为……做准备。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "她正准备明天的考试",
+   "hint_words": [
+    {
+     "zh": "忙着",
+     "en": "is busy"
+    },
+    {
+     "zh": "准备",
+     "en": "preparing for"
+    },
+    {
+     "zh": "明天的考试",
+     "en": "tomorrow's exam"
+    }
+   ]
   },
   {
    "id": "ri-025",
@@ -24586,7 +28544,26 @@
     }
    ],
    "note": "Shall we...? 用于提议。go hiking 表示去徒步。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们周末一起去爬山吧",
+   "hint_words": [
+    {
+     "zh": "我们……好吗",
+     "en": "Shall we"
+    },
+    {
+     "zh": "去爬山",
+     "en": "go hiking"
+    },
+    {
+     "zh": "一起",
+     "en": "together"
+    },
+    {
+     "zh": "这个周末",
+     "en": "this weekend"
+    }
+   ]
   },
   {
    "id": "ri-026",
@@ -24686,7 +28663,22 @@
     }
    ],
    "note": "hope 后面的从句用一般现在时表示将来。not rain 前要加 does。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我没带伞，希望别下雨",
+   "hint_words": [
+    {
+     "zh": "没带",
+     "en": "did not bring"
+    },
+    {
+     "zh": "伞",
+     "en": "umbrella"
+    },
+    {
+     "zh": "希望不要下雨",
+     "en": "hope it does not rain"
+    }
+   ]
   },
   {
    "id": "ri-027",
@@ -24755,7 +28747,22 @@
     }
    ],
    "note": "much 修饰比较级 better。pronunciation 意为“发音”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "你的发音比以前好了",
+   "hint_words": [
+    {
+     "zh": "发音",
+     "en": "pronunciation"
+    },
+    {
+     "zh": "好多了",
+     "en": "much better"
+    },
+    {
+     "zh": "比以前",
+     "en": "than before"
+    }
+   ]
   },
   {
    "id": "ri-028",
@@ -24842,7 +28849,22 @@
     }
    ],
    "note": "be used to doing 表示习惯于做某事，to 是介词。before bed 意为“睡前”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我习惯睡前看书",
+   "hint_words": [
+    {
+     "zh": "习惯于",
+     "en": "am used to"
+    },
+    {
+     "zh": "看书",
+     "en": "reading"
+    },
+    {
+     "zh": "睡前",
+     "en": "before bed"
+    }
+   ]
   },
   {
    "id": "ri-029",
@@ -24942,7 +28964,22 @@
     }
    ],
    "note": "had better do 表示“最好做某事”，后接动词原形。take sth. with you 表示随身携带。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你最好带上外套，晚上会冷",
+   "hint_words": [
+    {
+     "zh": "最好",
+     "en": "had better"
+    },
+    {
+     "zh": "带上外套",
+     "en": "take a coat"
+    },
+    {
+     "zh": "晚上会很冷",
+     "en": "will be cold tonight"
+    }
+   ]
   },
   {
    "id": "ri-030",
@@ -25040,7 +29077,22 @@
     }
    ],
    "note": "until 表示动作持续到某个时间。from... to... 表示一段时间。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这家店周一到周五营业到九点",
+   "hint_words": [
+    {
+     "zh": "营业",
+     "en": "is open"
+    },
+    {
+     "zh": "直到九点",
+     "en": "until nine o'clock"
+    },
+    {
+     "zh": "周一到周五",
+     "en": "from Monday to Friday"
+    }
+   ]
   },
   {
    "id": "ri-031",
@@ -25128,7 +29180,26 @@
     }
    ],
    "note": "plan to do 表示打算做某事。save money 表示存钱。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我在存钱，打算明年去旅行",
+   "hint_words": [
+    {
+     "zh": "正在存钱",
+     "en": "am saving money"
+    },
+    {
+     "zh": "打算",
+     "en": "plan to"
+    },
+    {
+     "zh": "去旅行",
+     "en": "travel"
+    },
+    {
+     "zh": "明年",
+     "en": "next year"
+    }
+   ]
   },
   {
    "id": "ri-032",
@@ -25214,7 +29285,22 @@
     }
    ],
    "note": "if 条件句中用一般现在时。have lunch 表示吃午饭，lunch 前不加冠词。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "你有空的话我们一起吃午饭",
+   "hint_words": [
+    {
+     "zh": "如果有空",
+     "en": "If you are free"
+    },
+    {
+     "zh": "吃午饭",
+     "en": "have lunch"
+    },
+    {
+     "zh": "一起",
+     "en": "together"
+    }
+   ]
   },
   {
    "id": "ri-033",
@@ -25302,7 +29388,22 @@
     }
    ],
    "note": "something is wrong with 表示某物出了问题。take a look 表示看一看。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "电脑出问题了，能帮我看看吗",
+   "hint_words": [
+    {
+     "zh": "出问题了",
+     "en": "Something is wrong with"
+    },
+    {
+     "zh": "电脑",
+     "en": "computer"
+    },
+    {
+     "zh": "看一看",
+     "en": "take a look"
+    }
+   ]
   },
   {
    "id": "ri-034",
@@ -25377,7 +29478,18 @@
     }
    ],
    "note": "which one to choose 是疑问词加不定式，作 know 的宾语。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我不知道选哪一个",
+   "hint_words": [
+    {
+     "zh": "不知道",
+     "en": "do not know"
+    },
+    {
+     "zh": "该选哪一个",
+     "en": "which one to choose"
+    }
+   ]
   },
   {
    "id": "ri-035",
@@ -25464,7 +29576,22 @@
     }
    ],
    "note": "make an appointment 表示预约。online 是副词，放句末。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "你可以在网上预约，更方便",
+   "hint_words": [
+    {
+     "zh": "预约",
+     "en": "make an appointment"
+    },
+    {
+     "zh": "在网上",
+     "en": "online"
+    },
+    {
+     "zh": "更方便",
+     "en": "more convenient"
+    }
+   ]
   },
   {
    "id": "ri-036",
@@ -25532,7 +29659,22 @@
     }
    ],
    "note": "every week 作时间状语，不加介词。calls 是第三人称单数。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "他每周给父母打电话",
+   "hint_words": [
+    {
+     "zh": "打电话",
+     "en": "calls"
+    },
+    {
+     "zh": "父母",
+     "en": "his parents"
+    },
+    {
+     "zh": "每周",
+     "en": "every week"
+    }
+   ]
   },
   {
    "id": "ri-037",
@@ -25618,7 +29760,22 @@
     }
    ],
    "note": "am planning to 表示计划。at home 是地点状语。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我打算周末在家休息",
+   "hint_words": [
+    {
+     "zh": "打算",
+     "en": "am planning to"
+    },
+    {
+     "zh": "休息",
+     "en": "rest"
+    },
+    {
+     "zh": "在家",
+     "en": "at home"
+    }
+   ]
   },
   {
    "id": "ri-038",
@@ -25688,7 +29845,18 @@
     }
    ],
    "note": "share a car 表示合乘一辆车。to the airport 表示目的地。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们一起拼车去机场",
+   "hint_words": [
+    {
+     "zh": "拼车",
+     "en": "share a car"
+    },
+    {
+     "zh": "去机场",
+     "en": "to the airport"
+    }
+   ]
   },
   {
    "id": "ri-039",
@@ -25740,7 +29908,22 @@
     }
    ],
    "note": "by card 表示用卡付款。Can I...? 用于征求许可。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "可以刷卡吗",
+   "hint_words": [
+    {
+     "zh": "可以",
+     "en": "Can I"
+    },
+    {
+     "zh": "付款",
+     "en": "pay"
+    },
+    {
+     "zh": "刷卡",
+     "en": "by card"
+    }
+   ]
   },
   {
    "id": "ri-040",
@@ -25827,7 +30010,22 @@
     }
    ],
    "note": "I bought yesterday 是定语从句，省略了 that。clothes 是复数，谓语用 are。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "昨天买的衣服有点大",
+   "hint_words": [
+    {
+     "zh": "衣服",
+     "en": "clothes"
+    },
+    {
+     "zh": "昨天买的",
+     "en": "I bought yesterday"
+    },
+    {
+     "zh": "有点太大",
+     "en": "a bit too big"
+    }
+   ]
   },
   {
    "id": "ri-041",
@@ -25909,7 +30107,22 @@
     }
    ],
    "note": "宾语从句要用陈述语序，where 之后是 the nearest subway station is。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "最近的地铁站在哪里",
+   "hint_words": [
+    {
+     "zh": "告诉我",
+     "en": "tell me"
+    },
+    {
+     "zh": "在哪里",
+     "en": "where"
+    },
+    {
+     "zh": "最近的地铁站",
+     "en": "the nearest subway station"
+    }
+   ]
   },
   {
    "id": "ri-042",
@@ -25984,7 +30197,18 @@
     }
    ],
    "note": "look forward to 的 to 是介词，后接名词或动名词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我期待下个月的旅行",
+   "hint_words": [
+    {
+     "zh": "期待",
+     "en": "looking forward to"
+    },
+    {
+     "zh": "下个月的旅行",
+     "en": "next month's trip"
+    }
+   ]
   },
   {
    "id": "ri-043",
@@ -26066,7 +30290,22 @@
     }
    ],
    "note": "limited 意为“有限的”。have to 表示不得不。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "预算有限，得精打细算",
+   "hint_words": [
+    {
+     "zh": "预算",
+     "en": "budget"
+    },
+    {
+     "zh": "有限",
+     "en": "limited"
+    },
+    {
+     "zh": "精打细算",
+     "en": "spend carefully"
+    }
+   ]
   },
   {
    "id": "ri-044",
@@ -26140,7 +30379,22 @@
     }
    ],
    "note": "spend time doing 表示花时间做某事。commute 意为“通勤”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "她每天花一小时通勤",
+   "hint_words": [
+    {
+     "zh": "花时间",
+     "en": "spends"
+    },
+    {
+     "zh": "一个小时",
+     "en": "an hour"
+    },
+    {
+     "zh": "通勤",
+     "en": "commuting"
+    }
+   ]
   },
   {
    "id": "ri-045",
@@ -26204,7 +30458,22 @@
     }
    ],
    "note": "Do you mind if... 是礼貌地征求许可，从句用一般现在时。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "你介意我坐这里吗",
+   "hint_words": [
+    {
+     "zh": "你介意",
+     "en": "Do you mind"
+    },
+    {
+     "zh": "如果",
+     "en": "if"
+    },
+    {
+     "zh": "坐在这里",
+     "en": "sit here"
+    }
+   ]
   },
   {
    "id": "ri-046",
@@ -26286,7 +30555,22 @@
     }
    ],
    "note": "or 在这里表示“否则”。miss the train 表示错过火车。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们得赶紧走，否则要错过火车",
+   "hint_words": [
+    {
+     "zh": "赶紧",
+     "en": "hurry"
+    },
+    {
+     "zh": "否则",
+     "en": "or"
+    },
+    {
+     "zh": "错过火车",
+     "en": "miss the train"
+    }
+   ]
   },
   {
    "id": "ri-047",
@@ -26367,7 +30651,22 @@
     }
    ],
    "note": "prices 复数，谓语用 are。reasonable 意为“合理的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这家餐馆的价格很合理",
+   "hint_words": [
+    {
+     "zh": "价格",
+     "en": "prices"
+    },
+    {
+     "zh": "这家餐馆",
+     "en": "this restaurant"
+    },
+    {
+     "zh": "合理",
+     "en": "reasonable"
+    }
+   ]
   },
   {
    "id": "ri-048",
@@ -26437,7 +30736,22 @@
     }
    ],
    "note": "let me know 表示“告诉我”。available 在这里是“有空的”。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "告诉我你何时方便",
+   "hint_words": [
+    {
+     "zh": "请告诉我",
+     "en": "let me know"
+    },
+    {
+     "zh": "什么时候",
+     "en": "when"
+    },
+    {
+     "zh": "有空",
+     "en": "available"
+    }
+   ]
   },
   {
    "id": "ri-049",
@@ -26506,7 +30820,18 @@
     }
    ],
    "note": "be grateful for 表示为某事感激。help 不可数。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我很感激你的帮助",
+   "hint_words": [
+    {
+     "zh": "非常感激",
+     "en": "very grateful for"
+    },
+    {
+     "zh": "你的帮助",
+     "en": "your help"
+    }
+   ]
   },
   {
    "id": "ri-050",
@@ -26581,7 +30906,22 @@
     }
    ],
    "note": "What about doing...? 用来提出建议。go to the beach 表示去海边。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这个周末去海边怎么样",
+   "hint_words": [
+    {
+     "zh": "怎么样",
+     "en": "What about"
+    },
+    {
+     "zh": "去海边",
+     "en": "going to the beach"
+    },
+    {
+     "zh": "这个周末",
+     "en": "this weekend"
+    }
+   ]
   },
   {
    "id": "ri-051",
@@ -26693,7 +31033,22 @@
     }
    ],
    "note": "has just moved 是现在完成时。be familiar with 表示熟悉。yet 用于否定句。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "他刚搬到悉尼，还不熟悉这座城市",
+   "hint_words": [
+    {
+     "zh": "刚搬到",
+     "en": "has just moved to"
+    },
+    {
+     "zh": "悉尼",
+     "en": "Sydney"
+    },
+    {
+     "zh": "不熟悉",
+     "en": "not familiar with"
+    }
+   ]
   },
   {
    "id": "ri-052",
@@ -26751,7 +31106,18 @@
     }
    ],
    "note": "Would you like...? 用来礼貌地提供东西。something to drink 中不定式作后置定语。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "想喝点什么",
+   "hint_words": [
+    {
+     "zh": "想要",
+     "en": "Would you like"
+    },
+    {
+     "zh": "喝点什么",
+     "en": "something to drink"
+    }
+   ]
   },
   {
    "id": "ri-053",
@@ -26901,7 +31267,22 @@
     }
    ],
    "note": "not... until 表示“直到……才”。all day 作时间状语。",
-   "difficulty": 3
+   "difficulty": 3,
+   "hint_core": "我忙了一整天，晚上才看电影",
+   "hint_words": [
+    {
+     "zh": "忙了一整天",
+     "en": "was busy all day"
+    },
+    {
+     "zh": "看电影",
+     "en": "watch a film"
+    },
+    {
+     "zh": "直到晚上",
+     "en": "until the evening"
+    }
+   ]
   },
   {
    "id": "ri-054",
@@ -26971,7 +31352,22 @@
     }
    ],
    "note": "order 在餐厅语境中表示点菜。already 放在 be 动词之后。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我们先点菜，我已经饿了",
+   "hint_words": [
+    {
+     "zh": "点菜",
+     "en": "order"
+    },
+    {
+     "zh": "先",
+     "en": "first"
+    },
+    {
+     "zh": "已经饿了",
+     "en": "already hungry"
+    }
+   ]
   },
   {
    "id": "ri-055",
@@ -27051,7 +31447,22 @@
     }
    ],
    "note": "traffic 是不可数名词。really bad 表示“真的很糟糕”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "这条路堵车很严重",
+   "hint_words": [
+    {
+     "zh": "交通",
+     "en": "traffic"
+    },
+    {
+     "zh": "很糟糕",
+     "en": "really bad"
+    },
+    {
+     "zh": "这条路",
+     "en": "this road"
+    }
+   ]
   },
   {
    "id": "ri-056",
@@ -27151,7 +31562,22 @@
     }
    ],
    "note": "learn the piano 中乐器前常加 the。make progress 表示进步，progress 不可数。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "她刚开始学钢琴并且进步很快",
+   "hint_words": [
+    {
+     "zh": "刚开始",
+     "en": "has just started"
+    },
+    {
+     "zh": "学钢琴",
+     "en": "learning the piano"
+    },
+    {
+     "zh": "进步很快",
+     "en": "making fast progress"
+    }
+   ]
   },
   {
    "id": "ri-057",
@@ -27220,7 +31646,22 @@
     }
    ],
    "note": "hold sth. for sb. 表示帮某人拿着东西。for me 表示为我。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "请帮我拿一下这个包",
+   "hint_words": [
+    {
+     "zh": "拿着",
+     "en": "hold"
+    },
+    {
+     "zh": "这个包",
+     "en": "this bag"
+    },
+    {
+     "zh": "为我",
+     "en": "for me"
+    }
+   ]
   },
   {
    "id": "ri-058",
@@ -27283,7 +31724,18 @@
     }
    ],
    "note": "I am sorry 后面可直接接从句，that 省略。late 是形容词，表示迟到。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "我很抱歉我迟到了",
+   "hint_words": [
+    {
+     "zh": "抱歉",
+     "en": "am sorry"
+    },
+    {
+     "zh": "迟到",
+     "en": "am late"
+    }
+   ]
   },
   {
    "id": "ri-059",
@@ -27387,7 +31839,22 @@
     }
    ],
    "note": "enough 修饰名词时放在名词前。there is no need to do 表示没有必要做。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "我们还有足够时间，不用着急",
+   "hint_words": [
+    {
+     "zh": "足够的时间",
+     "en": "enough time"
+    },
+    {
+     "zh": "没有必要",
+     "en": "no need"
+    },
+    {
+     "zh": "着急",
+     "en": "rush"
+    }
+   ]
   },
   {
    "id": "ri-060",
@@ -27463,7 +31930,22 @@
     }
    ],
    "note": "any 用在 if 条件句中。just 表示“只管”。",
-   "difficulty": 1
+   "difficulty": 1,
+   "hint_core": "你需要帮助就随时告诉我",
+   "hint_words": [
+    {
+     "zh": "如果",
+     "en": "If"
+    },
+    {
+     "zh": "需要帮助",
+     "en": "need any help"
+    },
+    {
+     "zh": "随时告诉我",
+     "en": "let me know"
+    }
+   ]
   },
   {
    "id": "ri-061",
@@ -27551,7 +32033,26 @@
     }
    ],
    "note": "neighbour 与 neighbourhood 是英式拼写。all 位于 be 动词之后。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "邻居都很友好，社区也很安静",
+   "hint_words": [
+    {
+     "zh": "邻居",
+     "en": "neighbours"
+    },
+    {
+     "zh": "友好",
+     "en": "friendly"
+    },
+    {
+     "zh": "社区",
+     "en": "neighbourhood"
+    },
+    {
+     "zh": "安静",
+     "en": "quiet"
+    }
+   ]
   },
   {
    "id": "ri-062",
@@ -27627,7 +32128,22 @@
     }
    ],
    "note": "show sb. how to do 表示教某人怎么做。how to use 是疑问词加不定式。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "请教我怎么用这台机器",
+   "hint_words": [
+    {
+     "zh": "教我",
+     "en": "show me"
+    },
+    {
+     "zh": "怎么用",
+     "en": "how to use"
+    },
+    {
+     "zh": "这台机器",
+     "en": "this machine"
+    }
+   ]
   },
   {
    "id": "ri-063",
@@ -27719,7 +32235,22 @@
     }
    ],
    "note": "be going to do 表示打算做。attend 是及物动词，不加介词。",
-   "difficulty": 2
+   "difficulty": 2,
+   "hint_core": "这周末我要参加朋友的婚礼",
+   "hint_words": [
+    {
+     "zh": "将要",
+     "en": "am going to"
+    },
+    {
+     "zh": "参加",
+     "en": "attend"
+    },
+    {
+     "zh": "朋友的婚礼",
+     "en": "a friend's wedding"
+    }
+   ]
   }
  ]
 }

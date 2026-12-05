@@ -1,0 +1,5151 @@
+{
+ "kou-001": {
+  "hint_core": "在线学习比课堂学习更灵活",
+  "hint_words": [
+   {
+    "zh": "在线学习",
+    "en": "online learning"
+   },
+   {
+    "zh": "更灵活",
+    "en": "more flexible"
+   },
+   {
+    "zh": "课堂学习",
+    "en": "classroom learning"
+   }
+  ]
+ },
+ "kou-002": {
+  "hint_core": "每个孩子应学会一门乐器",
+  "hint_words": [
+   {
+    "zh": "在我看来",
+    "en": "In my opinion"
+   },
+   {
+    "zh": "学会",
+    "en": "learn"
+   },
+   {
+    "zh": "乐器",
+    "en": "musical instrument"
+   }
+  ]
+ },
+ "kou-003": {
+  "hint_core": "我更喜欢在家工作",
+  "hint_words": [
+   {
+    "zh": "就我个人而言",
+    "en": "Personally"
+   },
+   {
+    "zh": "更喜欢",
+    "en": "prefer"
+   },
+   {
+    "zh": "在家工作",
+    "en": "working from home"
+   }
+  ]
+ },
+ "kou-004": {
+  "hint_core": "我同意你的看法",
+  "hint_words": [
+   {
+    "zh": "完全",
+    "en": "completely"
+   },
+   {
+    "zh": "同意",
+    "en": "agree with"
+   }
+  ]
+ },
+ "kou-005": {
+  "hint_core": "我不太同意这一点",
+  "hint_words": [
+   {
+    "zh": "恐怕",
+    "en": "I am afraid"
+   },
+   {
+    "zh": "不太同意",
+    "en": "do not quite agree"
+   }
+  ]
+ },
+ "kou-006": {
+  "hint_core": "你说得有道理，但我看法不同",
+  "hint_words": [
+   {
+    "zh": "有道理",
+    "en": "make a good point"
+   },
+   {
+    "zh": "看法不同",
+    "en": "see it differently"
+   }
+  ]
+ },
+ "kou-007": {
+  "hint_core": "这在一定程度上是对的，但不是全部",
+  "hint_words": [
+   {
+    "zh": "在一定程度上",
+    "en": "to some extent"
+   },
+   {
+    "zh": "不是全部",
+    "en": "not the whole story"
+   }
+  ]
+ },
+ "kou-008": {
+  "hint_core": "我不确定是否完全理解你的意思",
+  "hint_words": [
+   {
+    "zh": "不确定",
+    "en": "am not sure"
+   },
+   {
+    "zh": "是否",
+    "en": "whether"
+   },
+   {
+    "zh": "完全理解",
+    "en": "fully understand"
+   }
+  ]
+ },
+ "kou-009": {
+  "hint_core": "请再解释一下",
+  "hint_words": [
+   {
+    "zh": "解释",
+    "en": "explain"
+   },
+   {
+    "zh": "再一次",
+    "en": "again"
+   }
+  ]
+ },
+ "kou-010": {
+  "hint_core": "我们应少花钱、多存钱",
+  "hint_words": [
+   {
+    "zh": "换句话说",
+    "en": "In other words"
+   },
+   {
+    "zh": "少花钱",
+    "en": "spend less"
+   },
+   {
+    "zh": "多存钱",
+    "en": "save more"
+   }
+  ]
+ },
+ "kou-011": {
+  "hint_core": "我们需要明确目标",
+  "hint_words": [
+   {
+    "zh": "首先",
+    "en": "First of all"
+   },
+   {
+    "zh": "明确",
+    "en": "define"
+   },
+   {
+    "zh": "目标",
+    "en": "goals"
+   }
+  ]
+ },
+ "kou-012": {
+  "hint_core": "价格也是重要因素",
+  "hint_words": [
+   {
+    "zh": "另外",
+    "en": "Besides"
+   },
+   {
+    "zh": "价格",
+    "en": "price"
+   },
+   {
+    "zh": "重要因素",
+    "en": "important factor"
+   }
+  ]
+ },
+ "kou-013": {
+  "hint_core": "这个计划是可行的",
+  "hint_words": [
+   {
+    "zh": "总的来说",
+    "en": "Overall"
+   },
+   {
+    "zh": "计划",
+    "en": "plan"
+   },
+   {
+    "zh": "可行的",
+    "en": "feasible"
+   }
+  ]
+ },
+ "kou-014": {
+  "hint_core": "很多年轻人喜欢网上购物",
+  "hint_words": [
+   {
+    "zh": "比如说",
+    "en": "For instance"
+   },
+   {
+    "zh": "年轻人",
+    "en": "young people"
+   },
+   {
+    "zh": "网上购物",
+    "en": "shopping online"
+   }
+  ]
+ },
+ "kou-015": {
+  "hint_core": "我对这个话题不太了解",
+  "hint_words": [
+   {
+    "zh": "说实话",
+    "en": "To be honest"
+   },
+   {
+    "zh": "不太了解",
+    "en": "do not know much"
+   },
+   {
+    "zh": "话题",
+    "en": "topic"
+   }
+  ]
+ },
+ "kou-016": {
+  "hint_core": "我想再补充一点",
+  "hint_words": [
+   {
+    "zh": "想要",
+    "en": "would like"
+   },
+   {
+    "zh": "补充",
+    "en": "add"
+   },
+   {
+    "zh": "再一点",
+    "en": "one more point"
+   }
+  ]
+ },
+ "kou-017": {
+  "hint_core": "这取决于你想达到的目的",
+  "hint_words": [
+   {
+    "zh": "取决于",
+    "en": "depends on"
+   },
+   {
+    "zh": "达到",
+    "en": "achieve"
+   }
+  ]
+ },
+ "kou-018": {
+  "hint_core": "我不这么认为，因为成本太高",
+  "hint_words": [
+   {
+    "zh": "不这么认为",
+    "en": "do not think so"
+   },
+   {
+    "zh": "因为",
+    "en": "because"
+   },
+   {
+    "zh": "成本太高",
+    "en": "the cost is too high"
+   }
+  ]
+ },
+ "kou-019": {
+  "hint_core": "从某种意义上说你是对的",
+  "hint_words": [
+   {
+    "zh": "从某种意义上说",
+    "en": "In a sense"
+   },
+   {
+    "zh": "你是对的",
+    "en": "you are right"
+   }
+  ]
+ },
+ "kou-020": {
+  "hint_core": "这个问题没有简单的答案",
+  "hint_words": [
+   {
+    "zh": "没有",
+    "en": "there is no"
+   },
+   {
+    "zh": "简单的答案",
+    "en": "simple answer"
+   },
+   {
+    "zh": "问题",
+    "en": "question"
+   }
+  ]
+ },
+ "kou-021": {
+  "hint_core": "我支持这个想法",
+  "hint_words": [
+   {
+    "zh": "完全支持",
+    "en": "fully support"
+   },
+   {
+    "zh": "想法",
+    "en": "idea"
+   }
+  ]
+ },
+ "kou-022": {
+  "hint_core": "这个观点有道理，但也有局限",
+  "hint_words": [
+   {
+    "zh": "有道理",
+    "en": "has some merit"
+   },
+   {
+    "zh": "局限",
+    "en": "limitations"
+   }
+  ]
+ },
+ "kou-023": {
+  "hint_core": "你介意我提问吗",
+  "hint_words": [
+   {
+    "zh": "介意",
+    "en": "mind"
+   },
+   {
+    "zh": "提个问题",
+    "en": "ask a question"
+   }
+  ]
+ },
+ "kou-024": {
+  "hint_core": "我乐意帮忙",
+  "hint_words": [
+   {
+    "zh": "乐意",
+    "en": "would be happy"
+   },
+   {
+    "zh": "帮忙",
+    "en": "help"
+   }
+  ]
+ },
+ "kou-025": {
+  "hint_core": "大多数人没有注意到这个问题",
+  "hint_words": [
+   {
+    "zh": "事实上",
+    "en": "In fact"
+   },
+   {
+    "zh": "大多数人",
+    "en": "most people"
+   },
+   {
+    "zh": "没有注意到",
+    "en": "have not noticed"
+   }
+  ]
+ },
+ "kou-026": {
+  "hint_core": "我们可以换个角度看这件事",
+  "hint_words": [
+   {
+    "zh": "看",
+    "en": "look at"
+   },
+   {
+    "zh": "换个角度",
+    "en": "from a different angle"
+   }
+  ]
+ },
+ "kou-027": {
+  "hint_core": "我持保留态度",
+  "hint_words": [
+   {
+    "zh": "持保留态度",
+    "en": "have some reservations"
+   },
+   {
+    "zh": "对此",
+    "en": "about it"
+   }
+  ]
+ },
+ "kou-028": {
+  "hint_core": "周末去爬山怎么样",
+  "hint_words": [
+   {
+    "zh": "怎么样",
+    "en": "How about"
+   },
+   {
+    "zh": "去爬山",
+    "en": "going hiking"
+   },
+   {
+    "zh": "周末",
+    "en": "this weekend"
+   }
+  ]
+ },
+ "kou-029": {
+  "hint_core": "我们不妨先试试",
+  "hint_words": [
+   {
+    "zh": "不妨",
+    "en": "might as well"
+   },
+   {
+    "zh": "试试看",
+    "en": "try"
+   },
+   {
+    "zh": "先",
+    "en": "first"
+   }
+  ]
+ },
+ "kou-030": {
+  "hint_core": "那正是我想说的话",
+  "hint_words": [
+   {
+    "zh": "正是",
+    "en": "exactly"
+   },
+   {
+    "zh": "我想说的",
+    "en": "what I wanted to say"
+   }
+  ]
+ },
+ "kou-031": {
+  "hint_core": "这家公司成立于二十年前",
+  "hint_words": [
+   {
+    "zh": "据我所知",
+    "en": "As far as I know"
+   },
+   {
+    "zh": "成立",
+    "en": "was founded"
+   },
+   {
+    "zh": "二十年前",
+    "en": "twenty years ago"
+   }
+  ]
+ },
+ "kou-032": {
+  "hint_core": "我从未这样想过",
+  "hint_words": [
+   {
+    "zh": "从来没有",
+    "en": "have never"
+   },
+   {
+    "zh": "这样想",
+    "en": "thought about it that way"
+   }
+  ]
+ },
+ "kou-033": {
+  "hint_core": "我们应该听听各方意见",
+  "hint_words": [
+   {
+    "zh": "听听",
+    "en": "listen to"
+   },
+   {
+    "zh": "各方意见",
+    "en": "all sides of the story"
+   }
+  ]
+ },
+ "kou-034": {
+  "hint_core": "这只是个人看法",
+  "hint_words": [
+   {
+    "zh": "只是",
+    "en": "just"
+   },
+   {
+    "zh": "个人的看法",
+    "en": "personal opinion"
+   }
+  ]
+ },
+ "kou-035": {
+  "hint_core": "你说得对，我之前没考虑到这一点",
+  "hint_words": [
+   {
+    "zh": "你说得对",
+    "en": "You are right"
+   },
+   {
+    "zh": "没有考虑到",
+    "en": "had not considered"
+   }
+  ]
+ },
+ "kou-036": {
+  "hint_core": "这是最合理的办法",
+  "hint_words": [
+   {
+    "zh": "至少在我看来",
+    "en": "At least in my view"
+   },
+   {
+    "zh": "最合理",
+    "en": "the most reasonable"
+   },
+   {
+    "zh": "办法",
+    "en": "approach"
+   }
+  ]
+ },
+ "kou-037": {
+  "hint_core": "我们别急着下结论",
+  "hint_words": [
+   {
+    "zh": "先别",
+    "en": "Let us not"
+   },
+   {
+    "zh": "下结论",
+    "en": "jump to conclusions"
+   }
+  ]
+ },
+ "kou-038": {
+  "hint_core": "这是一个时间管理的问题",
+  "hint_words": [
+   {
+    "zh": "简单来说",
+    "en": "Simply put"
+   },
+   {
+    "zh": "是一个……的问题",
+    "en": "a matter of"
+   },
+   {
+    "zh": "时间管理",
+    "en": "time management"
+   }
+  ]
+ },
+ "kou-039": {
+  "hint_core": "你是说我们应该推迟会议吗",
+  "hint_words": [
+   {
+    "zh": "你的意思是",
+    "en": "Do you mean"
+   },
+   {
+    "zh": "推迟",
+    "en": "postpone"
+   },
+   {
+    "zh": "会议",
+    "en": "meeting"
+   }
+  ]
+ },
+ "kou-040": {
+  "hint_core": "我没有听清楚你刚才说的话",
+  "hint_words": [
+   {
+    "zh": "请原谅",
+    "en": "Sorry"
+   },
+   {
+    "zh": "没有听清楚",
+    "en": "did not catch"
+   },
+   {
+    "zh": "刚才说的",
+    "en": "what you just said"
+   }
+  ]
+ },
+ "kou-041": {
+  "hint_core": "学生不应该被作业压垮",
+  "hint_words": [
+   {
+    "zh": "不应该",
+    "en": "should not"
+   },
+   {
+    "zh": "压垮",
+    "en": "overwhelmed"
+   },
+   {
+    "zh": "作业",
+    "en": "homework"
+   }
+  ]
+ },
+ "kou-042": {
+  "hint_core": "健康比金钱重要得多",
+  "hint_words": [
+   {
+    "zh": "对我来说",
+    "en": "For me"
+   },
+   {
+    "zh": "健康",
+    "en": "health"
+   },
+   {
+    "zh": "比金钱更重要",
+    "en": "more important than money"
+   }
+  ]
+ },
+ "kou-043": {
+  "hint_core": "我们很难达成一致",
+  "hint_words": [
+   {
+    "zh": "很难",
+    "en": "It is hard"
+   },
+   {
+    "zh": "达成一致",
+    "en": "reach an agreement"
+   },
+   {
+    "zh": "这个问题",
+    "en": "this issue"
+   }
+  ]
+ },
+ "kou-044": {
+  "hint_core": "让我想一想",
+  "hint_words": [
+   {
+    "zh": "嗯",
+    "en": "Well"
+   },
+   {
+    "zh": "让我",
+    "en": "let me"
+   },
+   {
+    "zh": "想一想",
+    "en": "think about it"
+   }
+  ]
+ },
+ "kou-045": {
+  "hint_core": "这是我想说的重点",
+  "hint_words": [
+   {
+    "zh": "重点",
+    "en": "the point"
+   },
+   {
+    "zh": "我想说的",
+    "en": "I wanted to make"
+   }
+  ]
+ },
+ "kou-046": {
+  "hint_core": "如果是我，我会选第二个方案",
+  "hint_words": [
+   {
+    "zh": "如果是我的话",
+    "en": "If I were you"
+   },
+   {
+    "zh": "选择",
+    "en": "choose"
+   },
+   {
+    "zh": "第二个方案",
+    "en": "the second option"
+   }
+  ]
+ },
+ "kou-047": {
+  "hint_core": "我们需要认真考虑所有可能性",
+  "hint_words": [
+   {
+    "zh": "需要",
+    "en": "need to"
+   },
+   {
+    "zh": "考虑",
+    "en": "consider"
+   },
+   {
+    "zh": "所有可能性",
+    "en": "all the possibilities"
+   },
+   {
+    "zh": "认真",
+    "en": "carefully"
+   }
+  ]
+ },
+ "kou-048": {
+  "hint_core": "我担心这个计划行不通",
+  "hint_words": [
+   {
+    "zh": "有点担心",
+    "en": "a little worried"
+   },
+   {
+    "zh": "计划",
+    "en": "plan"
+   },
+   {
+    "zh": "行不通",
+    "en": "will not work"
+   }
+  ]
+ },
+ "kou-049": {
+  "hint_core": "这听起来是个好主意，但需要更多时间",
+  "hint_words": [
+   {
+    "zh": "听起来像",
+    "en": "sounds like"
+   },
+   {
+    "zh": "好主意",
+    "en": "a good idea"
+   },
+   {
+    "zh": "需要更多时间",
+    "en": "need more time"
+   }
+  ]
+ },
+ "kou-050": {
+  "hint_core": "每个人都有自己的优缺点",
+  "hint_words": [
+   {
+    "zh": "每个人",
+    "en": "Everyone"
+   },
+   {
+    "zh": "优点",
+    "en": "strengths"
+   },
+   {
+    "zh": "缺点",
+    "en": "weaknesses"
+   }
+  ]
+ },
+ "kou-051": {
+  "hint_core": "我想从另一个角度回答这个问题",
+  "hint_words": [
+   {
+    "zh": "想要",
+    "en": "would like to"
+   },
+   {
+    "zh": "回答",
+    "en": "answer"
+   },
+   {
+    "zh": "另一个角度",
+    "en": "from another perspective"
+   }
+  ]
+ },
+ "kou-052": {
+  "hint_core": "我同意你的第一个观点",
+  "hint_words": [
+   {
+    "zh": "首先",
+    "en": "To begin with"
+   },
+   {
+    "zh": "同意",
+    "en": "agree with"
+   },
+   {
+    "zh": "第一个观点",
+    "en": "your first point"
+   }
+  ]
+ },
+ "kou-053": {
+  "hint_core": "我还是觉得风险太大",
+  "hint_words": [
+   {
+    "zh": "尽管如此",
+    "en": "Even so"
+   },
+   {
+    "zh": "还是觉得",
+    "en": "still feel"
+   },
+   {
+    "zh": "风险太大",
+    "en": "the risk is too big"
+   }
+  ]
+ },
+ "kou-054": {
+  "hint_core": "你考虑过另一种可能吗",
+  "hint_words": [
+   {
+    "zh": "有没有考虑过",
+    "en": "Have you ever considered"
+   },
+   {
+    "zh": "另一种可能",
+    "en": "another possibility"
+   }
+  ]
+ },
+ "kou-055": {
+  "hint_core": "这正是问题的关键",
+  "hint_words": [
+   {
+    "zh": "正是",
+    "en": "exactly"
+   },
+   {
+    "zh": "关键",
+    "en": "the key to"
+   },
+   {
+    "zh": "问题",
+    "en": "the problem"
+   }
+  ]
+ },
+ "kou-056": {
+  "hint_core": "我很高兴听到这话",
+  "hint_words": [
+   {
+    "zh": "高兴",
+    "en": "glad"
+   },
+   {
+    "zh": "听到",
+    "en": "hear"
+   }
+  ]
+ },
+ "kou-057": {
+  "hint_core": "我明白你的意思，但仍有疑问",
+  "hint_words": [
+   {
+    "zh": "明白",
+    "en": "understand"
+   },
+   {
+    "zh": "你的意思",
+    "en": "what you mean"
+   },
+   {
+    "zh": "有疑问",
+    "en": "have some doubts"
+   }
+  ]
+ },
+ "kou-058": {
+  "hint_core": "我们应尊重彼此的意见",
+  "hint_words": [
+   {
+    "zh": "尊重",
+    "en": "respect"
+   },
+   {
+    "zh": "彼此的",
+    "en": "each other's"
+   },
+   {
+    "zh": "不同意见",
+    "en": "different opinions"
+   }
+  ]
+ },
+ "kou-059": {
+  "hint_core": "时间不早了，我们该结束讨论",
+  "hint_words": [
+   {
+    "zh": "时间不早了",
+    "en": "getting late"
+   },
+   {
+    "zh": "结束",
+    "en": "wrap up"
+   },
+   {
+    "zh": "讨论",
+    "en": "discussion"
+   }
+  ]
+ },
+ "kou-060": {
+  "hint_core": "我对你的回答感兴趣",
+  "hint_words": [
+   {
+    "zh": "感兴趣",
+    "en": "interested in"
+   },
+   {
+    "zh": "回答",
+    "en": "answer"
+   }
+  ]
+ },
+ "kou-061": {
+  "hint_core": "你把问题想得太复杂了",
+  "hint_words": [
+   {
+    "zh": "想得太复杂",
+    "en": "overcomplicating"
+   },
+   {
+    "zh": "问题",
+    "en": "the issue"
+   }
+  ]
+ },
+ "kou-062": {
+  "hint_core": "我不太喜欢这个主意",
+  "hint_words": [
+   {
+    "zh": "坦白地说",
+    "en": "Frankly speaking"
+   },
+   {
+    "zh": "不太喜欢",
+    "en": "do not really like"
+   },
+   {
+    "zh": "主意",
+    "en": "idea"
+   }
+  ]
+ },
+ "kou-063": {
+  "hint_core": "我们都应该试一试",
+  "hint_words": [
+   {
+    "zh": "无论如何",
+    "en": "Anyway"
+   },
+   {
+    "zh": "应该",
+    "en": "should"
+   },
+   {
+    "zh": "试一试",
+    "en": "give it a try"
+   }
+  ]
+ },
+ "kou-064": {
+  "hint_core": "我支持这个提议，因为它很实用",
+  "hint_words": [
+   {
+    "zh": "支持",
+    "en": "support"
+   },
+   {
+    "zh": "提议",
+    "en": "proposal"
+   },
+   {
+    "zh": "实用",
+    "en": "practical"
+   }
+  ]
+ },
+ "kou-065": {
+  "hint_core": "很多人不同意，但我支持",
+  "hint_words": [
+   {
+    "zh": "不同意",
+    "en": "disagree with"
+   },
+   {
+    "zh": "这种说法",
+    "en": "this statement"
+   },
+   {
+    "zh": "支持",
+    "en": "in favour of"
+   }
+  ]
+ },
+ "kou-066": {
+  "hint_core": "这一点值得认真讨论",
+  "hint_words": [
+   {
+    "zh": "值得",
+    "en": "is worth"
+   },
+   {
+    "zh": "讨论",
+    "en": "discussing"
+   },
+   {
+    "zh": "认真",
+    "en": "seriously"
+   }
+  ]
+ },
+ "kou-067": {
+  "hint_core": "让我举个例子来说明",
+  "hint_words": [
+   {
+    "zh": "举个例子",
+    "en": "give you an example"
+   },
+   {
+    "zh": "说明",
+    "en": "illustrate"
+   }
+  ]
+ },
+ "kou-068": {
+  "hint_core": "这就是我选择这个专业的原因",
+  "hint_words": [
+   {
+    "zh": "这就是为什么",
+    "en": "That is why"
+   },
+   {
+    "zh": "选择",
+    "en": "chose"
+   },
+   {
+    "zh": "专业",
+    "en": "major"
+   }
+  ]
+ },
+ "kou-069": {
+  "hint_core": "最大的挑战是什么",
+  "hint_words": [
+   {
+    "zh": "你觉得",
+    "en": "do you think"
+   },
+   {
+    "zh": "最大的挑战",
+    "en": "the biggest challenge"
+   }
+  ]
+ },
+ "kou-070": {
+  "hint_core": "对于这个问题我有两点想法",
+  "hint_words": [
+   {
+    "zh": "对于这个问题",
+    "en": "On this issue"
+   },
+   {
+    "zh": "两点想法",
+    "en": "two thoughts"
+   }
+  ]
+ },
+ "kou-071": {
+  "hint_core": "我们有必要听专家怎么说",
+  "hint_words": [
+   {
+    "zh": "有必要",
+    "en": "It is necessary"
+   },
+   {
+    "zh": "听听",
+    "en": "hear"
+   },
+   {
+    "zh": "专家",
+    "en": "the experts"
+   }
+  ]
+ },
+ "kou-072": {
+  "hint_core": "我更倾向于第一种做法",
+  "hint_words": [
+   {
+    "zh": "综上所述",
+    "en": "To sum up"
+   },
+   {
+    "zh": "倾向于",
+    "en": "lean towards"
+   },
+   {
+    "zh": "第一种做法",
+    "en": "the first approach"
+   }
+  ]
+ },
+ "xie-001": {
+  "hint_core": "政府应加大对可再生能源的投入",
+  "hint_words": [
+   {
+    "zh": "我坚信",
+    "en": "I firmly believe"
+   },
+   {
+    "zh": "加大对……的投入",
+    "en": "invest more in"
+   },
+   {
+    "zh": "可再生能源",
+    "en": "renewable energy"
+   }
+  ]
+ },
+ "xie-002": {
+  "hint_core": "在线课程应补充而非替代面授教学",
+  "hint_words": [
+   {
+    "zh": "在我看来",
+    "en": "From my perspective"
+   },
+   {
+    "zh": "补充",
+    "en": "complement"
+   },
+   {
+    "zh": "而不是",
+    "en": "rather than"
+   },
+   {
+    "zh": "面授教学",
+    "en": "face-to-face teaching"
+   }
+  ]
+ },
+ "xie-003": {
+  "hint_core": "早睡早起有益健康",
+  "hint_words": [
+   {
+    "zh": "人们普遍认为",
+    "en": "It is widely believed"
+   },
+   {
+    "zh": "早睡",
+    "en": "going to bed early"
+   },
+   {
+    "zh": "有益健康",
+    "en": "benefits our health"
+   }
+  ]
+ },
+ "xie-004": {
+  "hint_core": "手机在课堂上弊大于利",
+  "hint_words": [
+   {
+    "zh": "就我而言",
+    "en": "As far as I am concerned"
+   },
+   {
+    "zh": "手机",
+    "en": "mobile phones"
+   },
+   {
+    "zh": "弊大于利",
+    "en": "do more harm than good"
+   }
+  ]
+ },
+ "xie-005": {
+  "hint_core": "社交媒体正在改变我们的沟通方式",
+  "hint_words": [
+   {
+    "zh": "作者认为",
+    "en": "The author argues"
+   },
+   {
+    "zh": "社交媒体",
+    "en": "social media"
+   },
+   {
+    "zh": "沟通方式",
+    "en": "the way we communicate"
+   }
+  ]
+ },
+ "xie-006": {
+  "hint_core": "教育应培养批判性思维，而不只传授知识",
+  "hint_words": [
+   {
+    "zh": "本文将论证",
+    "en": "This essay will argue"
+   },
+   {
+    "zh": "批判性思维",
+    "en": "critical thinking"
+   },
+   {
+    "zh": "传授知识",
+    "en": "deliver knowledge"
+   }
+  ]
+ },
+ "xie-007": {
+  "hint_core": "有人认为互联网让人更孤独，也有人认为它让人更紧密",
+  "hint_words": [
+   {
+    "zh": "更孤独",
+    "en": "lonelier"
+   },
+   {
+    "zh": "联系更紧密",
+    "en": "closer together"
+   },
+   {
+    "zh": "互联网",
+    "en": "the internet"
+   }
+  ]
+ },
+ "xie-008": {
+  "hint_core": "有充分理由支持小学开设编程课",
+  "hint_words": [
+   {
+    "zh": "有充分的理由",
+    "en": "a strong case for"
+   },
+   {
+    "zh": "开设",
+    "en": "introducing"
+   },
+   {
+    "zh": "编程课",
+    "en": "coding classes"
+   }
+  ]
+ },
+ "xie-009": {
+  "hint_core": "公共交通是更可持续的选择",
+  "hint_words": [
+   {
+    "zh": "从经济角度来看",
+    "en": "From an economic point of view"
+   },
+   {
+    "zh": "公共交通",
+    "en": "public transport"
+   },
+   {
+    "zh": "更可持续",
+    "en": "more sustainable"
+   }
+  ]
+ },
+ "xie-010": {
+  "hint_core": "考试对学生并不公平",
+  "hint_words": [
+   {
+    "zh": "有人认为",
+    "en": "It is often claimed"
+   },
+   {
+    "zh": "考试",
+    "en": "exams"
+   },
+   {
+    "zh": "不公平",
+    "en": "unfair"
+   }
+  ]
+ },
+ "xie-011": {
+  "hint_core": "大学教育应更关注实践技能",
+  "hint_words": [
+   {
+    "zh": "我认为",
+    "en": "I would argue"
+   },
+   {
+    "zh": "大学教育",
+    "en": "university education"
+   },
+   {
+    "zh": "实践技能",
+    "en": "practical skills"
+   }
+  ]
+ },
+ "xie-012": {
+  "hint_core": "我在一定程度上同意科技让生活更便利",
+  "hint_words": [
+   {
+    "zh": "在一定程度上",
+    "en": "To some extent"
+   },
+   {
+    "zh": "同意",
+    "en": "agree"
+   },
+   {
+    "zh": "更便利",
+    "en": "more convenient"
+   }
+  ]
+ },
+ "xie-013": {
+  "hint_core": "我强烈反对学生每天做三小时作业",
+  "hint_words": [
+   {
+    "zh": "强烈反对",
+    "en": "strongly disagree with"
+   },
+   {
+    "zh": "作业",
+    "en": "homework"
+   },
+   {
+    "zh": "每天",
+    "en": "every day"
+   }
+  ]
+ },
+ "xie-014": {
+  "hint_core": "家长赞成孩子少用屏幕",
+  "hint_words": [
+   {
+    "zh": "赞成",
+    "en": "are in favour of"
+   },
+   {
+    "zh": "少用",
+    "en": "using"
+   },
+   {
+    "zh": "屏幕",
+    "en": "screens"
+   }
+  ]
+ },
+ "xie-015": {
+  "hint_core": "越来越多的市民反对修建新高速公路",
+  "hint_words": [
+   {
+    "zh": "越来越多",
+    "en": "More and more"
+   },
+   {
+    "zh": "反对",
+    "en": "are opposed to"
+   },
+   {
+    "zh": "高速公路",
+    "en": "motorways"
+   }
+  ]
+ },
+ "xie-016": {
+  "hint_core": "经济增长必然带来幸福，这种说法有一定道理",
+  "hint_words": [
+   {
+    "zh": "有一定道理",
+    "en": "some truth"
+   },
+   {
+    "zh": "经济增长",
+    "en": "economic growth"
+   },
+   {
+    "zh": "必然",
+    "en": "inevitably"
+   }
+  ]
+ },
+ "xie-017": {
+  "hint_core": "保护环境是全人类的共同责任",
+  "hint_words": [
+   {
+    "zh": "普遍共识",
+    "en": "a broad consensus"
+   },
+   {
+    "zh": "保护环境",
+    "en": "protecting the environment"
+   },
+   {
+    "zh": "共同责任",
+    "en": "shared responsibility"
+   }
+  ]
+ },
+ "xie-018": {
+  "hint_core": "研究结果支持早期教育很重要",
+  "hint_words": [
+   {
+    "zh": "研究结果",
+    "en": "The findings"
+   },
+   {
+    "zh": "支持",
+    "en": "lend support to"
+   },
+   {
+    "zh": "早期教育",
+    "en": "early education"
+   }
+  ]
+ },
+ "xie-019": {
+  "hint_core": "专家对人工智能的长期影响持怀疑态度",
+  "hint_words": [
+   {
+    "zh": "持怀疑态度",
+    "en": "are sceptical about"
+   },
+   {
+    "zh": "长期影响",
+    "en": "long-term impact"
+   },
+   {
+    "zh": "人工智能",
+    "en": "artificial intelligence"
+   }
+  ]
+ },
+ "xie-020": {
+  "hint_core": "这项研究挑战了年轻人更懂技术的假设",
+  "hint_words": [
+   {
+    "zh": "挑战",
+    "en": "challenges"
+   },
+   {
+    "zh": "假设",
+    "en": "assumption"
+   },
+   {
+    "zh": "更懂技术",
+    "en": "tech-savvy"
+   }
+  ]
+ },
+ "xie-021": {
+  "hint_core": "几乎没有证据表明在家学习会降低成绩",
+  "hint_words": [
+   {
+    "zh": "几乎没有证据",
+    "en": "little evidence"
+   },
+   {
+    "zh": "在家学习",
+    "en": "studying at home"
+   },
+   {
+    "zh": "降低成绩",
+    "en": "lowers grades"
+   }
+  ]
+ },
+ "xie-022": {
+  "hint_core": "大多数学生更喜欢互动式课堂",
+  "hint_words": [
+   {
+    "zh": "值得注意的是",
+    "en": "It is worth noting"
+   },
+   {
+    "zh": "更喜欢",
+    "en": "prefer"
+   },
+   {
+    "zh": "互动式课堂",
+    "en": "interactive classes"
+   }
+  ]
+ },
+ "xie-023": {
+  "hint_core": "体育锻炼对心理健康有积极影响",
+  "hint_words": [
+   {
+    "zh": "毫无疑问",
+    "en": "There is no doubt"
+   },
+   {
+    "zh": "体育锻炼",
+    "en": "physical exercise"
+   },
+   {
+    "zh": "积极影响",
+    "en": "a positive effect"
+   }
+  ]
+ },
+ "xie-024": {
+  "hint_core": "我们必须尽早采取行动",
+  "hint_words": [
+   {
+    "zh": "至关重要",
+    "en": "It is crucial"
+   },
+   {
+    "zh": "采取行动",
+    "en": "act"
+   },
+   {
+    "zh": "尽早",
+    "en": "as early as possible"
+   }
+  ]
+ },
+ "xie-025": {
+  "hint_core": "我们应特别关注青少年的心理健康",
+  "hint_words": [
+   {
+    "zh": "特别关注",
+    "en": "pay particular attention to"
+   },
+   {
+    "zh": "心理健康",
+    "en": "mental health"
+   },
+   {
+    "zh": "青少年",
+    "en": "teenagers"
+   }
+  ]
+ },
+ "xie-026": {
+  "hint_core": "教师必须得到更好的培训",
+  "hint_words": [
+   {
+    "zh": "首先也最重要",
+    "en": "First and foremost"
+   },
+   {
+    "zh": "教师",
+    "en": "teachers"
+   },
+   {
+    "zh": "更好的培训",
+    "en": "better training"
+   }
+  ]
+ },
+ "xie-027": {
+  "hint_core": "这个措施的作用怎么强调都不为过",
+  "hint_words": [
+   {
+    "zh": "重要性",
+    "en": "importance"
+   },
+   {
+    "zh": "措施",
+    "en": "measure"
+   },
+   {
+    "zh": "怎么强调都不为过",
+    "en": "cannot be overstated"
+   }
+  ]
+ },
+ "xie-028": {
+  "hint_core": "在线教育离不开稳定的网络",
+  "hint_words": [
+   {
+    "zh": "在线教育",
+    "en": "online education"
+   },
+   {
+    "zh": "绝不",
+    "en": "by no means"
+   },
+   {
+    "zh": "稳定的网络",
+    "en": "a stable internet connection"
+   }
+  ]
+ },
+ "xie-029": {
+  "hint_core": "交通拥堵是大城市的紧迫问题",
+  "hint_words": [
+   {
+    "zh": "交通拥堵",
+    "en": "Traffic congestion"
+   },
+   {
+    "zh": "紧迫问题",
+    "en": "a pressing issue"
+   },
+   {
+    "zh": "大城市",
+    "en": "big cities"
+   }
+  ]
+ },
+ "xie-030": {
+  "hint_core": "过度用机导致睡眠不足",
+  "hint_words": [
+   {
+    "zh": "过度使用",
+    "en": "Excessive use"
+   },
+   {
+    "zh": "导致",
+    "en": "lead to"
+   },
+   {
+    "zh": "睡眠不足",
+    "en": "a lack of sleep"
+   }
+  ]
+ },
+ "xie-031": {
+  "hint_core": "长期压力可能引发严重健康问题",
+  "hint_words": [
+   {
+    "zh": "长期压力",
+    "en": "Long-term stress"
+   },
+   {
+    "zh": "引发",
+    "en": "result in"
+   },
+   {
+    "zh": "健康问题",
+    "en": "health problems"
+   }
+  ]
+ },
+ "xie-032": {
+  "hint_core": "气候变化使极端天气越来越频繁",
+  "hint_words": [
+   {
+    "zh": "由于",
+    "en": "Due to"
+   },
+   {
+    "zh": "气候变化",
+    "en": "climate change"
+   },
+   {
+    "zh": "极端天气",
+    "en": "extreme weather events"
+   },
+   {
+    "zh": "越来越频繁",
+    "en": "more frequent"
+   }
+  ]
+ },
+ "xie-033": {
+  "hint_core": "政府需要出台更严格的规定",
+  "hint_words": [
+   {
+    "zh": "因此",
+    "en": "Therefore"
+   },
+   {
+    "zh": "出台",
+    "en": "introduce"
+   },
+   {
+    "zh": "更严格的规定",
+    "en": "stricter regulations"
+   }
+  ]
+ },
+ "xie-034": {
+  "hint_core": "缺乏运动导致肥胖率上升",
+  "hint_words": [
+   {
+    "zh": "缺乏运动",
+    "en": "A lack of exercise"
+   },
+   {
+    "zh": "导致",
+    "en": "leads to"
+   },
+   {
+    "zh": "肥胖率",
+    "en": "obesity rates"
+   }
+  ]
+ },
+ "xie-035": {
+  "hint_core": "这个问题可归因于教育资源分配不均",
+  "hint_words": [
+   {
+    "zh": "归因于",
+    "en": "be attributed to"
+   },
+   {
+    "zh": "分配不均",
+    "en": "uneven distribution"
+   },
+   {
+    "zh": "教育资源",
+    "en": "educational resources"
+   }
+  ]
+ },
+ "xie-036": {
+  "hint_core": "社会矛盾源于贫富差距",
+  "hint_words": [
+   {
+    "zh": "源于",
+    "en": "stem from"
+   },
+   {
+    "zh": "贫富差距",
+    "en": "the gap between the rich and the poor"
+   }
+  ]
+ },
+ "xie-037": {
+  "hint_core": "这一现象的主因是越来越多的人搬到城市",
+  "hint_words": [
+   {
+    "zh": "主要原因",
+    "en": "The main reason"
+   },
+   {
+    "zh": "这一现象",
+    "en": "this phenomenon"
+   },
+   {
+    "zh": "搬到城市",
+    "en": "moved to cities"
+   }
+  ]
+ },
+ "xie-038": {
+  "hint_core": "很多人在家办公，办公楼需求下降",
+  "hint_words": [
+   {
+    "zh": "由于",
+    "en": "Since"
+   },
+   {
+    "zh": "在家办公",
+    "en": "work from home"
+   },
+   {
+    "zh": "需求下降",
+    "en": "the demand for office space has fallen"
+   }
+  ]
+ },
+ "xie-039": {
+  "hint_core": "社交媒体与青少年焦虑密切相关",
+  "hint_words": [
+   {
+    "zh": "密切相关",
+    "en": "closely linked to"
+   },
+   {
+    "zh": "焦虑",
+    "en": "anxiety"
+   },
+   {
+    "zh": "青少年",
+    "en": "teenagers"
+   }
+  ]
+ },
+ "xie-040": {
+  "hint_core": "廉价航班促进了国际旅游业增长",
+  "hint_words": [
+   {
+    "zh": "廉价航班",
+    "en": "Cheap flights"
+   },
+   {
+    "zh": "促进",
+    "en": "have fuelled"
+   },
+   {
+    "zh": "国际旅游业",
+    "en": "international tourism"
+   }
+  ]
+ },
+ "xie-041": {
+  "hint_core": "许多公司已开始提供灵活工时",
+  "hint_words": [
+   {
+    "zh": "例如",
+    "en": "For example"
+   },
+   {
+    "zh": "开始提供",
+    "en": "have begun to offer"
+   },
+   {
+    "zh": "灵活的工作时间",
+    "en": "flexible working hours"
+   }
+  ]
+ },
+ "xie-042": {
+  "hint_core": "许多发展中国家在大力发展可再生能源",
+  "hint_words": [
+   {
+    "zh": "发展中国家",
+    "en": "developing countries"
+   },
+   {
+    "zh": "比如",
+    "en": "such as"
+   },
+   {
+    "zh": "大力发展",
+    "en": "investing heavily in"
+   },
+   {
+    "zh": "可再生能源",
+    "en": "renewable energy"
+   }
+  ]
+ },
+ "xie-043": {
+  "hint_core": "冰岛几乎所有电力都来自可再生能源",
+  "hint_words": [
+   {
+    "zh": "典型的例子",
+    "en": "a case in point"
+   },
+   {
+    "zh": "电力",
+    "en": "electricity"
+   },
+   {
+    "zh": "可再生能源",
+    "en": "renewable sources"
+   }
+  ]
+ },
+ "xie-044": {
+  "hint_core": "定期阅读可以提高专注力",
+  "hint_words": [
+   {
+    "zh": "研究表明",
+    "en": "Research shows"
+   },
+   {
+    "zh": "定期阅读",
+    "en": "reading regularly"
+   },
+   {
+    "zh": "提高专注力",
+    "en": "improve concentration"
+   }
+  ]
+ },
+ "xie-045": {
+  "hint_core": "这个国家有两种官方语言",
+  "hint_words": [
+   {
+    "zh": "官方语言",
+    "en": "official languages"
+   },
+   {
+    "zh": "即",
+    "en": "namely"
+   },
+   {
+    "zh": "英语和法语",
+    "en": "English and French"
+   }
+  ]
+ },
+ "xie-046": {
+  "hint_core": "北欧教育体系是公平教育的典范",
+  "hint_words": [
+   {
+    "zh": "教育体系",
+    "en": "education systems"
+   },
+   {
+    "zh": "典范",
+    "en": "a prime example"
+   },
+   {
+    "zh": "公平教育",
+    "en": "fair education"
+   }
+  ]
+ },
+ "xie-047": {
+  "hint_core": "空气污染每年导致数百万人过早死亡",
+  "hint_words": [
+   {
+    "zh": "根据",
+    "en": "According to"
+   },
+   {
+    "zh": "空气污染",
+    "en": "air pollution"
+   },
+   {
+    "zh": "过早死亡",
+    "en": "premature deaths"
+   }
+  ]
+ },
+ "xie-048": {
+  "hint_core": "这一趋势在年轻人中特别明显",
+  "hint_words": [
+   {
+    "zh": "趋势",
+    "en": "trend"
+   },
+   {
+    "zh": "尤其明显",
+    "en": "particularly clear"
+   },
+   {
+    "zh": "年轻人",
+    "en": "young people"
+   }
+  ]
+ },
+ "xie-049": {
+  "hint_core": "线上购物很方便，但实体店仍不可或缺",
+  "hint_words": [
+   {
+    "zh": "尽管",
+    "en": "Although"
+   },
+   {
+    "zh": "线上购物",
+    "en": "online shopping"
+   },
+   {
+    "zh": "实体店",
+    "en": "physical stores"
+   },
+   {
+    "zh": "不可或缺",
+    "en": "remain essential"
+   }
+  ]
+ },
+ "xie-050": {
+  "hint_core": "远程办公提高了灵活性，但也可能让人孤立",
+  "hint_words": [
+   {
+    "zh": "诚然",
+    "en": "Admittedly"
+   },
+   {
+    "zh": "远程办公",
+    "en": "remote working"
+   },
+   {
+    "zh": "灵活性",
+    "en": "flexibility"
+   },
+   {
+    "zh": "感到孤立",
+    "en": "feel isolated"
+   }
+  ]
+ },
+ "xie-051": {
+  "hint_core": "农村地区的医疗资源较为有限",
+  "hint_words": [
+   {
+    "zh": "与……相比",
+    "en": "Compared with"
+   },
+   {
+    "zh": "农村地区",
+    "en": "rural areas"
+   },
+   {
+    "zh": "医疗资源",
+    "en": "medical resources"
+   }
+  ]
+ },
+ "xie-052": {
+  "hint_core": "网络课程便宜，但缺少面对面互动",
+  "hint_words": [
+   {
+    "zh": "一方面",
+    "en": "On the one hand"
+   },
+   {
+    "zh": "价格便宜",
+    "en": "affordable"
+   },
+   {
+    "zh": "另一方面",
+    "en": "on the other hand"
+   },
+   {
+    "zh": "面对面互动",
+    "en": "face-to-face interaction"
+   }
+  ]
+ },
+ "xie-053": {
+  "hint_core": "尽管面临挑战，公司收入仍持续增长",
+  "hint_words": [
+   {
+    "zh": "尽管",
+    "en": "Despite"
+   },
+   {
+    "zh": "收入",
+    "en": "revenue"
+   },
+   {
+    "zh": "持续增长",
+    "en": "continues to grow"
+   }
+  ]
+ },
+ "xie-054": {
+  "hint_core": "远程办公的好处超过了坏处",
+  "hint_words": [
+   {
+    "zh": "在许多情况下",
+    "en": "In many cases"
+   },
+   {
+    "zh": "好处超过坏处",
+    "en": "outweigh the drawbacks"
+   },
+   {
+    "zh": "远程办公",
+    "en": "remote working"
+   }
+  ]
+ },
+ "xie-055": {
+  "hint_core": "电子书比纸质书更便于携带和搜索",
+  "hint_words": [
+   {
+    "zh": "与……不同",
+    "en": "Unlike"
+   },
+   {
+    "zh": "电子书",
+    "en": "e-books"
+   },
+   {
+    "zh": "便于携带",
+    "en": "easy to carry"
+   },
+   {
+    "zh": "便于搜索",
+    "en": "easy to search"
+   }
+  ]
+ },
+ "xie-056": {
+  "hint_core": "科技是双刃剑",
+  "hint_words": [
+   {
+    "zh": "科技",
+    "en": "Technology"
+   },
+   {
+    "zh": "双刃剑",
+    "en": "a double-edged sword"
+   }
+  ]
+ },
+ "xie-057": {
+  "hint_core": "社交媒体既让人保持联系，也帮助小企业拓展市场",
+  "hint_words": [
+   {
+    "zh": "不仅……而且",
+    "en": "not only"
+   },
+   {
+    "zh": "保持联系",
+    "en": "keeps people connected"
+   },
+   {
+    "zh": "拓展市场",
+    "en": "reach new customers"
+   }
+  ]
+ },
+ "xie-058": {
+  "hint_core": "志愿活动可以帮助学生培养团队合作能力",
+  "hint_words": [
+   {
+    "zh": "此外",
+    "en": "Moreover"
+   },
+   {
+    "zh": "志愿活动",
+    "en": "volunteering"
+   },
+   {
+    "zh": "团队合作",
+    "en": "teamwork skills"
+   }
+  ]
+ },
+ "xie-059": {
+  "hint_core": "除了成本，时间也是重要考虑因素",
+  "hint_words": [
+   {
+    "zh": "除了",
+    "en": "In addition to"
+   },
+   {
+    "zh": "成本",
+    "en": "cost"
+   },
+   {
+    "zh": "考虑因素",
+    "en": "consideration"
+   }
+  ]
+ },
+ "xie-060": {
+  "hint_core": "这项技术可以大大减少碳排放",
+  "hint_words": [
+   {
+    "zh": "更重要的是",
+    "en": "What is more"
+   },
+   {
+    "zh": "大大减少",
+    "en": "significantly reduce"
+   },
+   {
+    "zh": "碳排放",
+    "en": "carbon emissions"
+   }
+  ]
+ },
+ "xie-061": {
+  "hint_core": "运动和健康饮食对保持健康同样重要",
+  "hint_words": [
+   {
+    "zh": "运动",
+    "en": "exercise"
+   },
+   {
+    "zh": "健康的饮食",
+    "en": "a healthy diet"
+   },
+   {
+    "zh": "保持健康",
+    "en": "staying healthy"
+   }
+  ]
+ },
+ "xie-062": {
+  "hint_core": "学生需要学会管理自己的时间",
+  "hint_words": [
+   {
+    "zh": "同样重要的是",
+    "en": "Equally important"
+   },
+   {
+    "zh": "学会",
+    "en": "learn"
+   },
+   {
+    "zh": "管理时间",
+    "en": "manage their own time"
+   }
+  ]
+ },
+ "xie-063": {
+  "hint_core": "交通拥堵加上空气污染使许多市民搬走",
+  "hint_words": [
+   {
+    "zh": "再加上",
+    "en": "Coupled with"
+   },
+   {
+    "zh": "交通拥堵",
+    "en": "traffic congestion"
+   },
+   {
+    "zh": "搬走",
+    "en": "move away"
+   }
+  ]
+ },
+ "xie-064": {
+  "hint_core": "并不是每个人都负担得起私立教育",
+  "hint_words": [
+   {
+    "zh": "然而",
+    "en": "However"
+   },
+   {
+    "zh": "负担得起",
+    "en": "can afford"
+   },
+   {
+    "zh": "私立教育",
+    "en": "private education"
+   }
+  ]
+ },
+ "xie-065": {
+  "hint_core": "传统报纸依然有它的读者",
+  "hint_words": [
+   {
+    "zh": "尽管如此",
+    "en": "Nevertheless"
+   },
+   {
+    "zh": "传统报纸",
+    "en": "traditional newspapers"
+   },
+   {
+    "zh": "读者",
+    "en": "readers"
+   }
+  ]
+ },
+ "xie-066": {
+  "hint_core": "许多学生认为在线课程更累",
+  "hint_words": [
+   {
+    "zh": "恰恰相反",
+    "en": "On the contrary"
+   },
+   {
+    "zh": "认为",
+    "en": "find"
+   },
+   {
+    "zh": "更累",
+    "en": "more tiring"
+   }
+  ]
+ },
+ "xie-067": {
+  "hint_core": "他们选择了更环保而不是更便宜的方案",
+  "hint_words": [
+   {
+    "zh": "更环保的方案",
+    "en": "a greener option"
+   },
+   {
+    "zh": "而不是",
+    "en": "rather than"
+   },
+   {
+    "zh": "更便宜的",
+    "en": "a cheaper one"
+   }
+  ]
+ },
+ "xie-068": {
+  "hint_core": "我们应采取行动，而不是抱怨",
+  "hint_words": [
+   {
+    "zh": "与其……不如",
+    "en": "Instead"
+   },
+   {
+    "zh": "采取行动",
+    "en": "take action"
+   },
+   {
+    "zh": "而不是抱怨",
+    "en": "rather than complain"
+   }
+  ]
+ },
+ "xie-069": {
+  "hint_core": "我们不应忽视传统教学的价值",
+  "hint_words": [
+   {
+    "zh": "话虽如此",
+    "en": "That said"
+   },
+   {
+    "zh": "不应该忽视",
+    "en": "should not ignore"
+   },
+   {
+    "zh": "传统教学",
+    "en": "traditional teaching"
+   }
+  ]
+ },
+ "xie-070": {
+  "hint_core": "这不是说技术毫无用处",
+  "hint_words": [
+   {
+    "zh": "这并不是说",
+    "en": "This is not to say"
+   },
+   {
+    "zh": "技术",
+    "en": "technology"
+   },
+   {
+    "zh": "毫无用处",
+    "en": "useless"
+   }
+  ]
+ },
+ "xie-071": {
+  "hint_core": "很多老年人其实擅长使用智能手机",
+  "hint_words": [
+   {
+    "zh": "与普遍看法相反",
+    "en": "Contrary to popular belief"
+   },
+   {
+    "zh": "擅长",
+    "en": "good at"
+   },
+   {
+    "zh": "智能手机",
+    "en": "smartphones"
+   }
+  ]
+ },
+ "xie-072": {
+  "hint_core": "政府不行动，空气质量将恶化",
+  "hint_words": [
+   {
+    "zh": "如果不",
+    "en": "If"
+   },
+   {
+    "zh": "采取行动",
+    "en": "take action"
+   },
+   {
+    "zh": "空气质量",
+    "en": "air quality"
+   },
+   {
+    "zh": "恶化",
+    "en": "deteriorate"
+   }
+  ]
+ },
+ "xie-073": {
+  "hint_core": "除非减少用水，否则许多地区将缺水",
+  "hint_words": [
+   {
+    "zh": "除非",
+    "en": "Unless"
+   },
+   {
+    "zh": "用水量",
+    "en": "water consumption"
+   },
+   {
+    "zh": "缺水",
+    "en": "water shortages"
+   }
+  ]
+ },
+ "xie-074": {
+  "hint_core": "只要有足够支持，每个学生都能进步",
+  "hint_words": [
+   {
+    "zh": "只要",
+    "en": "Provided that"
+   },
+   {
+    "zh": "足够的支持",
+    "en": "enough support"
+   },
+   {
+    "zh": "取得进步",
+    "en": "make progress"
+   }
+  ]
+ },
+ "xie-075": {
+  "hint_core": "没有充足资金，项目就无法继续",
+  "hint_words": [
+   {
+    "zh": "没有",
+    "en": "Without"
+   },
+   {
+    "zh": "充足的资金",
+    "en": "sufficient funding"
+   },
+   {
+    "zh": "无法继续",
+    "en": "cannot continue"
+   }
+  ]
+ },
+ "xie-076": {
+  "hint_core": "我们必须现在行动，否则情况会更糟",
+  "hint_words": [
+   {
+    "zh": "现在就行动",
+    "en": "act now"
+   },
+   {
+    "zh": "否则",
+    "en": "otherwise"
+   },
+   {
+    "zh": "变得更糟",
+    "en": "get worse"
+   }
+  ]
+ },
+ "xie-077": {
+  "hint_core": "即使价格下降，很多人也不会买",
+  "hint_words": [
+   {
+    "zh": "即使",
+    "en": "Even if"
+   },
+   {
+    "zh": "价格下降",
+    "en": "prices fell"
+   },
+   {
+    "zh": "不会购买",
+    "en": "would still not buy"
+   }
+  ]
+ },
+ "xie-078": {
+  "hint_core": "若这一趋势继续，许多海岸城市将被淹没",
+  "hint_words": [
+   {
+    "zh": "如果",
+    "en": "If"
+   },
+   {
+    "zh": "这一趋势",
+    "en": "this trend"
+   },
+   {
+    "zh": "海岸城市",
+    "en": "coastal cities"
+   },
+   {
+    "zh": "被淹没",
+    "en": "will be flooded"
+   }
+  ]
+ },
+ "xie-079": {
+  "hint_core": "政府和个人都应为保护环境出力",
+  "hint_words": [
+   {
+    "zh": "总之",
+    "en": "In conclusion"
+   },
+   {
+    "zh": "尽自己的一份力",
+    "en": "play their part"
+   },
+   {
+    "zh": "保护环境",
+    "en": "protecting the environment"
+   }
+  ]
+ },
+ "xie-080": {
+  "hint_core": "远程教育的优势大于劣势",
+  "hint_words": [
+   {
+    "zh": "总的来说",
+    "en": "Overall"
+   },
+   {
+    "zh": "优势大于劣势",
+    "en": "outweigh its disadvantages"
+   },
+   {
+    "zh": "远程教育",
+    "en": "distance education"
+   }
+  ]
+ },
+ "xie-081": {
+  "hint_core": "居家办公是更好的选择",
+  "hint_words": [
+   {
+    "zh": "权衡之后",
+    "en": "On balance"
+   },
+   {
+    "zh": "居家办公",
+    "en": "working from home"
+   },
+   {
+    "zh": "更好的选择",
+    "en": "the better option"
+   }
+  ]
+ },
+ "xie-082": {
+  "hint_core": "我们应优先发展公共交通",
+  "hint_words": [
+   {
+    "zh": "综合考虑",
+    "en": "All things considered"
+   },
+   {
+    "zh": "优先发展",
+    "en": "should prioritise"
+   },
+   {
+    "zh": "公共交通",
+    "en": "public transport"
+   }
+  ]
+ },
+ "xie-083": {
+  "hint_core": "教育投入是国家发展最有效的手段之一",
+  "hint_words": [
+   {
+    "zh": "可以得出结论",
+    "en": "It can be concluded"
+   },
+   {
+    "zh": "教育投入",
+    "en": "investment in education"
+   },
+   {
+    "zh": "最有效的手段",
+    "en": "the most effective means"
+   }
+  ]
+ },
+ "xie-084": {
+  "hint_core": "越来越多的人开始关注心理健康",
+  "hint_words": [
+   {
+    "zh": "近年来",
+    "en": "In recent years"
+   },
+   {
+    "zh": "越来越多",
+    "en": "an increasing number"
+   },
+   {
+    "zh": "关注",
+    "en": "pay attention to"
+   },
+   {
+    "zh": "心理健康",
+    "en": "mental health"
+   }
+  ]
+ },
+ "xie-085": {
+  "hint_core": "环境保护人人有责",
+  "hint_words": [
+   {
+    "zh": "说到",
+    "en": "When it comes to"
+   },
+   {
+    "zh": "环境保护",
+    "en": "environmental protection"
+   },
+   {
+    "zh": "有责任",
+    "en": "has a responsibility"
+   }
+  ]
+ },
+ "xie-086": {
+  "hint_core": "科技的飞速发展改变了人们的生活方式",
+  "hint_words": [
+   {
+    "zh": "随着……的飞速发展",
+    "en": "With the rapid development of"
+   },
+   {
+    "zh": "生活方式",
+    "en": "lifestyles"
+   },
+   {
+    "zh": "巨大变化",
+    "en": "changed dramatically"
+   }
+  ]
+ },
+ "xie-087": {
+  "hint_core": "远程办公应否成为常态，一直是争论的话题",
+  "hint_words": [
+   {
+    "zh": "是否",
+    "en": "Whether"
+   },
+   {
+    "zh": "常态",
+    "en": "the norm"
+   },
+   {
+    "zh": "争论的话题",
+    "en": "a subject of debate"
+   }
+  ]
+ },
+ "xie-088": {
+  "hint_core": "人们担心社交媒体对儿童的影响",
+  "hint_words": [
+   {
+    "zh": "越来越担心",
+    "en": "growing concern"
+   },
+   {
+    "zh": "影响",
+    "en": "influence"
+   },
+   {
+    "zh": "儿童",
+    "en": "children"
+   }
+  ]
+ },
+ "xie-089": {
+  "hint_core": "过去几十年里全球人口增长迅速",
+  "hint_words": [
+   {
+    "zh": "在过去的几十年里",
+    "en": "Over the past few decades"
+   },
+   {
+    "zh": "全球人口",
+    "en": "global population"
+   },
+   {
+    "zh": "增长迅速",
+    "en": "has grown rapidly"
+   }
+  ]
+ },
+ "xie-090": {
+  "hint_core": "长时间使用电子设备会严重影响视力",
+  "hint_words": [
+   {
+    "zh": "长时间使用",
+    "en": "Prolonged use"
+   },
+   {
+    "zh": "电子设备",
+    "en": "electronic devices"
+   },
+   {
+    "zh": "严重影响",
+    "en": "a serious impact"
+   },
+   {
+    "zh": "视力",
+    "en": "eyesight"
+   }
+  ]
+ },
+ "xie-091": {
+  "hint_core": "教师在塑造学生品格方面起着关键作用",
+  "hint_words": [
+   {
+    "zh": "起着至关重要的作用",
+    "en": "play a crucial role"
+   },
+   {
+    "zh": "塑造",
+    "en": "shaping"
+   },
+   {
+    "zh": "品格",
+    "en": "character"
+   }
+  ]
+ },
+ "xie-092": {
+  "hint_core": "电动汽车的销量大幅上升",
+  "hint_words": [
+   {
+    "zh": "大幅上升",
+    "en": "a sharp rise"
+   },
+   {
+    "zh": "销量",
+    "en": "sales"
+   },
+   {
+    "zh": "电动汽车",
+    "en": "electric vehicles"
+   }
+  ]
+ },
+ "xie-093": {
+  "hint_core": "远程办公越来越流行，这一趋势还会继续",
+  "hint_words": [
+   {
+    "zh": "在上升",
+    "en": "is on the rise"
+   },
+   {
+    "zh": "趋势",
+    "en": "this trend"
+   },
+   {
+    "zh": "很可能继续",
+    "en": "is likely to continue"
+   }
+  ]
+ },
+ "xie-094": {
+  "hint_core": "空气污染对公共健康构成严重威胁",
+  "hint_words": [
+   {
+    "zh": "空气污染",
+    "en": "Air pollution"
+   },
+   {
+    "zh": "构成威胁",
+    "en": "poses a serious threat"
+   },
+   {
+    "zh": "公共健康",
+    "en": "public health"
+   }
+  ]
+ },
+ "xie-095": {
+  "hint_core": "投资教育会带来更大的经济回报",
+  "hint_words": [
+   {
+    "zh": "从长远来看",
+    "en": "In the long run"
+   },
+   {
+    "zh": "投资教育",
+    "en": "investing in education"
+   },
+   {
+    "zh": "经济回报",
+    "en": "economic returns"
+   }
+  ]
+ },
+ "xie-096": {
+  "hint_core": "过度砍伐森林会对生态系统造成深远后果",
+  "hint_words": [
+   {
+    "zh": "过度砍伐森林",
+    "en": "Excessive deforestation"
+   },
+   {
+    "zh": "深远后果",
+    "en": "far-reaching consequences"
+   },
+   {
+    "zh": "生态系统",
+    "en": "ecosystems"
+   }
+  ]
+ },
+ "xie-097": {
+  "hint_core": "人工智能将改变许多行业的工作方式",
+  "hint_words": [
+   {
+    "zh": "人工智能",
+    "en": "Artificial intelligence"
+   },
+   {
+    "zh": "预计将",
+    "en": "is expected to"
+   },
+   {
+    "zh": "改变",
+    "en": "transform"
+   }
+  ]
+ },
+ "xie-098": {
+  "hint_core": "政府应采取有效措施减少塑料垃圾",
+  "hint_words": [
+   {
+    "zh": "采取有效措施",
+    "en": "take effective measures"
+   },
+   {
+    "zh": "减少",
+    "en": "reduce"
+   },
+   {
+    "zh": "塑料垃圾",
+    "en": "plastic waste"
+   }
+  ]
+ },
+ "xie-099": {
+  "hint_core": "一个可行办法是提供更便宜的公共交通",
+  "hint_words": [
+   {
+    "zh": "可行的办法",
+    "en": "One possible solution"
+   },
+   {
+    "zh": "提供",
+    "en": "provide"
+   },
+   {
+    "zh": "更便宜的公共交通",
+    "en": "cheaper public transport"
+   }
+  ]
+ },
+ "xie-100": {
+  "hint_core": "学校应帮助学生提高网络安全意识",
+  "hint_words": [
+   {
+    "zh": "帮助学生",
+    "en": "help students"
+   },
+   {
+    "zh": "提高认识",
+    "en": "raise awareness of"
+   },
+   {
+    "zh": "网络安全",
+    "en": "online safety"
+   }
+  ]
+ },
+ "xie-101": {
+  "hint_core": "经济发展与环境保护需取得平衡",
+  "hint_words": [
+   {
+    "zh": "取得平衡",
+    "en": "strike a balance"
+   },
+   {
+    "zh": "经济发展",
+    "en": "economic growth"
+   },
+   {
+    "zh": "环境保护",
+    "en": "environmental protection"
+   }
+  ]
+ },
+ "xie-102": {
+  "hint_core": "政府该认真对待气候变化了",
+  "hint_words": [
+   {
+    "zh": "现在是……的时候了",
+    "en": "It is high time"
+   },
+   {
+    "zh": "认真对待",
+    "en": "took climate change seriously"
+   }
+  ]
+ },
+ "xie-103": {
+  "hint_core": "应优先考虑最需要帮助的人",
+  "hint_words": [
+   {
+    "zh": "应当优先考虑",
+    "en": "Priority should be given to"
+   },
+   {
+    "zh": "最需要帮助的人",
+    "en": "those who need help most"
+   }
+  ]
+ },
+ "xie-104": {
+  "hint_core": "学生在小班里学习效果更好",
+  "hint_words": [
+   {
+    "zh": "大多数情况下",
+    "en": "In most cases"
+   },
+   {
+    "zh": "学习效果更好",
+    "en": "learn better"
+   },
+   {
+    "zh": "小班",
+    "en": "smaller classes"
+   }
+  ]
+ },
+ "xie-105": {
+  "hint_core": "成年人比孩子更容易感到压力",
+  "hint_words": [
+   {
+    "zh": "往往",
+    "en": "tend to"
+   },
+   {
+    "zh": "更容易感到压力",
+    "en": "more stressed"
+   },
+   {
+    "zh": "成年人",
+    "en": "Adults"
+   }
+  ]
+ },
+ "xie-106": {
+  "hint_core": "这种方法似乎对大多数学生有效",
+  "hint_words": [
+   {
+    "zh": "似乎",
+    "en": "appears to"
+   },
+   {
+    "zh": "有效",
+    "en": "work"
+   },
+   {
+    "zh": "大多数学生",
+    "en": "most students"
+   }
+  ]
+ },
+ "xie-107": {
+  "hint_core": "年轻人更容易接受新技术",
+  "hint_words": [
+   {
+    "zh": "总体来说",
+    "en": "Generally speaking"
+   },
+   {
+    "zh": "更容易接受",
+    "en": "more open to"
+   },
+   {
+    "zh": "新技术",
+    "en": "new technology"
+   }
+  ]
+ },
+ "xie-108": {
+  "hint_core": "这不一定意味着学生不努力",
+  "hint_words": [
+   {
+    "zh": "并不一定",
+    "en": "does not necessarily"
+   },
+   {
+    "zh": "意味着",
+    "en": "mean"
+   },
+   {
+    "zh": "不努力",
+    "en": "not working hard"
+   }
+  ]
+ },
+ "xie-109": {
+  "hint_core": "除少数例外，学生都通过了考试",
+  "hint_words": [
+   {
+    "zh": "除了……以外",
+    "en": "With the exception of"
+   },
+   {
+    "zh": "通过了考试",
+    "en": "passed the exam"
+   }
+  ]
+ },
+ "xue-001": {
+  "hint_core": "教育是改善个人和社会命运的有效途径",
+  "hint_words": [
+   {
+    "zh": "教育",
+    "en": "Education"
+   },
+   {
+    "zh": "最有效的途径",
+    "en": "the most effective ways"
+   },
+   {
+    "zh": "改善",
+    "en": "improving"
+   }
+  ]
+ },
+ "xue-002": {
+  "hint_core": "许多大学正在调整课程以适应劳动力市场需求",
+  "hint_words": [
+   {
+    "zh": "调整课程",
+    "en": "adjusting their curricula"
+   },
+   {
+    "zh": "适应",
+    "en": "to meet"
+   },
+   {
+    "zh": "劳动力市场需求",
+    "en": "the needs of the labour market"
+   }
+  ]
+ },
+ "xue-003": {
+  "hint_core": "学生在小组讨论中往往学到更多",
+  "hint_words": [
+   {
+    "zh": "往往",
+    "en": "often"
+   },
+   {
+    "zh": "学到更多",
+    "en": "learn more"
+   },
+   {
+    "zh": "小组讨论",
+    "en": "group discussions"
+   }
+  ]
+ },
+ "xue-004": {
+  "hint_core": "个性化学习让学生按自己的节奏进步",
+  "hint_words": [
+   {
+    "zh": "个性化学习",
+    "en": "Personalised learning"
+   },
+   {
+    "zh": "让……能够",
+    "en": "allows"
+   },
+   {
+    "zh": "按自己的节奏",
+    "en": "at their own pace"
+   }
+  ]
+ },
+ "xue-005": {
+  "hint_core": "教师既要传授知识，也要激发好奇心",
+  "hint_words": [
+   {
+    "zh": "不仅……而且",
+    "en": "not only"
+   },
+   {
+    "zh": "传授知识",
+    "en": "deliver knowledge"
+   },
+   {
+    "zh": "激发好奇心",
+    "en": "inspire curiosity"
+   }
+  ]
+ },
+ "xue-006": {
+  "hint_core": "免费高等教育能让更多低收入家庭的学生上大学",
+  "hint_words": [
+   {
+    "zh": "免费的高等教育",
+    "en": "Free higher education"
+   },
+   {
+    "zh": "使能够",
+    "en": "enables"
+   },
+   {
+    "zh": "低收入家庭",
+    "en": "low-income families"
+   }
+  ]
+ },
+ "xue-007": {
+  "hint_core": "语言学习需要持续练习，而不是临时抱佛脚",
+  "hint_words": [
+   {
+    "zh": "语言学习",
+    "en": "Language learning"
+   },
+   {
+    "zh": "持续的练习",
+    "en": "consistent practice"
+   },
+   {
+    "zh": "临时抱佛脚",
+    "en": "last-minute cramming"
+   }
+  ]
+ },
+ "xue-008": {
+  "hint_core": "考试成绩并不能完全反映学生的能力",
+  "hint_words": [
+   {
+    "zh": "考试成绩",
+    "en": "Exam results"
+   },
+   {
+    "zh": "完全反映",
+    "en": "fully reflect"
+   },
+   {
+    "zh": "能力",
+    "en": "ability"
+   }
+  ]
+ },
+ "xue-009": {
+  "hint_core": "适度的课外活动有助于培养团队精神",
+  "hint_words": [
+   {
+    "zh": "适度的",
+    "en": "Moderate"
+   },
+   {
+    "zh": "课外活动",
+    "en": "extracurricular activities"
+   },
+   {
+    "zh": "团队精神",
+    "en": "a team spirit"
+   }
+  ]
+ },
+ "xue-010": {
+  "hint_core": "很多家长担心孩子课业负担太重",
+  "hint_words": [
+   {
+    "zh": "担心",
+    "en": "worry"
+   },
+   {
+    "zh": "课业负担",
+    "en": "workload"
+   },
+   {
+    "zh": "太重",
+    "en": "too heavy"
+   }
+  ]
+ },
+ "xue-011": {
+  "hint_core": "早期阅读习惯对语言发展很重要",
+  "hint_words": [
+   {
+    "zh": "早期阅读习惯",
+    "en": "Early reading habits"
+   },
+   {
+    "zh": "至关重要",
+    "en": "vital for"
+   },
+   {
+    "zh": "语言发展",
+    "en": "language development"
+   }
+  ]
+ },
+ "xue-012": {
+  "hint_core": "学校应提供更多心理咨询服务",
+  "hint_words": [
+   {
+    "zh": "提供",
+    "en": "provide"
+   },
+   {
+    "zh": "心理咨询",
+    "en": "counselling services"
+   }
+  ]
+ },
+ "xue-013": {
+  "hint_core": "选对专业比选名校更重要",
+  "hint_words": [
+   {
+    "zh": "选择合适的专业",
+    "en": "Choosing the right major"
+   },
+   {
+    "zh": "更重要",
+    "en": "more important than"
+   },
+   {
+    "zh": "名校",
+    "en": "a famous university"
+   }
+  ]
+ },
+ "xue-014": {
+  "hint_core": "人工智能正在改变疾病诊断方式",
+  "hint_words": [
+   {
+    "zh": "人工智能",
+    "en": "Artificial intelligence"
+   },
+   {
+    "zh": "正在改变",
+    "en": "is changing"
+   },
+   {
+    "zh": "诊断疾病",
+    "en": "diagnose diseases"
+   }
+  ]
+ },
+ "xue-015": {
+  "hint_core": "智能手机已成为现代生活不可或缺的一部分",
+  "hint_words": [
+   {
+    "zh": "智能手机",
+    "en": "Smartphones"
+   },
+   {
+    "zh": "不可或缺的一部分",
+    "en": "an indispensable part"
+   },
+   {
+    "zh": "现代生活",
+    "en": "modern life"
+   }
+  ]
+ },
+ "xue-016": {
+  "hint_core": "自动驾驶汽车有望大幅减少交通事故",
+  "hint_words": [
+   {
+    "zh": "自动驾驶汽车",
+    "en": "Self-driving cars"
+   },
+   {
+    "zh": "有望",
+    "en": "are expected to"
+   },
+   {
+    "zh": "交通事故",
+    "en": "traffic accidents"
+   }
+  ]
+ },
+ "xue-017": {
+  "hint_core": "网络让获取信息变得前所未有地容易",
+  "hint_words": [
+   {
+    "zh": "互联网",
+    "en": "The internet"
+   },
+   {
+    "zh": "更容易获取",
+    "en": "easier to access"
+   },
+   {
+    "zh": "前所未有",
+    "en": "than ever before"
+   }
+  ]
+ },
+ "xue-018": {
+  "hint_core": "人们越来越依赖技术，这也带来隐私问题",
+  "hint_words": [
+   {
+    "zh": "越来越依赖",
+    "en": "increasingly dependent on"
+   },
+   {
+    "zh": "技术",
+    "en": "technology"
+   },
+   {
+    "zh": "隐私问题",
+    "en": "privacy concerns"
+   }
+  ]
+ },
+ "xue-019": {
+  "hint_core": "在线支付让购物更方便，也带来安全隐患",
+  "hint_words": [
+   {
+    "zh": "在线支付",
+    "en": "Online payment"
+   },
+   {
+    "zh": "更方便",
+    "en": "more convenient"
+   },
+   {
+    "zh": "安全隐患",
+    "en": "security risks"
+   }
+  ]
+ },
+ "xue-020": {
+  "hint_core": "越来越多的工作可能被机器取代",
+  "hint_words": [
+   {
+    "zh": "越来越多",
+    "en": "More and more"
+   },
+   {
+    "zh": "被取代",
+    "en": "be replaced"
+   },
+   {
+    "zh": "机器",
+    "en": "machines"
+   }
+  ]
+ },
+ "xue-021": {
+  "hint_core": "编程能力正成为未来职场的基本技能",
+  "hint_words": [
+   {
+    "zh": "编程能力",
+    "en": "Coding skills"
+   },
+   {
+    "zh": "基本技能",
+    "en": "a basic requirement"
+   },
+   {
+    "zh": "未来职场",
+    "en": "the workplace of the future"
+   }
+  ]
+ },
+ "xue-022": {
+  "hint_core": "虚假信息在社交平台上传播很快",
+  "hint_words": [
+   {
+    "zh": "虚假信息",
+    "en": "False information"
+   },
+   {
+    "zh": "传播",
+    "en": "spreads"
+   },
+   {
+    "zh": "惊人的速度",
+    "en": "an alarming speed"
+   },
+   {
+    "zh": "社交平台",
+    "en": "social platforms"
+   }
+  ]
+ },
+ "xue-023": {
+  "hint_core": "远程会议软件使跨国合作更高效",
+  "hint_words": [
+   {
+    "zh": "远程会议软件",
+    "en": "Video conferencing software"
+   },
+   {
+    "zh": "跨国合作",
+    "en": "international cooperation"
+   },
+   {
+    "zh": "更高效",
+    "en": "more efficient"
+   }
+  ]
+ },
+ "xue-024": {
+  "hint_core": "科技公司应对用户数据安全负责",
+  "hint_words": [
+   {
+    "zh": "科技公司",
+    "en": "Technology companies"
+   },
+   {
+    "zh": "应当负责",
+    "en": "should be held accountable for"
+   },
+   {
+    "zh": "数据安全",
+    "en": "the security of users' data"
+   }
+  ]
+ },
+ "xue-025": {
+  "hint_core": "可穿戴设备可以帮助人们监测健康",
+  "hint_words": [
+   {
+    "zh": "可穿戴设备",
+    "en": "Wearable devices"
+   },
+   {
+    "zh": "帮助",
+    "en": "can help"
+   },
+   {
+    "zh": "监测健康",
+    "en": "monitor their health"
+   }
+  ]
+ },
+ "xue-026": {
+  "hint_core": "很多老年人觉得学习新技术很困难",
+  "hint_words": [
+   {
+    "zh": "老年人",
+    "en": "elderly people"
+   },
+   {
+    "zh": "觉得很难",
+    "en": "find it difficult"
+   },
+   {
+    "zh": "学习使用",
+    "en": "learn to use"
+   }
+  ]
+ },
+ "xue-027": {
+  "hint_core": "气候变化是人类面临的最严峻挑战之一",
+  "hint_words": [
+   {
+    "zh": "气候变化",
+    "en": "Climate change"
+   },
+   {
+    "zh": "最严峻的挑战",
+    "en": "the greatest challenges"
+   },
+   {
+    "zh": "人类",
+    "en": "humanity"
+   }
+  ]
+ },
+ "xue-028": {
+  "hint_core": "减少一次性塑料有助于保护海洋生态",
+  "hint_words": [
+   {
+    "zh": "减少使用",
+    "en": "Reducing the use"
+   },
+   {
+    "zh": "一次性塑料",
+    "en": "single-use plastics"
+   },
+   {
+    "zh": "保护海洋生态",
+    "en": "protect marine ecosystems"
+   }
+  ]
+ },
+ "xue-029": {
+  "hint_core": "城市绿化可以改善空气质量、缓解热岛效应",
+  "hint_words": [
+   {
+    "zh": "城市绿化",
+    "en": "Urban greening"
+   },
+   {
+    "zh": "改善空气质量",
+    "en": "improve air quality"
+   },
+   {
+    "zh": "热岛效应",
+    "en": "urban heat island effect"
+   }
+  ]
+ },
+ "xue-030": {
+  "hint_core": "可再生能源的成本在过去十年大幅下降",
+  "hint_words": [
+   {
+    "zh": "可再生能源",
+    "en": "renewable energy"
+   },
+   {
+    "zh": "大幅下降",
+    "en": "has fallen sharply"
+   },
+   {
+    "zh": "过去十年",
+    "en": "over the past decade"
+   }
+  ]
+ },
+ "xue-031": {
+  "hint_core": "许多物种因栖息地破坏而濒临灭绝",
+  "hint_words": [
+   {
+    "zh": "物种",
+    "en": "species"
+   },
+   {
+    "zh": "濒临灭绝",
+    "en": "endangered"
+   },
+   {
+    "zh": "栖息地破坏",
+    "en": "habitat destruction"
+   }
+  ]
+ },
+ "xue-032": {
+  "hint_core": "个人可通过少开车来减少碳排放",
+  "hint_words": [
+   {
+    "zh": "个人",
+    "en": "Individuals"
+   },
+   {
+    "zh": "减少碳排放",
+    "en": "reduce carbon emissions"
+   },
+   {
+    "zh": "少开车",
+    "en": "driving less"
+   }
+  ]
+ },
+ "xue-033": {
+  "hint_core": "水资源短缺已影响全球数十亿人",
+  "hint_words": [
+   {
+    "zh": "水资源短缺",
+    "en": "Water shortages"
+   },
+   {
+    "zh": "影响",
+    "en": "affect"
+   },
+   {
+    "zh": "数十亿人",
+    "en": "billions of people"
+   }
+  ]
+ },
+ "xue-034": {
+  "hint_core": "发达国家有责任帮助发展中国家应对气候",
+  "hint_words": [
+   {
+    "zh": "发达国家",
+    "en": "Developed countries"
+   },
+   {
+    "zh": "有责任",
+    "en": "have a responsibility"
+   },
+   {
+    "zh": "应对",
+    "en": "cope with"
+   },
+   {
+    "zh": "气候变化",
+    "en": "climate change"
+   }
+  ]
+ },
+ "xue-035": {
+  "hint_core": "回收利用既能节约资源，又能减少垃圾填埋",
+  "hint_words": [
+   {
+    "zh": "回收利用",
+    "en": "Recycling"
+   },
+   {
+    "zh": "节约资源",
+    "en": "saves resources"
+   },
+   {
+    "zh": "减少垃圾填埋",
+    "en": "reduces landfill waste"
+   }
+  ]
+ },
+ "xue-036": {
+  "hint_core": "极端天气正变得越来越频繁",
+  "hint_words": [
+   {
+    "zh": "极端天气事件",
+    "en": "Extreme weather events"
+   },
+   {
+    "zh": "变得",
+    "en": "are becoming"
+   },
+   {
+    "zh": "越来越频繁",
+    "en": "increasingly common"
+   }
+  ]
+ },
+ "xue-037": {
+  "hint_core": "使用公共交通可以明显减轻城市交通压力",
+  "hint_words": [
+   {
+    "zh": "使用公共交通",
+    "en": "Using public transport"
+   },
+   {
+    "zh": "明显减轻",
+    "en": "noticeably relieve"
+   },
+   {
+    "zh": "交通压力",
+    "en": "traffic pressure"
+   }
+  ]
+ },
+ "xue-038": {
+  "hint_core": "森林砍伐加剧全球变暖",
+  "hint_words": [
+   {
+    "zh": "森林砍伐",
+    "en": "Deforestation"
+   },
+   {
+    "zh": "加剧",
+    "en": "has worsened"
+   },
+   {
+    "zh": "全球变暖",
+    "en": "global warming"
+   }
+  ]
+ },
+ "xue-039": {
+  "hint_core": "环保意识提高使更多消费者选择可持续产品",
+  "hint_words": [
+   {
+    "zh": "环保意识",
+    "en": "environmental awareness"
+   },
+   {
+    "zh": "导致",
+    "en": "has led"
+   },
+   {
+    "zh": "可持续产品",
+    "en": "sustainable products"
+   }
+  ]
+ },
+ "xue-040": {
+  "hint_core": "规律运动有助于降低心脏病风险",
+  "hint_words": [
+   {
+    "zh": "规律的运动",
+    "en": "Regular exercise"
+   },
+   {
+    "zh": "有助于降低",
+    "en": "helps lower"
+   },
+   {
+    "zh": "心脏病风险",
+    "en": "the risk of heart disease"
+   }
+  ]
+ },
+ "xue-041": {
+  "hint_core": "睡眠不足影响注意力和记忆力",
+  "hint_words": [
+   {
+    "zh": "睡眠不足",
+    "en": "A lack of sleep"
+   },
+   {
+    "zh": "影响",
+    "en": "affects"
+   },
+   {
+    "zh": "注意力和记忆力",
+    "en": "concentration and memory"
+   }
+  ]
+ },
+ "xue-042": {
+  "hint_core": "均衡饮食对保持健康至关重要",
+  "hint_words": [
+   {
+    "zh": "均衡的饮食",
+    "en": "A balanced diet"
+   },
+   {
+    "zh": "至关重要",
+    "en": "essential for"
+   },
+   {
+    "zh": "保持健康",
+    "en": "maintaining good health"
+   }
+  ]
+ },
+ "xue-043": {
+  "hint_core": "心理与身体健康同样重要",
+  "hint_words": [
+   {
+    "zh": "心理健康",
+    "en": "Mental health"
+   },
+   {
+    "zh": "同样重要",
+    "en": "just as important as"
+   },
+   {
+    "zh": "身体健康",
+    "en": "physical health"
+   }
+  ]
+ },
+ "xue-044": {
+  "hint_core": "长期久坐会增加患慢性病的可能",
+  "hint_words": [
+   {
+    "zh": "长期久坐",
+    "en": "Sitting for long periods"
+   },
+   {
+    "zh": "增加可能性",
+    "en": "increases the likelihood"
+   },
+   {
+    "zh": "慢性病",
+    "en": "chronic diseases"
+   }
+  ]
+ },
+ "xue-045": {
+  "hint_core": "很多人在工作压力大时会放弃锻炼",
+  "hint_words": [
+   {
+    "zh": "放弃锻炼",
+    "en": "give up exercising"
+   },
+   {
+    "zh": "工作压力大",
+    "en": "under heavy work pressure"
+   }
+  ]
+ },
+ "xue-046": {
+  "hint_core": "疫苗接种是预防传染病的有效手段",
+  "hint_words": [
+   {
+    "zh": "疫苗接种",
+    "en": "Vaccination"
+   },
+   {
+    "zh": "最有效的手段",
+    "en": "the most effective ways"
+   },
+   {
+    "zh": "预防传染病",
+    "en": "prevent infectious diseases"
+   }
+  ]
+ },
+ "xue-047": {
+  "hint_core": "政府应加大对公共卫生的投入",
+  "hint_words": [
+   {
+    "zh": "加大对……的投入",
+    "en": "invest more in"
+   },
+   {
+    "zh": "公共卫生",
+    "en": "public health"
+   }
+  ]
+ },
+ "xue-048": {
+  "hint_core": "吸烟是肺癌的主要原因之一",
+  "hint_words": [
+   {
+    "zh": "吸烟",
+    "en": "Smoking"
+   },
+   {
+    "zh": "主要原因",
+    "en": "the leading causes"
+   },
+   {
+    "zh": "肺癌",
+    "en": "lung cancer"
+   }
+  ]
+ },
+ "xue-049": {
+  "hint_core": "越来越多的年轻人开始关注饮食习惯",
+  "hint_words": [
+   {
+    "zh": "越来越多",
+    "en": "More and more"
+   },
+   {
+    "zh": "关注",
+    "en": "paying attention to"
+   },
+   {
+    "zh": "饮食习惯",
+    "en": "eating habits"
+   }
+  ]
+ },
+ "xue-050": {
+  "hint_core": "适量饮水对身体有好处",
+  "hint_words": [
+   {
+    "zh": "适量饮水",
+    "en": "Drinking enough water"
+   },
+   {
+    "zh": "有诸多好处",
+    "en": "has many benefits"
+   },
+   {
+    "zh": "对身体",
+    "en": "for the body"
+   }
+  ]
+ },
+ "xue-051": {
+  "hint_core": "长时间盯屏幕会导致眼疲劳",
+  "hint_words": [
+   {
+    "zh": "盯着屏幕",
+    "en": "Staring at screens"
+   },
+   {
+    "zh": "长时间",
+    "en": "for long hours"
+   },
+   {
+    "zh": "眼睛疲劳",
+    "en": "eye strain"
+   }
+  ]
+ },
+ "xue-052": {
+  "hint_core": "保持积极心态有助于更快康复",
+  "hint_words": [
+   {
+    "zh": "保持积极的心态",
+    "en": "Maintaining a positive attitude"
+   },
+   {
+    "zh": "有助于",
+    "en": "can help"
+   },
+   {
+    "zh": "更快康复",
+    "en": "recover faster"
+   }
+  ]
+ },
+ "xue-053": {
+  "hint_core": "城市化进程加快给住房和交通带来压力",
+  "hint_words": [
+   {
+    "zh": "快速城市化",
+    "en": "Rapid urbanisation"
+   },
+   {
+    "zh": "带来压力",
+    "en": "has put pressure on"
+   },
+   {
+    "zh": "住房和交通",
+    "en": "housing and transport"
+   }
+  ]
+ },
+ "xue-054": {
+  "hint_core": "志愿服务增强社会责任感",
+  "hint_words": [
+   {
+    "zh": "志愿服务",
+    "en": "Volunteering"
+   },
+   {
+    "zh": "社会责任感",
+    "en": "a stronger sense of social responsibility"
+   }
+  ]
+ },
+ "xue-055": {
+  "hint_core": "贫富差距在许多国家不断扩大",
+  "hint_words": [
+   {
+    "zh": "贫富差距",
+    "en": "The gap between the rich and the poor"
+   },
+   {
+    "zh": "不断扩大",
+    "en": "is widening"
+   }
+  ]
+ },
+ "xue-056": {
+  "hint_core": "人口老龄化给医疗系统带来巨大压力",
+  "hint_words": [
+   {
+    "zh": "人口老龄化",
+    "en": "An ageing population"
+   },
+   {
+    "zh": "巨大压力",
+    "en": "enormous pressure"
+   },
+   {
+    "zh": "医疗系统",
+    "en": "the healthcare system"
+   }
+  ]
+ },
+ "xue-057": {
+  "hint_core": "社区活动增强邻里联系",
+  "hint_words": [
+   {
+    "zh": "社区活动",
+    "en": "Community activities"
+   },
+   {
+    "zh": "增强",
+    "en": "strengthen"
+   },
+   {
+    "zh": "邻里联系",
+    "en": "the bonds between neighbours"
+   }
+  ]
+ },
+ "xue-058": {
+  "hint_core": "公共图书馆提供平等的学习机会",
+  "hint_words": [
+   {
+    "zh": "公共图书馆",
+    "en": "Public libraries"
+   },
+   {
+    "zh": "提供",
+    "en": "offer"
+   },
+   {
+    "zh": "平等的学习机会",
+    "en": "equal learning opportunities"
+   }
+  ]
+ },
+ "xue-059": {
+  "hint_core": "国家的发展水平体现在如何对待弱势群体",
+  "hint_words": [
+   {
+    "zh": "发展水平",
+    "en": "level of development"
+   },
+   {
+    "zh": "体现在",
+    "en": "is often reflected in"
+   },
+   {
+    "zh": "弱势群体",
+    "en": "vulnerable groups"
+   }
+  ]
+ },
+ "xue-060": {
+  "hint_core": "社交媒体让人们更容易表达观点",
+  "hint_words": [
+   {
+    "zh": "社交媒体",
+    "en": "Social media"
+   },
+   {
+    "zh": "更容易",
+    "en": "makes it easier"
+   },
+   {
+    "zh": "表达观点",
+    "en": "express their views"
+   }
+  ]
+ },
+ "xue-061": {
+  "hint_core": "一些人担心旅游业会破坏当地传统",
+  "hint_words": [
+   {
+    "zh": "担心",
+    "en": "are concerned"
+   },
+   {
+    "zh": "旅游业",
+    "en": "tourism"
+   },
+   {
+    "zh": "破坏当地传统",
+    "en": "damage local traditions"
+   }
+  ]
+ },
+ "xue-062": {
+  "hint_core": "全球化使文化交流更加频繁",
+  "hint_words": [
+   {
+    "zh": "全球化",
+    "en": "Globalisation"
+   },
+   {
+    "zh": "导致",
+    "en": "has led to"
+   },
+   {
+    "zh": "文化交流",
+    "en": "exchange between different cultures"
+   }
+  ]
+ },
+ "xue-063": {
+  "hint_core": "犯罪率下降与经济好转有一定关系",
+  "hint_words": [
+   {
+    "zh": "犯罪率下降",
+    "en": "The fall in the crime rate"
+   },
+   {
+    "zh": "部分相关",
+    "en": "partly related to"
+   },
+   {
+    "zh": "经济复苏",
+    "en": "economic recovery"
+   }
+  ]
+ },
+ "xue-064": {
+  "hint_core": "每个公民都有权接受良好的教育和医疗",
+  "hint_words": [
+   {
+    "zh": "每个公民",
+    "en": "Every citizen"
+   },
+   {
+    "zh": "有权",
+    "en": "has the right to"
+   },
+   {
+    "zh": "良好的教育",
+    "en": "a good education"
+   },
+   {
+    "zh": "医疗服务",
+    "en": "healthcare"
+   }
+  ]
+ },
+ "xue-065": {
+  "hint_core": "工作与生活的平衡已成为上班族关注的话题",
+  "hint_words": [
+   {
+    "zh": "工作与生活的平衡",
+    "en": "Work-life balance"
+   },
+   {
+    "zh": "关注的话题",
+    "en": "a major concern"
+   },
+   {
+    "zh": "上班族",
+    "en": "office workers"
+   }
+  ]
+ },
+ "ri-001": {
+  "hint_core": "我每天七点起床",
+  "hint_words": [
+   {
+    "zh": "起床",
+    "en": "get up"
+   },
+   {
+    "zh": "七点",
+    "en": "seven o'clock"
+   },
+   {
+    "zh": "每天早上",
+    "en": "every morning"
+   }
+  ]
+ },
+ "ri-002": {
+  "hint_core": "去火车站怎么走",
+  "hint_words": [
+   {
+    "zh": "请问",
+    "en": "Excuse me"
+   },
+   {
+    "zh": "告诉我",
+    "en": "tell me"
+   },
+   {
+    "zh": "去火车站",
+    "en": "get to the train station"
+   }
+  ]
+ },
+ "ri-003": {
+  "hint_core": "我想订明天去悉尼的机票",
+  "hint_words": [
+   {
+    "zh": "想要",
+    "en": "would like to"
+   },
+   {
+    "zh": "订机票",
+    "en": "book a flight"
+   },
+   {
+    "zh": "去悉尼",
+    "en": "to Sydney"
+   },
+   {
+    "zh": "明天",
+    "en": "tomorrow"
+   }
+  ]
+ },
+ "ri-004": {
+  "hint_core": "这件外套有小一号吗",
+  "hint_words": [
+   {
+    "zh": "外套",
+    "en": "coat"
+   },
+   {
+    "zh": "有没有",
+    "en": "Do you have"
+   },
+   {
+    "zh": "小一点的尺码",
+    "en": "a smaller size"
+   }
+  ]
+ },
+ "ri-005": {
+  "hint_core": "这家餐厅服务很好",
+  "hint_words": [
+   {
+    "zh": "服务",
+    "en": "service"
+   },
+   {
+    "zh": "这家餐厅",
+    "en": "this restaurant"
+   },
+   {
+    "zh": "非常好",
+    "en": "excellent"
+   }
+  ]
+ },
+ "ri-006": {
+  "hint_core": "能不能把会议改到下周二",
+  "hint_words": [
+   {
+    "zh": "改到",
+    "en": "move"
+   },
+   {
+    "zh": "会议",
+    "en": "the meeting"
+   },
+   {
+    "zh": "下周二",
+    "en": "next Tuesday"
+   }
+  ]
+ },
+ "ri-007": {
+  "hint_core": "我昨晚没睡好，所以今天有点累",
+  "hint_words": [
+   {
+    "zh": "没睡好",
+    "en": "did not sleep well"
+   },
+   {
+    "zh": "昨晚",
+    "en": "last night"
+   },
+   {
+    "zh": "有点累",
+    "en": "a bit tired"
+   }
+  ]
+ },
+ "ri-008": {
+  "hint_core": "我在学做中国菜",
+  "hint_words": [
+   {
+    "zh": "正在学",
+    "en": "am learning"
+   },
+   {
+    "zh": "怎么做",
+    "en": "how to cook"
+   },
+   {
+    "zh": "中国菜",
+    "en": "Chinese food"
+   }
+  ]
+ },
+ "ri-009": {
+  "hint_core": "你介意关上窗户吗",
+  "hint_words": [
+   {
+    "zh": "你介意",
+    "en": "Would you mind"
+   },
+   {
+    "zh": "关上",
+    "en": "closing"
+   },
+   {
+    "zh": "窗户",
+    "en": "the window"
+   }
+  ]
+ },
+ "ri-010": {
+  "hint_core": "周末天气好，我们去公园野餐吧",
+  "hint_words": [
+   {
+    "zh": "天气不错",
+    "en": "weather is lovely"
+   },
+   {
+    "zh": "野餐",
+    "en": "have a picnic"
+   },
+   {
+    "zh": "公园",
+    "en": "the park"
+   }
+  ]
+ },
+ "ri-011": {
+  "hint_core": "手机快没电了",
+  "hint_words": [
+   {
+    "zh": "手机",
+    "en": "phone"
+   },
+   {
+    "zh": "快没电了",
+    "en": "is running out of"
+   },
+   {
+    "zh": "电量",
+    "en": "battery"
+   }
+  ]
+ },
+ "ri-012": {
+  "hint_core": "请把音量调小一点",
+  "hint_words": [
+   {
+    "zh": "调小",
+    "en": "turn down"
+   },
+   {
+    "zh": "音量",
+    "en": "the volume"
+   },
+   {
+    "zh": "一点",
+    "en": "a little"
+   }
+  ]
+ },
+ "ri-013": {
+  "hint_core": "我海鲜过敏",
+  "hint_words": [
+   {
+    "zh": "对……过敏",
+    "en": "am allergic to"
+   },
+   {
+    "zh": "海鲜",
+    "en": "seafood"
+   }
+  ]
+ },
+ "ri-014": {
+  "hint_core": "下班后我通常去健身房",
+  "hint_words": [
+   {
+    "zh": "下班后",
+    "en": "After work"
+   },
+   {
+    "zh": "通常",
+    "en": "usually"
+   },
+   {
+    "zh": "去健身房",
+    "en": "go to the gym"
+   }
+  ]
+ },
+ "ri-015": {
+  "hint_core": "我已把文件发到你的邮箱",
+  "hint_words": [
+   {
+    "zh": "已经发送",
+    "en": "have already sent"
+   },
+   {
+    "zh": "文件",
+    "en": "the file"
+   },
+   {
+    "zh": "邮箱",
+    "en": "your email"
+   }
+  ]
+ },
+ "ri-016": {
+  "hint_core": "这附近有药店吗",
+  "hint_words": [
+   {
+    "zh": "有没有",
+    "en": "Is there"
+   },
+   {
+    "zh": "药店",
+    "en": "a pharmacy"
+   },
+   {
+    "zh": "这附近",
+    "en": "near here"
+   }
+  ]
+ },
+ "ri-017": {
+  "hint_core": "你可以用信用卡或现金付款",
+  "hint_words": [
+   {
+    "zh": "付款",
+    "en": "can pay"
+   },
+   {
+    "zh": "用信用卡",
+    "en": "by credit card"
+   },
+   {
+    "zh": "用现金",
+    "en": "in cash"
+   }
+  ]
+ },
+ "ri-018": {
+  "hint_core": "我们需提前一周预订座位",
+  "hint_words": [
+   {
+    "zh": "预订",
+    "en": "book"
+   },
+   {
+    "zh": "座位",
+    "en": "seats"
+   },
+   {
+    "zh": "提前一个星期",
+    "en": "a week in advance"
+   }
+  ]
+ },
+ "ri-019": {
+  "hint_core": "我从小喜欢画画",
+  "hint_words": [
+   {
+    "zh": "喜欢画画",
+    "en": "have liked drawing"
+   },
+   {
+    "zh": "从小",
+    "en": "since I was a child"
+   }
+  ]
+ },
+ "ri-020": {
+  "hint_core": "你能推荐附近的咖啡馆吗",
+  "hint_words": [
+   {
+    "zh": "推荐",
+    "en": "recommend"
+   },
+   {
+    "zh": "咖啡馆",
+    "en": "a café"
+   },
+   {
+    "zh": "附近",
+    "en": "nearby"
+   }
+  ]
+ },
+ "ri-021": {
+  "hint_core": "我今天下午有个重要的会",
+  "hint_words": [
+   {
+    "zh": "有",
+    "en": "have"
+   },
+   {
+    "zh": "重要的会议",
+    "en": "an important meeting"
+   },
+   {
+    "zh": "今天下午",
+    "en": "this afternoon"
+   }
+  ]
+ },
+ "ri-022": {
+  "hint_core": "航班延误了两个小时",
+  "hint_words": [
+   {
+    "zh": "航班",
+    "en": "flight"
+   },
+   {
+    "zh": "延误",
+    "en": "was delayed"
+   },
+   {
+    "zh": "两个小时",
+    "en": "two hours"
+   }
+  ]
+ },
+ "ri-023": {
+  "hint_core": "请在周五之前交这份报告",
+  "hint_words": [
+   {
+    "zh": "上交",
+    "en": "hand in"
+   },
+   {
+    "zh": "这份报告",
+    "en": "this report"
+   },
+   {
+    "zh": "周五之前",
+    "en": "by Friday"
+   }
+  ]
+ },
+ "ri-024": {
+  "hint_core": "她正准备明天的考试",
+  "hint_words": [
+   {
+    "zh": "忙着",
+    "en": "is busy"
+   },
+   {
+    "zh": "准备",
+    "en": "preparing for"
+   },
+   {
+    "zh": "明天的考试",
+    "en": "tomorrow's exam"
+   }
+  ]
+ },
+ "ri-025": {
+  "hint_core": "我们周末一起去爬山吧",
+  "hint_words": [
+   {
+    "zh": "我们……好吗",
+    "en": "Shall we"
+   },
+   {
+    "zh": "去爬山",
+    "en": "go hiking"
+   },
+   {
+    "zh": "一起",
+    "en": "together"
+   },
+   {
+    "zh": "这个周末",
+    "en": "this weekend"
+   }
+  ]
+ },
+ "ri-026": {
+  "hint_core": "我没带伞，希望别下雨",
+  "hint_words": [
+   {
+    "zh": "没带",
+    "en": "did not bring"
+   },
+   {
+    "zh": "伞",
+    "en": "umbrella"
+   },
+   {
+    "zh": "希望不要下雨",
+    "en": "hope it does not rain"
+   }
+  ]
+ },
+ "ri-027": {
+  "hint_core": "你的发音比以前好了",
+  "hint_words": [
+   {
+    "zh": "发音",
+    "en": "pronunciation"
+   },
+   {
+    "zh": "好多了",
+    "en": "much better"
+   },
+   {
+    "zh": "比以前",
+    "en": "than before"
+   }
+  ]
+ },
+ "ri-028": {
+  "hint_core": "我习惯睡前看书",
+  "hint_words": [
+   {
+    "zh": "习惯于",
+    "en": "am used to"
+   },
+   {
+    "zh": "看书",
+    "en": "reading"
+   },
+   {
+    "zh": "睡前",
+    "en": "before bed"
+   }
+  ]
+ },
+ "ri-029": {
+  "hint_core": "你最好带上外套，晚上会冷",
+  "hint_words": [
+   {
+    "zh": "最好",
+    "en": "had better"
+   },
+   {
+    "zh": "带上外套",
+    "en": "take a coat"
+   },
+   {
+    "zh": "晚上会很冷",
+    "en": "will be cold tonight"
+   }
+  ]
+ },
+ "ri-030": {
+  "hint_core": "这家店周一到周五营业到九点",
+  "hint_words": [
+   {
+    "zh": "营业",
+    "en": "is open"
+   },
+   {
+    "zh": "直到九点",
+    "en": "until nine o'clock"
+   },
+   {
+    "zh": "周一到周五",
+    "en": "from Monday to Friday"
+   }
+  ]
+ },
+ "ri-031": {
+  "hint_core": "我在存钱，打算明年去旅行",
+  "hint_words": [
+   {
+    "zh": "正在存钱",
+    "en": "am saving money"
+   },
+   {
+    "zh": "打算",
+    "en": "plan to"
+   },
+   {
+    "zh": "去旅行",
+    "en": "travel"
+   },
+   {
+    "zh": "明年",
+    "en": "next year"
+   }
+  ]
+ },
+ "ri-032": {
+  "hint_core": "你有空的话我们一起吃午饭",
+  "hint_words": [
+   {
+    "zh": "如果有空",
+    "en": "If you are free"
+   },
+   {
+    "zh": "吃午饭",
+    "en": "have lunch"
+   },
+   {
+    "zh": "一起",
+    "en": "together"
+   }
+  ]
+ },
+ "ri-033": {
+  "hint_core": "电脑出问题了，能帮我看看吗",
+  "hint_words": [
+   {
+    "zh": "出问题了",
+    "en": "Something is wrong with"
+   },
+   {
+    "zh": "电脑",
+    "en": "computer"
+   },
+   {
+    "zh": "看一看",
+    "en": "take a look"
+   }
+  ]
+ },
+ "ri-034": {
+  "hint_core": "我不知道选哪一个",
+  "hint_words": [
+   {
+    "zh": "不知道",
+    "en": "do not know"
+   },
+   {
+    "zh": "该选哪一个",
+    "en": "which one to choose"
+   }
+  ]
+ },
+ "ri-035": {
+  "hint_core": "你可以在网上预约，更方便",
+  "hint_words": [
+   {
+    "zh": "预约",
+    "en": "make an appointment"
+   },
+   {
+    "zh": "在网上",
+    "en": "online"
+   },
+   {
+    "zh": "更方便",
+    "en": "more convenient"
+   }
+  ]
+ },
+ "ri-036": {
+  "hint_core": "他每周给父母打电话",
+  "hint_words": [
+   {
+    "zh": "打电话",
+    "en": "calls"
+   },
+   {
+    "zh": "父母",
+    "en": "his parents"
+   },
+   {
+    "zh": "每周",
+    "en": "every week"
+   }
+  ]
+ },
+ "ri-037": {
+  "hint_core": "我打算周末在家休息",
+  "hint_words": [
+   {
+    "zh": "打算",
+    "en": "am planning to"
+   },
+   {
+    "zh": "休息",
+    "en": "rest"
+   },
+   {
+    "zh": "在家",
+    "en": "at home"
+   }
+  ]
+ },
+ "ri-038": {
+  "hint_core": "我们一起拼车去机场",
+  "hint_words": [
+   {
+    "zh": "拼车",
+    "en": "share a car"
+   },
+   {
+    "zh": "去机场",
+    "en": "to the airport"
+   }
+  ]
+ },
+ "ri-039": {
+  "hint_core": "可以刷卡吗",
+  "hint_words": [
+   {
+    "zh": "可以",
+    "en": "Can I"
+   },
+   {
+    "zh": "付款",
+    "en": "pay"
+   },
+   {
+    "zh": "刷卡",
+    "en": "by card"
+   }
+  ]
+ },
+ "ri-040": {
+  "hint_core": "昨天买的衣服有点大",
+  "hint_words": [
+   {
+    "zh": "衣服",
+    "en": "clothes"
+   },
+   {
+    "zh": "昨天买的",
+    "en": "I bought yesterday"
+   },
+   {
+    "zh": "有点太大",
+    "en": "a bit too big"
+   }
+  ]
+ },
+ "ri-041": {
+  "hint_core": "最近的地铁站在哪里",
+  "hint_words": [
+   {
+    "zh": "告诉我",
+    "en": "tell me"
+   },
+   {
+    "zh": "在哪里",
+    "en": "where"
+   },
+   {
+    "zh": "最近的地铁站",
+    "en": "the nearest subway station"
+   }
+  ]
+ },
+ "ri-042": {
+  "hint_core": "我期待下个月的旅行",
+  "hint_words": [
+   {
+    "zh": "期待",
+    "en": "looking forward to"
+   },
+   {
+    "zh": "下个月的旅行",
+    "en": "next month's trip"
+   }
+  ]
+ },
+ "ri-043": {
+  "hint_core": "预算有限，得精打细算",
+  "hint_words": [
+   {
+    "zh": "预算",
+    "en": "budget"
+   },
+   {
+    "zh": "有限",
+    "en": "limited"
+   },
+   {
+    "zh": "精打细算",
+    "en": "spend carefully"
+   }
+  ]
+ },
+ "ri-044": {
+  "hint_core": "她每天花一小时通勤",
+  "hint_words": [
+   {
+    "zh": "花时间",
+    "en": "spends"
+   },
+   {
+    "zh": "一个小时",
+    "en": "an hour"
+   },
+   {
+    "zh": "通勤",
+    "en": "commuting"
+   }
+  ]
+ },
+ "ri-045": {
+  "hint_core": "你介意我坐这里吗",
+  "hint_words": [
+   {
+    "zh": "你介意",
+    "en": "Do you mind"
+   },
+   {
+    "zh": "如果",
+    "en": "if"
+   },
+   {
+    "zh": "坐在这里",
+    "en": "sit here"
+   }
+  ]
+ },
+ "ri-046": {
+  "hint_core": "我们得赶紧走，否则要错过火车",
+  "hint_words": [
+   {
+    "zh": "赶紧",
+    "en": "hurry"
+   },
+   {
+    "zh": "否则",
+    "en": "or"
+   },
+   {
+    "zh": "错过火车",
+    "en": "miss the train"
+   }
+  ]
+ },
+ "ri-047": {
+  "hint_core": "这家餐馆的价格很合理",
+  "hint_words": [
+   {
+    "zh": "价格",
+    "en": "prices"
+   },
+   {
+    "zh": "这家餐馆",
+    "en": "this restaurant"
+   },
+   {
+    "zh": "合理",
+    "en": "reasonable"
+   }
+  ]
+ },
+ "ri-048": {
+  "hint_core": "告诉我你何时方便",
+  "hint_words": [
+   {
+    "zh": "请告诉我",
+    "en": "let me know"
+   },
+   {
+    "zh": "什么时候",
+    "en": "when"
+   },
+   {
+    "zh": "有空",
+    "en": "available"
+   }
+  ]
+ },
+ "ri-049": {
+  "hint_core": "我很感激你的帮助",
+  "hint_words": [
+   {
+    "zh": "非常感激",
+    "en": "very grateful for"
+   },
+   {
+    "zh": "你的帮助",
+    "en": "your help"
+   }
+  ]
+ },
+ "ri-050": {
+  "hint_core": "这个周末去海边怎么样",
+  "hint_words": [
+   {
+    "zh": "怎么样",
+    "en": "What about"
+   },
+   {
+    "zh": "去海边",
+    "en": "going to the beach"
+   },
+   {
+    "zh": "这个周末",
+    "en": "this weekend"
+   }
+  ]
+ },
+ "ri-051": {
+  "hint_core": "他刚搬到悉尼，还不熟悉这座城市",
+  "hint_words": [
+   {
+    "zh": "刚搬到",
+    "en": "has just moved to"
+   },
+   {
+    "zh": "悉尼",
+    "en": "Sydney"
+   },
+   {
+    "zh": "不熟悉",
+    "en": "not familiar with"
+   }
+  ]
+ },
+ "ri-052": {
+  "hint_core": "想喝点什么",
+  "hint_words": [
+   {
+    "zh": "想要",
+    "en": "Would you like"
+   },
+   {
+    "zh": "喝点什么",
+    "en": "something to drink"
+   }
+  ]
+ },
+ "ri-053": {
+  "hint_core": "我忙了一整天，晚上才看电影",
+  "hint_words": [
+   {
+    "zh": "忙了一整天",
+    "en": "was busy all day"
+   },
+   {
+    "zh": "看电影",
+    "en": "watch a film"
+   },
+   {
+    "zh": "直到晚上",
+    "en": "until the evening"
+   }
+  ]
+ },
+ "ri-054": {
+  "hint_core": "我们先点菜，我已经饿了",
+  "hint_words": [
+   {
+    "zh": "点菜",
+    "en": "order"
+   },
+   {
+    "zh": "先",
+    "en": "first"
+   },
+   {
+    "zh": "已经饿了",
+    "en": "already hungry"
+   }
+  ]
+ },
+ "ri-055": {
+  "hint_core": "这条路堵车很严重",
+  "hint_words": [
+   {
+    "zh": "交通",
+    "en": "traffic"
+   },
+   {
+    "zh": "很糟糕",
+    "en": "really bad"
+   },
+   {
+    "zh": "这条路",
+    "en": "this road"
+   }
+  ]
+ },
+ "ri-056": {
+  "hint_core": "她刚开始学钢琴并且进步很快",
+  "hint_words": [
+   {
+    "zh": "刚开始",
+    "en": "has just started"
+   },
+   {
+    "zh": "学钢琴",
+    "en": "learning the piano"
+   },
+   {
+    "zh": "进步很快",
+    "en": "making fast progress"
+   }
+  ]
+ },
+ "ri-057": {
+  "hint_core": "请帮我拿一下这个包",
+  "hint_words": [
+   {
+    "zh": "拿着",
+    "en": "hold"
+   },
+   {
+    "zh": "这个包",
+    "en": "this bag"
+   },
+   {
+    "zh": "为我",
+    "en": "for me"
+   }
+  ]
+ },
+ "ri-058": {
+  "hint_core": "我很抱歉我迟到了",
+  "hint_words": [
+   {
+    "zh": "抱歉",
+    "en": "am sorry"
+   },
+   {
+    "zh": "迟到",
+    "en": "am late"
+   }
+  ]
+ },
+ "ri-059": {
+  "hint_core": "我们还有足够时间，不用着急",
+  "hint_words": [
+   {
+    "zh": "足够的时间",
+    "en": "enough time"
+   },
+   {
+    "zh": "没有必要",
+    "en": "no need"
+   },
+   {
+    "zh": "着急",
+    "en": "rush"
+   }
+  ]
+ },
+ "ri-060": {
+  "hint_core": "你需要帮助就随时告诉我",
+  "hint_words": [
+   {
+    "zh": "如果",
+    "en": "If"
+   },
+   {
+    "zh": "需要帮助",
+    "en": "need any help"
+   },
+   {
+    "zh": "随时告诉我",
+    "en": "let me know"
+   }
+  ]
+ },
+ "ri-061": {
+  "hint_core": "邻居都很友好，社区也很安静",
+  "hint_words": [
+   {
+    "zh": "邻居",
+    "en": "neighbours"
+   },
+   {
+    "zh": "友好",
+    "en": "friendly"
+   },
+   {
+    "zh": "社区",
+    "en": "neighbourhood"
+   },
+   {
+    "zh": "安静",
+    "en": "quiet"
+   }
+  ]
+ },
+ "ri-062": {
+  "hint_core": "请教我怎么用这台机器",
+  "hint_words": [
+   {
+    "zh": "教我",
+    "en": "show me"
+   },
+   {
+    "zh": "怎么用",
+    "en": "how to use"
+   },
+   {
+    "zh": "这台机器",
+    "en": "this machine"
+   }
+  ]
+ },
+ "ri-063": {
+  "hint_core": "这周末我要参加朋友的婚礼",
+  "hint_words": [
+   {
+    "zh": "将要",
+    "en": "am going to"
+   },
+   {
+    "zh": "参加",
+    "en": "attend"
+   },
+   {
+    "zh": "朋友的婚礼",
+    "en": "a friend's wedding"
+   }
+  ]
+ }
+}

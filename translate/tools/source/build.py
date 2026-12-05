@@ -226,6 +226,12 @@ def load_lex():
     return lex
 
 
+
+HINT_FILE = os.path.join(HERE, 'hints.json')
+HINT_MAP = {}
+if os.path.exists(HINT_FILE):
+    HINT_MAP = json.load(open(HINT_FILE, encoding='utf-8'))
+
 def main(write=True):
     lex = load_lex()
     bank = {x['id']: x for x in json.load(open(BANK, encoding='utf-8'))}
@@ -274,6 +280,8 @@ def main(write=True):
                 assert bank_id in bank, bank_id
                 s['bank'] = bank_id
                 s['bank_expr'] = bank[bank_id]['expression']
+            if s['id'] in HINT_MAP:
+                s.update(HINT_MAP[s['id']])
             sents.append(s)
     if missing_ipa or missing_lex:
         print('缺音标:', sorted(missing_ipa)); print('缺词典:', sorted(missing_lex))

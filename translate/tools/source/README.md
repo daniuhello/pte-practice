@@ -7,7 +7,8 @@
 | `deck_kou.py` / `deck_xie.py` / `deck_xue.py` / `deck_ri.py` | 四个牌组。每句 `(中文, 带成分标注的英文, 句子解析, 难度[, 万能表达 id])` |
 | `lex1.txt` / `lex2.txt` | 词典：`词|词性缩写|中文释义`。同一个词可以有多行（不同词性）；`lex2` 放第二义项 |
 | `parse.py` | 解析 `[成分|英文片段]` 标注、`word@词性=释义` 覆盖 |
-| `build.py` | 合成 JSON：音标来自 CMU 发音词典（`pip install cmudict`），词性/释义来自词典 + 上下文规则 |
+| `build.py` | 合成 JSON：音标来自 CMU 发音词典（`pip install cmudict`），词性/释义来自词典 + 上下文规则，并并入 `hints.json` |
+| `hints.json` / `hints.tsv` | 每句手写的提示：`hint_core`（句子中文主干）和 2–4 个 `hint_words`（中文 → 英文，英文必须出现在原句中） |
 
 ## 新增一句
 

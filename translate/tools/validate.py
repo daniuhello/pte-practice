@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""校验 data/sentences.json：词拼起来等于整句、成分覆盖全部词且不重叠、无重复、字段齐全。
+"""校验 data/sentences.json：词拼起来等于整句、成分覆盖全部词且不重叠、无重复、字段齐全；每句有 hint_core 和 2–4 条 hint_words，且英文出现在原句中。
 用法：python3 tools/validate.py            （在 translate/ 目录下）"""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +13,7 @@ POS = {'名词', '动词', '形容词', '副词', '代词', '介词', '连词', 
 counts = {}
 for s in data['sentences']:
     sid = s.get('id')
-    for k in ('id', 'deck', 'zh', 'en', 'tokens', 'groups', 'note', 'difficulty'):
+    for k in ('id', 'deck', 'zh', 'en', 'tokens', 'groups', 'note', 'difficulty', 'hint_core', 'hint_words'):
         if k not in s or s[k] in ('', None, []):
             errs.append('%s 缺字段 %s' % (sid, k))
     if sid in ids: errs.append('%s id 重复' % sid)
@@ -41,6 +41,29 @@ for s in data['sentences']:
     if not re.search(r'[\u4e00-\u9fff]', s['zh']): errs.append('%s zh 不含中文' % sid)
     if not s['en'][0].isupper(): errs.append('%s 句首未大写' % sid)
     if not re.search(r'[.?!]$', s['en']): errs.append('%s 句末无标点' % sid)
+    # 提示：主干 + 2–4 个重要词汇；英文必须在原句中连续出现
+    if not re.search(r'[\u4e00-\u9fff]', s.get('hint_core') or ''):
+        errs.append('%s hint_core 无中文' % sid)
+    hw = s.get('hint_words') or []
+    if not (2 <= len(hw) <= 4):
+        errs.append('%s hint_words 应为 2–4 条，实际 %d' % (sid, len(hw)))
+    def _nt(w):
+        return re.sub(r"[^a-z0-9'-]", '', w.lower().replace('’', "'"))
+    tks = [_nt(t['w']) for t in toks if _nt(t['w'])]
+    hzhs, hens = [], []
+    for w in hw:
+        zh, en = (w or {}).get('zh', ''), (w or {}).get('en', '')
+        if not zh or not en or not re.search(r'[\u4e00-\u9fff]', zh):
+            errs.append('%s hint_words 字段不完整 %s' % (sid, w))
+            continue
+        parts = [_nt(p) for p in en.split() if _nt(p)]
+        ok = any(tks[i:i+len(parts)] == parts for i in range(len(tks)-len(parts)+1)) if parts else False
+        if not ok:
+            errs.append('%s 提示英文不在原句中：%s' % (sid, en))
+        hzhs.append(zh); hens.append(en.lower())
+    if len(set(hzhs)) != len(hzhs): errs.append('%s 提示中文重复' % sid)
+    if len(set(hens)) != len(hens): errs.append('%s 提示英文重复' % sid)
+    if s.get('hint_core') in hzhs: errs.append('%s 主干与某条词汇中文重复' % sid)
 for d in data['decks']:
     if counts.get(d['id']) != d['count']: errs.append('牌组 %s 计数不符' % d['id'])
 print('句子 %d，牌组 %s' % (len(data['sentences']), {d['id']: counts.get(d['id']) for d in data['decks']}))
