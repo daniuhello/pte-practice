@@ -24,7 +24,7 @@
   function defaults() {
     return {
       v: 1,
-      settings: { theme: null, voice: 'us', showZh: true, popup: false, mode: 'seq', diff: 0, autoSpeak: false, showIpa: true, rate: 1, liveCheck: true },
+      settings: { theme: null, voice: 'us', showZh: true, popup: false, mode: 'seq', diff: 0, autoSpeak: false, showIpa: true, rate: 1, liveCheck: true, showPattern: true, patSub: '' },
       items: {}, fav: {}, wrong: {}, pos: {}, hints: {}, deck: 'kou', last: null, seconds: 0
     };
   }

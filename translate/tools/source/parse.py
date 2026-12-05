@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import os, re, sys, importlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-DECKS = ['kou', 'xie', 'xue', 'ri']
+DECKS = ['kou', 'xie', 'xue', 'ri', 'pat']
 GRP = re.compile(r'\[([^|\]]+)\|([^\]]+)\]')
 
 def load_decks():
@@ -53,7 +53,7 @@ if __name__ == '__main__':
     n = 0; words = {}
     for did, name, desc, items in load_decks():
         for it in items:
-            toks, g, ov = parse_en(it[1])
+            toks, g, ov = parse_en(it['marked'] if isinstance(it, dict) else it[1])
             n += 1
             for t in toks:
                 words.setdefault(strip_word(t), 0); words[strip_word(t)] += 1

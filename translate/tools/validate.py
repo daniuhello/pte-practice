@@ -66,7 +66,33 @@ for s in data['sentences']:
     if s.get('hint_core') in hzhs: errs.append('%s 主干与某条词汇中文重复' % sid)
 for d in data['decks']:
     if counts.get(d['id']) != d['count']: errs.append('牌组 %s 计数不符' % d['id'])
+
+# ---- 写作句型 300（deck = pat）：总数 300、子类计数、句型不重复、例句不与其他牌组重复 ----
+pats = [s for s in data['sentences'] if s['deck'] == 'pat']
+sub_counts = {}
+if pats:
+    if len(pats) != 300: errs.append('写作句型应为 300 条，实际 %d' % len(pats))
+    pdeck = next(d for d in data['decks'] if d['id'] == 'pat')
+    seen_pat = {}
+    def _pnorm(p):   # 规范化后比较：只去掉标点、省略号、加号和大小写差异
+        p = re.sub(r"[（）()/+…,.;:!?，、“”]+", " ", p.lower())
+        return ' '.join(p.split())
+    for s in pats:
+        sid = s['id']
+        for k in ('pattern', 'pattern_zh', 'subgroup'):
+            if not s.get(k): errs.append('%s 缺字段 %s' % (sid, k))
+        if not re.search(r'[A-Za-z]', s.get('pattern', '')): errs.append('%s 句型不含英文' % sid)
+        sub_counts[s.get('subgroup')] = sub_counts.get(s.get('subgroup'), 0) + 1
+        key = _pnorm(s.get('pattern', ''))
+        if key in seen_pat: errs.append('%s 句型与 %s 规范化后相同：%s' % (sid, seen_pat[key], key))
+        seen_pat[key] = sid
+    exp = {g['name']: g['count'] for g in pdeck.get('subgroups', [])}
+    if exp != sub_counts: errs.append('子类计数与 decks.subgroups 不符 %s / %s' % (exp, sub_counts))
+    if not (14 <= len(sub_counts) <= 16): errs.append('子类数量应约 15，实际 %d' % len(sub_counts))
+    for g, n in sub_counts.items():
+        if not (15 <= n <= 25): errs.append('子类 %s 数量 %d 不在 15–25' % (g, n))
 print('句子 %d，牌组 %s' % (len(data['sentences']), {d['id']: counts.get(d['id']) for d in data['decks']}))
+if sub_counts: print('写作句型子类：', '，'.join('%s %d' % kv for kv in sub_counts.items()))
 if errs:
     print('发现 %d 个问题：' % len(errs))
     for e in errs: print(' -', e)

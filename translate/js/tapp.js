@@ -70,6 +70,7 @@
     else if (deckId === 'fav') list = list.filter(function (s) { return st.fav[s.id]; });
     else if (deckId !== 'all') list = list.filter(function (s) { return s.deck === deckId; });
     if (!ignoreDiff && st.settings.diff) list = list.filter(function (s) { return s.difficulty === st.settings.diff; });
+    if (!ignoreDiff && deckId === 'pat' && st.settings.patSub) list = list.filter(function (s) { return s.subgroup === st.settings.patSub; });
     return list.map(function (s) { return s.id; });
   }
   function weight(id) { var it = st.items[id]; return (!it || !it.last) ? 3 : 1; }   // 没练过或上次答错的更容易被抽到
@@ -200,7 +201,9 @@
       '<section class="card" id="qcard">' + prevLineHTML() +
       '<div class="meta"><span class="chip d' + s.difficulty + '">' + DIFF_NAME[s.difficulty] + '</span>' +
       '<span class="chip">' + esc(deckLabel(s)) + '</span>' +
+      (s.subgroup ? '<span class="chip sub">' + esc(s.subgroup) + '</span>' : '') +
       (s.bank_expr ? '<span class="chip" title="对应「万能表达」库里的表达">📚 ' + esc(s.bank_expr) + '</span>' : '') + '</div>' +
+      (s.pattern && st.settings.showPattern !== false && !reveal ? patternLineHTML(s) : '') +
       '<div class="zh" lang="zh-CN">' + esc(s.zh) + '</div>' +
       hintPanelHTML(s, !cur.hintOpen) +
       '<div class="blanks" id="blanks" role="group" aria-label="英文逐词作答">' + blanks + '</div>' +
@@ -228,9 +231,28 @@
       return '<li><span class="hz" lang="zh-CN">' + esc(w.zh) + '</span><span class="arr" aria-hidden="true">→</span><span class="he">' + esc(w.en) + '</span></li>';
     }).join('');
     return '<div class="hint-panel" id="hintPanel"' + (hidden ? ' hidden' : '') + '>' +
+      (s.pattern ? '<h3>句型</h3><p class="hint-pattern"><span class="pat-en">' + esc(s.pattern) + '</span><span class="pat-zh" lang="zh-CN">' + esc(s.pattern_zh || '') + '</span></p>' : '') +
       '<h3>句子主干</h3><p class="hint-core" lang="zh-CN">' + esc(s.hint_core || '') + '</p>' +
       '<h3>重要词汇</h3><ul class="hint-words">' + words + '</ul></div>';
   }
+
+  /* 写作句型：题目下方的句型行、答案区的句型框、在例句里高亮句型用到的词 */
+  function patternLineHTML(s) {
+    return '<div class="pattern-line" id="patternLine"><span class="pl-tag">句型</span><span class="pat-en">' + esc(s.pattern) + '</span>' +
+      '<span class="pat-zh" lang="zh-CN">' + esc(s.pattern_zh || '') + '</span></div>';
+  }
+  function patternBoxHTML(s) {
+    return '<div class="pattern-box" id="patternBox"><span class="pl-tag">句型 · ' + esc(s.subgroup || '') + '</span>' +
+      '<div class="pat-en">' + esc(s.pattern) + '</div><div class="pat-zh" lang="zh-CN">' + esc(s.pattern_zh || '') + '</div></div>';
+  }
+  var PAT_STOP = { a: 1, an: 1, the: 1, sb: 1, sth: 1, x: 1, y: 1 };
+  function patternWordSet(s) {
+    var set = {};
+    (s.pattern || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").split(/[^a-z'-]+/).forEach(function (w) { if (w && !PAT_STOP[w]) set[w] = 1; });
+    return set;
+  }
+  function inPattern(set, w) { return !!set[w.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/^[^a-z']+|[^a-z']+$/g, '')]; }
+  function subgroupsOf() { var d = DATA.decks.filter(function (x) { return x.id === 'pat'; })[0]; return (d && d.subgroups) || []; }
 
   function deckLabel(s) { var d = DATA.decks.filter(function (x) { return x.id === s.deck; })[0]; return d ? d.name : ''; }
   function headHTML(deck, queue, progText, frac) {
@@ -238,6 +260,11 @@
       '<span>' + esc(progText || '') + '</span></div>' +
       '<div class="deckrow"><button class="deck-btn" data-act="decks" aria-haspopup="dialog">' + esc(deck.name) + ' <span aria-hidden="true">▾</span></button>' +
       '<button class="mode-btn" data-act="mode" title="切换出题顺序">' + (st.settings.mode === 'rand' ? '🔀 随机' : '➡️ 顺序') + '</button>' +
+      (deck.id === 'pat' ? '<label class="sub-pick"><span class="sr-only">子类</span><select id="patSub" aria-label="写作句型子类">' +
+        '<option value="">全部子类（' + (deck.count || 0) + '）</option>' +
+        subgroupsOf().map(function (g) { return '<option value="' + esc(g.name) + '"' + (st.settings.patSub === g.name ? ' selected' : '') + '>' + esc(g.name) + '（' + g.count + '）</option>'; }).join('') +
+        '</select></label>' : '') +
+      (subgroupsOf().length ? '<button class="list-btn" data-act="patlist" title="浏览全部写作句型">📖 句型列表</button>' : '') +
       '<span class="timer" id="timer" title="本次练习用时">⏱ ' + fmt(sessionSeconds) + '</span></div>';
   }
 
@@ -255,11 +282,12 @@
     var banner = res.correct
       ? '<div class="banner ok">✓ 全部正确<small>' + res.nOk + '/' + s.tokens.length + ' 词</small></div>'
       : '<div class="banner no">✗ 还差一点<small>答对 ' + res.nOk + '/' + s.tokens.length + ' 词</small></div>';
+    var pset = s.pattern ? patternWordSet(s) : {};
     var groups = s.groups.map(function (g) {
       var cards = '';
       for (var i = g.from; i <= g.to; i++) {
         var t = s.tokens[i], r = res.tokens[i];
-        cards += '<div class="wc ' + (r.ok ? 'ok' : 'no') + '" data-i="' + i + '">' +
+        cards += '<div class="wc ' + (r.ok ? 'ok' : 'no') + (s.pattern && inPattern(pset, t.w) ? ' in-pat' : '') + '" data-i="' + i + '">' +
           (st.settings.showIpa ? '<div class="ipa">/' + esc(t.ipa) + '/</div>' : '') +
           (r.ok ? '' : '<div class="mine">' + (r.user ? esc(r.user) : '（未填）') + '</div>') +
           '<div class="wd">' + esc(t.w) + '</div>' +
@@ -274,7 +302,7 @@
     var fav = !!st.fav[s.id];
     var usedHint = !!(st.hints && st.hints[s.id]);
     if (usedHint) banner = banner.replace('</div>', '<span class="chip hint-used">已用提示</span></div>');
-    return banner +
+    return banner + (s.pattern ? patternBoxHTML(s) : '') +
       '<div class="groups" id="groups">' + groups + '</div>' +
       (st.settings.showZh ? '<div class="trans" lang="zh-CN"><b>' + esc(s.zh) + '</b></div>' : '') +
       (s.bank_expr ? '<a class="bank" href="../index.html#/study">📚 万能表达：' + esc(s.bank_expr) + ' → 去学习页复习</a>' : '') +
@@ -476,7 +504,11 @@
       var frac = ds.total ? Math.round(ds.tried / ds.total * 100) : 0;
       return '<button class="deck-item' + (d.id === st.deck ? ' cur' : '') + '" data-act="pick-deck" data-deck="' + d.id + '"><div class="t"><span>' + esc(d.name) + '</span><span>' + ds.total + ' 句</span></div>' +
         '<div class="s">' + esc(d.desc || '') + '</div><div class="bar"><i style="width:' + frac + '%"></i></div>' +
-        '<div class="s" style="margin:4px 0 0">已练 ' + ds.tried + '/' + ds.total + (ds.rate == null ? '' : ' · 正确率 ' + ds.rate + '%') + '</div></button>';
+        '<div class="s" style="margin:4px 0 0">已练 ' + ds.tried + '/' + ds.total + (ds.rate == null ? '' : ' · 正确率 ' + ds.rate + '%') + '</div></button>' +
+        (d.subgroups ? '<div class="sub-chips" role="group" aria-label="按子类练习写作句型">' +
+          '<button class="chip' + (st.deck === 'pat' && !st.settings.patSub ? ' on' : '') + '" data-act="pick-sub" data-sub="">全部 ' + d.count + '</button>' +
+          d.subgroups.map(function (g) { return '<button class="chip' + (st.deck === 'pat' && st.settings.patSub === g.name ? ' on' : '') + '" data-act="pick-sub" data-sub="' + esc(g.name) + '">' + esc(g.name) + ' ' + g.count + '</button>'; }).join('') +
+          '<button class="chip" data-act="patlist">📖 句型列表</button></div>' : '');
     }).join('');
     openModal('decks', '选择牌组', body);
   }
@@ -493,6 +525,7 @@
       '<div class="row"><label>朗读语速</label>' + seg('set-rate', [[0.75, '0.75×'], [1, '1×'], [1.25, '1.25×']], Number(s.rate)) + '</div>' +
       sw('set-autospeak', !!s.autoSpeak, '提交后自动朗读') + sw('set-ipa', !!s.showIpa, '答案里显示音标', '音标来自 CMU 发音词典（美式）') +
       sw('set-live', s.liveCheck !== false, '实时判对错', '输入时立刻用绿色/红色标出对错；未写完且仍可能对时先不标色。默认开启。对错统计仍只在提交后更新。') +
+      sw('set-pattern', s.showPattern !== false, '显示句型', '写作句型题：在题目下方显示要用的句型。关掉后只在提示和答案里出现。默认开启。') +
       sw('set-zh', !!s.showZh, '显示中文释义和译文', '与顶部“中文”开关相同') + sw('set-popup', !!s.popup, '答案弹窗', '与顶部“答案弹窗”开关相同') +
       '<h3 style="margin:18px 0 6px">学习数据</h3><p class="muted" style="margin:0 0 8px;font-size:.88rem">进度只保存在这台设备的这个浏览器里。换设备前请先导出，再到新设备上导入。</p>' +
       '<div class="btn-row"><button class="btn" data-act="export">导出进度</button><button class="btn" data-act="import">导入进度</button>' +
@@ -507,9 +540,53 @@
       '<tr><td><kbd>Alt</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>上一题 / 下一题</td></tr>' +
       '<tr><td><kbd>Alt</kbd>+<kbd>L</kbd></td><td>朗读</td></tr>' +
       '<tr><td><kbd>R</kbd> <kbd>N</kbd> <kbd>F</kbd></td><td>答案出来后：重新听写 / 随机题 / 收藏</td></tr>' +
+      '<tr><td><kbd>P</kbd></td><td>打开句型列表（写作句型 300）</td></tr>' +
       '<tr><td><kbd>Esc</kbd></td><td>关闭弹层</td></tr></table>' +
       '<p class="muted" style="font-size:.8rem;margin-top:14px">判分：不分大小写、忽略标点；don\'t / do not、colour / color 等都算对。音标：CMU 发音词典（美式）转 IPA。</p>';
     openModal('settings', '设置', body);
+  }
+
+  /* 句型列表：搜索 + 子类筛选 + 朗读例句 + 跳去练习 */
+  function openPatternList() {
+    var items = DATA.sentences.filter(function (s) { return s.deck === 'pat'; });
+    if (!items.length) return;
+    var subs = subgroupsOf();
+    var body = '<div class="pl-tools"><input type="search" id="plSearch" placeholder="搜索句型、例句或中文…" aria-label="搜索句型" autocomplete="off">' +
+      '<select id="plSub" aria-label="按子类筛选"><option value="">全部子类（' + items.length + '）</option>' +
+      subs.map(function (g) { return '<option value="' + esc(g.name) + '">' + esc(g.name) + '（' + g.count + '）</option>'; }).join('') + '</select></div>' +
+      '<p class="pl-count muted" id="plCount" aria-live="polite"></p><ol class="pl-list" id="plList">' +
+      items.map(function (s) {
+        var it = st.items[s.id];
+        var mark = it && it.a ? (it.last ? '<span class="pl-mk ok" title="上次答对">✓</span>' : '<span class="pl-mk no" title="上次答错">✗</span>') : '';
+        return '<li class="pl-item" data-id="' + s.id + '" data-sub="' + esc(s.subgroup) + '" data-q="' + esc((s.pattern + ' ' + s.pattern_zh + ' ' + s.en + ' ' + s.zh + ' ' + s.subgroup).toLowerCase()) + '">' +
+          '<div class="pl-h"><span class="pat-en">' + esc(s.pattern) + '</span>' + mark + '<span class="chip sub">' + esc(s.subgroup) + '</span></div>' +
+          '<div class="pat-zh" lang="zh-CN">' + esc(s.pattern_zh) + '</div>' +
+          '<div class="pl-ex"><span class="pl-en">' + esc(s.en) + '</span>' + (st.settings.showZh ? '<span class="pl-zh" lang="zh-CN">' + esc(s.zh) + '</span>' : '') + '</div>' +
+          '<div class="pl-btns"><button class="btn sm" data-act="pl-speak" data-id="' + s.id + '" aria-label="朗读例句">🔊 朗读</button>' +
+          '<button class="btn sm btn-primary" data-act="pl-go" data-id="' + s.id + '">练这句 →</button></div></li>';
+      }).join('') + '</ol>';
+    openModal('patlist', '写作句型列表', body);
+    var sel = $('#plSub'); if (sel && st.deck === 'pat' && st.settings.patSub) sel.value = st.settings.patSub;
+    filterPatternList();
+    var q = $('#plSearch'); if (q && !coarse) q.focus();
+  }
+  function filterPatternList() {
+    var q = (($('#plSearch') || {}).value || '').trim().toLowerCase(), sub = ($('#plSub') || {}).value || '';
+    var terms = q.split(/\s+/).filter(Boolean), n = 0;
+    $$('#plList .pl-item').forEach(function (li) {
+      var hay = li.getAttribute('data-q');
+      var ok = (!sub || li.getAttribute('data-sub') === sub) && terms.every(function (t) { return hay.indexOf(t) >= 0; });
+      li.hidden = !ok; if (ok) n++;
+    });
+    var c = $('#plCount'); if (c) c.textContent = n ? '共 ' + n + ' 条' : '没有找到匹配的句型';
+  }
+  function practisePattern(id) {
+    var s = BYID[id]; if (!s) return;
+    st.deck = 'pat';
+    if (st.settings.patSub && st.settings.patSub !== s.subgroup) st.settings.patSub = '';
+    if (st.settings.diff && st.settings.diff !== s.difficulty) { st.settings.diff = 0; toast('已取消难度筛选，方便练这句'); }
+    hist = []; S.save();
+    loadQuestion(id);
   }
 
   function doExport() {
@@ -561,6 +638,15 @@
         S.save(); openSettings(); paintAllLive();
         toast(st.settings.liveCheck !== false ? '已开启实时判对错' : '已关闭实时判对错');
         break;
+      case 'set-pattern':
+        st.settings.showPattern = st.settings.showPattern === false;
+        S.save(); openSettings(); render();
+        toast(st.settings.showPattern ? '已显示句型' : '已隐藏句型（提示和答案里仍会显示）');
+        break;
+      case 'pick-sub': st.settings.patSub = el.dataset.sub || ''; startDeck('pat'); break;
+      case 'patlist': openPatternList(); break;
+      case 'pl-speak': speak(BYID[el.dataset.id]); break;
+      case 'pl-go': practisePattern(el.dataset.id); break;
       case 'set-ipa': st.settings.showIpa = !st.settings.showIpa; S.save(); openSettings(); render(); break;
       case 'set-zh': toggleZh(); openSettings(); break;
       case 'set-popup': togglePopup(); openSettings(); break;
@@ -604,8 +690,11 @@
     onAct(act, el, e);
     if (!coarse && el.blur && act !== 'backdrop' && !el.matches('.sw,.seg button')) el.blur();    // 让快捷键继续生效
   });
+  document.addEventListener('input', function (e) { if (e.target.id === 'plSearch') filterPatternList(); });
   document.addEventListener('change', function (e) {
     if (e.target.id === 'rate') { st.settings.rate = Number(e.target.value); S.save(); }
+    if (e.target.id === 'patSub') { st.settings.patSub = e.target.value; S.save(); startDeck('pat'); toast(e.target.value ? '只练「' + e.target.value + '」' : '练全部写作句型'); }
+    if (e.target.id === 'plSub') filterPatternList();
     if (e.target.id === 'importFile' && e.target.files[0]) { doImport(e.target.files[0]); e.target.value = ''; }
   });
 
@@ -628,6 +717,7 @@
       if (e.key === ' ' || e.code === 'Space') { e.preventDefault(); goNext(false); }
       else if (e.key === 'Enter') { e.preventDefault(); submit(); }
       else if (e.key.toLowerCase() === 'h') { e.preventDefault(); toggleHint(); }
+      else if (e.key.toLowerCase() === 'p' && !openModalKind && subgroupsOf().length) { e.preventDefault(); openPatternList(); }
       else if (e.key.length === 1 && /[a-z']/i.test(e.key)) { focusBlank(firstEmpty()); }   // 直接打字：自动进入第一个空格
     } else {
       var k = e.key.toLowerCase();
@@ -662,6 +752,7 @@
     document.documentElement.setAttribute('data-ready', '1');
   }
   window.TR_APP = {
+    openPatternList: function () { openPatternList(); },
     get data() { return DATA; }, get source() { return source; }, get state() { return st; }, get cur() { return cur; },
     go: function (id) { loadQuestion(id); }, startDeck: function (d) { startDeck(d); }
   };

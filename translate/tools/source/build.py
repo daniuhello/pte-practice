@@ -13,7 +13,7 @@ POS = {'n': '名词', 'v': '动词', 'adj': '形容词', 'adv': '副词', 'pron'
        'be': '系动词', 'inf': '不定式符号', 'int': '感叹词'}
 POS_ZH = set(POS.values())
 LABELS = {'主语', '谓语', '宾语', '状语', '定语', '补语', '表语', '同位语', '插入语', '连词', '分句', '宾语从句', '状语从句',
-          '定语从句', '表语从句', '同位语从句', '形式主语', '真正主语', '形式宾语', '真正宾语', '间接宾语', '直接宾语'}
+          '定语从句', '表语从句', '同位语从句', '形式主语', '真正主语', '形式宾语', '真正宾语', '间接宾语', '直接宾语', '主语从句'}
 
 CMU = cmudict.dict()
 ARPA = {'AA': 'ɑ', 'AE': 'æ', 'AH': 'ʌ', 'AO': 'ɔ', 'AW': 'aʊ', 'AY': 'aɪ', 'B': 'b', 'CH': 'tʃ', 'D': 'd', 'DH': 'ð',
@@ -24,7 +24,7 @@ ONSETS = set('p b t d k g f v θ ð s z ʃ ʒ h m n l r w j tʃ dʒ pl bl kl gl 
              'tw kw gw spl spr str skr skw'.split())
 SPELL = [(r'isation$', 'ization'), (r'ise$', 'ize'), (r'ised$', 'ized'), (r'ising$', 'izing'), (r'ours?$', lambda m: 'or' + ('s' if m.group().endswith('s') else '')),
          (r'lled$', 'led'), (r'lling$', 'ling'), (r'eing$', 'ing'), (r'ceptical$', 'keptical')]
-SPECIAL = {'2050': 'twenty fifty'}
+SPECIAL = {'2050': 'twenty fifty', '2040': 'twenty forty', '2030': 'twenty thirty', '2020': 'twenty twenty', '1950': 'nineteen fifty'}
 
 
 def vowel(p):
@@ -213,7 +213,7 @@ def refine(lex, ws, i, pos, gloss, groups):
 
 def load_lex():
     lex = {}
-    for fn in ('lex1.txt', 'lex2.txt'):
+    for fn in ('lex1.txt', 'lex2.txt', 'lex3.txt'):
         try:
             for line in open(os.path.join(HERE, fn), encoding='utf-8'):
                 line = line.rstrip('\n')
@@ -237,11 +237,26 @@ def main(write=True):
     bank = {x['id']: x for x in json.load(open(BANK, encoding='utf-8'))}
     decks_out, sents, missing_ipa, missing_lex = [], [], set(), set()
     for did, name, desc, items in load_decks():
-        decks_out.append({'id': did, 'name': name, 'desc': desc, 'count': len(items)})
+        dk = {'id': did, 'name': name, 'desc': desc, 'count': len(items)}
+        if items and isinstance(items[0], dict):
+            subs = []
+            for it in items:
+                if it['subgroup'] not in subs:
+                    subs.append(it['subgroup'])
+            dk['subgroups'] = [{'name': x, 'count': sum(1 for it in items if it['subgroup'] == x)} for x in subs]
+        decks_out.append(dk)
         for n, it in enumerate(items, 1):
-            zh, marked, note, diff = it[:4]
-            bank_id = it[4] if len(it) > 4 else None
+            extra = {}
+            if isinstance(it, dict):   # 写作句型：带 pattern / subgroup / 自带提示
+                zh, marked, note, diff, bank_id = it['zh'], it['marked'], it['note'], it['diff'], it.get('bank')
+                extra = {'subgroup': it['subgroup'], 'pattern': it['pattern'], 'pattern_zh': it['pattern_zh'],
+                         'hint_core': it['hint_core'], 'hint_words': it['hint_words']}
+            else:
+                zh, marked, note, diff = it[:4]
+                bank_id = it[4] if len(it) > 4 else None
             toks, groups, ov = parse_en(marked)
+            if isinstance(it, dict):
+                ov.update(it.get('ovr', {}))
             tokens = []
             for i, raw in enumerate(toks):
                 w = strip_word(raw)
@@ -282,6 +297,7 @@ def main(write=True):
                 s['bank_expr'] = bank[bank_id]['expression']
             if s['id'] in HINT_MAP:
                 s.update(HINT_MAP[s['id']])
+            s.update(extra)
             sents.append(s)
     if missing_ipa or missing_lex:
         print('缺音标:', sorted(missing_ipa)); print('缺词典:', sorted(missing_lex))
